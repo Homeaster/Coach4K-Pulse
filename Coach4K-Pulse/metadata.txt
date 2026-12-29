@@ -1,0 +1,7 @@
+Usecase: ingame, obs-overlay
+Name: Coach4K Pulse
+Author: Homeaster
+Version: 2.4.0
+CompatibleWith: tosu
+Resolution: 480x282
+Notes: 4K 训练。在插件设置打开训练面板，选择曲库。Ctrl + Alt + H 查看快捷键。

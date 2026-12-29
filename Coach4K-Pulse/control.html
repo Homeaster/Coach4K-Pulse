@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Pulse 4K 训练</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="dashboard.css?v=240">
+<link rel="stylesheet" href="editor.css?v=240.1">
+<link rel="stylesheet" href="effects.css?v=240">
+<script type="module" src="dashboard.js?v=240.1"></script>
+</head>
+<body>
+<div class="top">
+  <div class="bar wrap">
+    <button class="logo" data-go="desk" aria-label="今日训练"><img src="mark.svg" alt=""><b>PULSE</b><span>4K</span></button>
+    <nav>
+      <button data-go="desk" class="active">今日训练</button><button data-go="plan">训练计划</button>
+      <button data-go="songs">曲库</button><button data-go="log">成绩</button><button data-go="prefs">设置</button>
+    </nav>
+    <div class="end"><button class="link" id="showGuide">使用引导</button><span class="dot" id="status">连接中</span></div>
+  </div>
+</div>
+<main class="wrap" id="main">
+  <div class="headline">
+    <div class="pageHeading"><h1 id="heading">今日训练</h1><span id="eyebrow"></span></div>
+    <div class="actions" id="session" hidden>
+      <button data-op="free" id="free">自由练习</button>
+      <button data-op="stop" id="stop" hidden>结束训练</button>
+      <button id="start" class="primary" data-op="start">开始训练</button>
+    </div>
+    <div class="actions" id="apply" hidden><span id="editFlag"></span><button class="muted" id="cancel">撤销编辑</button><button class="primary" data-save>保存设置</button></div>
+  </div>
+  <div class="banner" id="notice" role="status" hidden></div>
+  <div id="scanbar" class="banner" hidden>
+    <div class="scanBody">
+      <div class="split"><b id="scanText"></b><strong id="scanPct"></strong></div>
+      <div class="gauge" role="progressbar" aria-labelledby="scanText" aria-valuemin="0" aria-valuemax="100" id="scanGauge"><i id="scanFill"></i></div>
+      <div id="scanInfo"></div>
+    </div>
+    <button id="scanSongs" class="small" data-source="songs" hidden>选择 Songs</button>
+    <button id="pauseScan" class="small" hidden>暂停评级</button><button id="retry" class="small" hidden>重新评级</button>
+  </div>
+  <section data-view="desk">
+    <div class="pair first" id="first" hidden>
+      <article class="card">
+        <div class="head"><h2>首次连接本机曲库</h2><small>osu!stable</small></div>
+        <div id="firstPath"></div>
+        <div id="initialOpts">
+        <div class="grid2 initial">
+          <label>训练强度<select id="firstPlan"></select></label>
+          <label>训练类型<select id="firstFocus"><option value="both">RC 和 LN</option><option value="rc">只练 RC</option><option value="ln">只练 LN</option></select></label>
+          <label>扫描方式<select id="firstMode"><option value="all">扫描全部 4K</option><option value="only">自己勾选谱面</option></select></label>
+          <label id="firstRatio">LN 抽取比例 %<input type="number" min="0" max="100" step="1" id="firstShare" value="20" required></label>
+        </div>
+        <div class="caption" id="firstHint"></div>
+        <div class="checks" id="firstStatus"></div>
+        <button id="connect" class="primary wide" disabled>连接曲库</button>
+        </div>
+      </article>
+      <div id="firstPreview"></div>
+    </div>
+    <div id="course" hidden>
+      <div id="metrics" class="metrics"></div>
+      <div class="pair">
+        <article class="card pick" id="pick">
+          <div class="head"><h2 id="pickLabel">下一首</h2><button class="link" data-go="songs">自己选曲 ↗</button></div>
+          <div id="featured"></div>
+          <div class="actions" id="pickActions"><button id="copy" class="primary">复制谱面 ID</button><button data-op="skip">换一首</button><button id="backPick" data-op="back" hidden>撤销换歌</button><button id="blockPick" data-op="block" class="muted">拉黑</button></div>
+        </article>
+        <article class="card" id="today">
+          <div class="head"><h2>阶段进度</h2><button class="link" data-go="plan">调整计划 ↗</button></div>
+          <div class="levelRow" id="levelRow">
+            <div><small id="rangeTitle">当前段位</small><strong id="rangeValue"></strong></div>
+            <div class="actions"><button class="tune" data-op="easier" title="降档　Ctrl + Alt + −" aria-label="降档">−</button><button class="tune" data-op="harder" title="升档　Ctrl + Alt + +" aria-label="升档">＋</button></div>
+          </div>
+          <div id="timeline"></div>
+          <div class="actions below"><button data-op="stage" class="small">跳过当前阶段</button><button data-op="undoStage" id="undo" class="small">撤回跳过</button><button data-op="clear" class="small" id="resetSkip">重置跳过歌曲</button></div>
+        </article>
+      </div>
+      <div class="pair lower">
+        <article class="card" id="queueCard"><div class="head"><h2>手选队列</h2><button data-go="songs" class="link">添加曲目 ＋</button></div><div id="queue"></div></article>
+        <article class="card" id="lastCard"><div class="head"><h2>上一局</h2><button class="link" data-go="log">全部成绩 ↗</button></div><div id="last"></div></article>
+      </div>
+    </div>
+    <div id="liveIdle" hidden><article class="card"><div class="head"><h2 id="idleLabel"></h2><button class="link" data-go="prefs">显示设置 ↗</button></div><div class="metrics" id="idleMetrics"></div></article></div>
+    <div id="live" hidden><article class="card focus"><span class="eyebrow" id="realLabel"></span><div id="liveRead"></div><div class="keyNotice" id="reopenKeys" hidden><a class="launchKeys" href="coach4kpulse://open">启动 PulseKeys.exe ↗</a><small class="linkStatus" role="status" hidden></small></div></article></div>
+  </section>
+  <section data-view="plan" hidden>
+    <article class="card">
+      <div class="head"><h2>训练强度</h2><div class="actions"><span id="planTotal" class="pill"></span><button id="undoPlan" class="link" hidden>撤回上一步</button><button id="addStage" class="small">＋ 添加阶段</button></div></div>
+      <div class="presets" id="presets"></div>
+      <div class="focusField">
+        <label>训练类型<select id="focus" data-field="focus"><option value="both">RC 和 LN</option><option value="rc">只练 RC</option><option value="ln">只练 LN</option></select></label>
+        <div id="lnMix">
+          <label>LN 抽取比例<div class="pctInput"><input id="lnShare" type="number" data-field="lnShare" min="0" max="100" step="1" required><span>%</span></div></label>
+          <input id="mixSlider" type="range" aria-label="LN 抽取比例" min="0" max="100" value="20">
+        </div>
+        <div class="planSplit" id="focusNote"></div>
+        <button id="openLn" aria-haspopup="dialog">LN 细分</button>
+      </div>
+      <div id="stages"></div>
+      <div class="planFoot"><button data-stage-op="add" class="link">＋ 添加阶段</button><small>单曲时长按变速后计算。参考键数填 0 关闭。</small></div>
+    </article>
+    <div class="pair">
+      <article class="card weightCard">
+        <div class="head"><h2 id="weightTitle">键型分配</h2><div class="tabs" id="weightTabs"><button data-weight="rc">RC</button><button data-weight="ln">LN</button></div><span id="rcNote" class="muted">权重为 0 时停用</span><button class="small" id="editLn" aria-haspopup="dialog" hidden>编辑分组</button></div>
+        <div id="types"></div>
+        <div id="lnTypes" hidden></div>
+      </article>
+      <article class="card"><div class="head"><h2>动态难度</h2></div>
+        <div id="adaption" class="grid2"></div>
+        <p class="caption">每局调整当前类型。Miss 超限或失败优先降档。</p>
+        <div id="rules" class="choices"></div>
+      </article>
+    </div>
+    <div class="lineEnd"><button data-save class="primary">保存计划</button></div>
+  </section>
+  <section data-view="songs" hidden>
+    <div class="tabs" id="libraryMode"><button class="active" data-library="list">选下一首</button><button data-library="range">收录范围</button><button data-library="blocked">黑名单</button></div>
+    <div id="listpane">
+      <article class="card">
+        <div class="head"><h2>可选谱面 <span class="tiny" id="found"></span></h2><div class="actions"><button id="playlist" class="small">导出歌单</button><button data-op="collection" class="small" title="读取原文件并导出副本">导出今日收藏夹</button></div></div>
+        <div class="searchrow"><input id="find" type="search" placeholder="歌名、谱师、ID 或谱面链接" aria-label="搜索可选谱面"><select id="kind" aria-label="键型"></select><select id="mode" aria-label="速度"></select><select id="state" aria-label="状态"></select><button id="search">搜索</button><button id="resetQuery" class="link" hidden>清除筛选</button></div>
+        <div class="filters" id="filters"></div>
+        <div class="flow"><div class="checks"><label><input type="checkbox" id="fit" checked>适合当前阶段</label><label><input type="checkbox" id="new">今天没打过</label></div><div class="actions"><select id="sort" aria-label="排序"><option value="grade">RC 段位</option><option value="ln">长条占比</option><option value="title">歌名</option><option value="sec">时长</option><option value="count">物件数</option><option value="peak">密度</option></select><button id="order" class="small">升序 ↑</button></div></div>
+        <div id="tracks" class="tablewrap"></div><div class="pager" id="pages"></div>
+      </article>
+    </div>
+    <div id="blockedpane" hidden>
+      <article class="card">
+        <div class="head"><h2>黑名单 <span class="tiny" id="blockTotal"></span></h2><input type="search" id="blockFind" aria-label="搜索黑名单" placeholder="歌名、曲师或 ID"></div>
+        <p class="caption">同曲所有难度和倍速均已屏蔽，原谱与成绩保留。</p>
+        <div id="blockedRows" class="tablewrap"></div><div class="pager" id="blockPages"></div>
+      </article>
+    </div>
+    <div id="rangepane" hidden>
+      <article class="card">
+        <div class="head"><h2>谱面状态与速度</h2><button id="rescan">补算缺失</button></div>
+        <div id="includeStatus" class="checks"></div><div id="includeModes" class="checks"></div>
+        <div id="limits" class="grid3"></div>
+      </article>
+      <article class="card">
+        <div class="head"><h2>收录范围 <span id="checked" class="tiny"></span></h2><select id="scope" data-field="scope"><option value="all">扫描全库</option><option value="only">只收录勾选</option><option value="except">排除已勾选</option></select></div>
+        <div class="searchrow"><input id="lookup" type="search" placeholder="歌名、难度、ID 或谱面链接" aria-label="搜索收录范围"><select id="dbState" aria-label="曲库状态"></select><button id="selectAll">勾选全部结果</button><button id="deselect">取消全部结果</button></div>
+        <div id="picked" class="tablewrap"></div><div class="pager" id="pickPages"></div>
+      </article>
+      <div class="lineEnd"><button data-save class="primary">保存并应用范围</button></div>
+    </div>
+  </section>
+  <section data-view="log" hidden>
+    <article class="card">
+      <div class="head"><h2>当日概览</h2><div class="actions"><select id="dates" aria-label="成绩日期"></select><button id="restore">找回漏记</button><button id="repair">补齐偏移</button><button id="csv">导出成绩</button></div></div>
+      <div class="metrics" id="daily"></div>
+      <section id="trend" hidden>
+        <div class="trendHead"><div><h3>训练趋势</h3><span id="vsDay"></span></div><div class="actions" id="trendSwitch"></div></div>
+        <div class="plotScroll"><div id="plot"></div></div>
+      </section>
+      <div id="mix"></div>
+    </article>
+    <article class="card">
+      <div class="head"><h2>逐局成绩</h2><div class="key"><span class="blue">早 −</span><span class="red">晚 ＋</span><span>单位 ms</span></div></div>
+      <div id="records" class="tablewrap"></div>
+    </article>
+  </section>
+  <section data-view="prefs" hidden>
+    <div class="pair prefsTop">
+      <article class="card">
+        <div class="head"><h2>打歌与结算</h2><span class="dot" id="overlay"></span></div>
+        <div id="inputCfg" class="grid2"></div>
+        <div class="choices" id="switches"></div>
+        <p class="caption">KPS 取近 1 秒实际按键。分轨偏移和 ACC 由按键与判定估算。</p>
+        <div class="overlayLine">
+          <div class="head"><h2>tosu 叠加层</h2><button class="small" id="copyUrl">复制网页源地址</button></div>
+          <p class="caption">在游戏内布局添加 Coach4K Pulse，建议 480 × 282。</p>
+          <div id="gameConn"></div>
+        </div>
+      </article>
+      <div id="prefsPreview"></div>
+    </div>
+    <div class="pair prefsBlocks">
+      <div>
+        <article class="card"><div class="head"><h2>更新曲库</h2><button id="switch" class="small">重新连接</button></div>
+          <div class="grid2 scanSettings" id="extras"></div>
+          <div id="prefsPath"></div><div id="dataRoot" class="caption"></div>
+          <div class="actions" id="gradeUpdate" hidden><span class="caption" id="cacheSummary"></span><button id="regrade" class="small">重新计算</button></div>
+        </article>
+        <article class="card">
+          <div class="head"><h2>回放与四指偏移</h2><span class="tiny" id="replaySource"></span></div>
+          <div class="actions"><button data-source="replays" class="folderOnly">选择 Data/r</button><button data-source="files">导入 .osr</button></div>
+          <p class="caption" id="replayTip">连接回放后自动匹配成绩。</p>
+        </article>
+        <article class="card">
+          <div class="head"><h2>数据迁移</h2><button id="backupData" class="small">导出备份</button></div>
+          <p class="caption">原浏览器和网址自动沿用数据。换机时在首次引导中恢复 .pulse 备份。</p>
+        </article>
+      </div>
+      <article class="card"><div class="head"><h2>训练快捷键</h2><div class="actions"><button class="link" id="resetKeys">恢复默认键位</button><button class="link" id="keysHelp">速查</button></div></div>
+        <div id="keyState" class="keyNotice" role="note"><strong>游戏内快捷键</strong><div>启动 <a class="launchKeys" href="coach4kpulse://open" title="启动游戏内快捷键和实时按键统计">PulseKeys.exe ↗</a>，<b>保持面板打开</b>。<small>网页按键需聚焦面板。</small><small class="linkStatus" role="status" hidden></small></div></div>
+        <div class="keyHint"><b>Ctrl + Alt</b><span>选中后直接按键</span></div><div id="shortcuts" class="grid2"></div><div class="keyFixed"><kbd>＋</kbd> 升档 <kbd>−</kbd> 降档 <span>主键盘和小键盘</span></div><p class="caption" id="numberMap">数字键选下一首　1 叠　2 切换　3 高速　4 技术　5 耐力　6 长条</p><div class="choices" id="keyEnable"></div><p class="caption">选歌或结算后 5 秒内按键拉黑，再按恢复。自由练习保留成绩，暂停推荐与调档。</p>
+      </article>
+    </div>
+    <div class="lineEnd"><button class="primary" data-save>保存设置</button></div>
+  </section>
+</main>
+<div id="pathForm" hidden>
+  <div class="actions folderButtons"><button data-source="root" class="folderOnly">选择游戏文件夹</button><button data-source="db">选择 osu!.db</button></div>
+  <button id="restoreData" class="link" hidden>从 .pulse 备份恢复</button>
+  <p id="attached" class="caption">游戏目录含谱面和回放。单选 osu!.db 时由 tosu 读取谱面。</p>
+  <div class="actions" id="optionalFolder"><button data-source="songs" class="small">另选 Songs</button><span class="tiny" id="songSource"></span></div>
+</div>
+<article id="preview" class="card preview" hidden>
+  <div class="head"><h2>叠加层预览</h2><div class="actions"><span class="tiny">模拟数据</span><button class="small" id="editLayout" type="button"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 16 16 4l4 4-12 12-5 1zM13 7l4 4"/></svg>编辑布局</button></div></div>
+  <div class="tabs" id="demos"><button data-demo="select" class="active">选歌</button><button data-demo="play">打歌</button><button data-demo="results">结算</button></div>
+  <input type="hidden" data-field="playStyle" id="playStyle" value="total">
+  <input type="hidden" data-field="resultStyle" id="resultStyle" value="summary">
+  <div class="styleTabs" data-choices="play" role="group" aria-label="打歌样式" hidden>
+    <button data-style="playStyle" data-value="total">总 KPS</button><button data-style="playStyle" data-value="lanes">分轨 KPS</button><button data-style="playStyle" data-value="accuracy">分轨 ACC</button>
+  </div>
+  <div class="styleTabs" data-choices="results" role="group" aria-label="结算样式" hidden>
+    <button data-style="resultStyle" data-value="summary">综合成绩</button><button data-style="resultStyle" data-value="compare">四指对比</button><button data-style="resultStyle" data-value="judges">判定分布</button>
+    <button data-style="resultStyle" data-value="fingerKps">分轨平均 KPS</button><button data-style="resultStyle" data-value="fingerAcc">分轨平均 ACC</button><button data-style="resultStyle" data-value="all">综合详情</button>
+  </div>
+  <div class="frame"><span id="demoOff" class="muted" hidden></span><iframe id="sample" title="tosu 插件模拟预览" src="./index.html?demo=single&amp;v=240"></iframe></div>
+</article>
+<dialog id="lnDialog" aria-labelledby="lnTitle">
+  <div class="head">
+    <div><h2 id="lnTitle">LN 细分</h2><p id="lnTarget"></p></div>
+    <div class="actions"><button id="lnUndo" class="link" hidden>撤销</button><button id="lnDefault" class="link">恢复默认</button><button id="addLn" class="small">＋ 添加分组</button></div>
+  </div>
+  <div class="groupTable">
+    <div class="lnGrid lnHead"><span>分组</span><span>长条占比下限</span><span>长条占比上限</span><span>抽取比例</span><span>难度</span><span>可选曲目</span><span></span></div>
+    <div id="lnRows"></div>
+  </div>
+  <div class="lnRules"><span>相邻分组的分界值归入高占比组。</span><span>指定段位优先于阶段范围。</span></div>
+  <div class="lnFooter">
+    <div class="row"><b id="lnTotal"></b><button id="lnBalance" class="link" hidden>按比例调至 100%</button></div>
+    <div class="actions"><button id="lnCancel">取消</button><button id="lnApply" class="primary">应用到计划</button></div>
+  </div>
+  <div id="lnMessage" role="status" hidden></div>
+</dialog>
+<dialog id="layoutEditor" aria-labelledby="layoutTitle">
+ <div class="layoutTop">
+  <h2 id="layoutTitle">编辑布局</h2>
+  <select id="layoutPage" aria-label="选择样式"></select>
+  <div class="layoutLook" role="group" aria-label="叠加层外观">
+   <div id="layoutTheme" role="group" aria-label="全局主题" title="应用于全部叠加层页面">
+    <span>全局主题</span>
+    <button type="button" data-theme="离子绿" aria-pressed="false">离子绿</button>
+    <button type="button" data-theme="冰川蓝" aria-pressed="false">冰川蓝</button>
+    <button type="button" data-theme="霓虹粉" aria-pressed="false">霓虹粉</button>
+   </div>
+   <label for="layoutSurface">底色</label>
+   <select id="layoutSurface" aria-label="面板底色"><option>深色</option><option>半透明</option><option>透明</option></select>
+  </div>
+  <div class="editHistory">
+   <button id="undoPart" title="撤销 Ctrl + Z" aria-label="撤销"><svg viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M4 11h11a6 6 0 0 1 6 6v2"/></svg></button>
+   <button id="redoPart" title="重做 Ctrl + Y" aria-label="重做"><svg viewBox="0 0 24 24"><path d="m15 5 6 6-6 6m5-6H9a6 6 0 0 0-6 6v2"/></svg></button>
+  </div>
+  <button id="realView" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 12C7 3 17 3 22 12 17 21 7 21 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span>实际效果</span></button>
+  <button class="layoutClose" id="layoutClose" aria-label="关闭编辑"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+ </div>
+ <div class="layoutMain">
+  <div class="editLeft">
+   <div class="editCanvas">
+    <iframe id="layoutFrame" title="可拖动的叠加层画布" src="./index.html?demo=edit&amp;v=240" tabindex="0"></iframe>
+    <span id="editWaiting">正在打开预览</span>
+   </div>
+   <div class="editHints"><span id="moveHint">拖动改位置，双击改字，方向键微调</span><span id="hideCount"></span></div>
+  </div>
+  <fieldset id="inspector">
+   <div class="layoutLine"><label for="pieceList">当前元素</label><button id="resetPart" class="textButton">重置元素</button></div>
+   <select id="pieceList" aria-label="当前元素"></select>
+   <div id="textBlock"><label for="pieceText">显示文字</label><input id="pieceText" maxlength="48" type="text" autocomplete="off"></div>
+   <div class="layoutLine pos">
+    <label>X<input type="number" id="partX" step="0.5" min="0" max="480" aria-label="横坐标"></label>
+    <label>Y<input type="number" id="partY" step="0.5" min="0" max="282" aria-label="纵坐标"></label>
+   </div>
+   <div id="panelDimensions" hidden>
+    <div class="measureRow"><label for="partWidth">宽度</label><input id="partWidth" type="range" min="2" max="480"><label class="percentBox"><input id="widthValue" aria-label="底色宽度（像素）" type="number" min="2" max="480">px</label></div>
+    <div class="measureRow"><label for="partHeight">高度</label><input id="partHeight" type="range" min="2" max="282"><label class="percentBox"><input id="heightValue" aria-label="底色高度（像素）" type="number" min="2" max="282">px</label></div>
+   </div>
+   <div class="measureRow"><label for="partSize" id="sizeLabel">大小</label><input id="partSize" type="range" min="25" max="300"><label class="percentBox"><input id="sizeValue" aria-label="大小百分比" type="number" min="25" max="300">%</label></div>
+   <div class="measureRow"><label for="partAlpha">不透明度</label><input id="partAlpha" type="range" min="0" max="100"><label class="percentBox"><input id="alphaValue" aria-label="不透明度百分比" type="number" min="0" max="100">%</label></div>
+   <div class="layoutLine colors"><label for="partTint">颜色</label><input type="color" id="partTint" aria-label="自定义颜色"><span id="tintLabel"></span><button class="textButton" id="clearTint">自动</button></div>
+   <div class="layoutLine layers"><span>图层</span><button id="toFront">置顶</button><button id="toBack">置底</button></div>
+   <label id="motionBlock"><input type="checkbox" id="partMotion">滑动动画</label>
+   <button id="togglePart">隐藏元素</button>
+  </fieldset>
+ </div>
+ <div class="layoutBottom">
+   <button id="resetLayout" class="textButton">恢复本页默认</button>
+   <span id="layoutStatus" role="status"></span>
+   <button id="cancelLayout">取消</button>
+   <button class="primary" id="saveLayout">保存并使用</button>
+ </div>
+</dialog>
+<dialog id="guide" aria-labelledby="guideTitle">
+ <div class="walkTop"><div class="walkBrand"><img src="mark.svg" alt="">PULSE <b>4K</b></div><span id="walkIndex"></span></div>
+ <div class="walkSteps" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+ <div class="walkBody">
+  <h2 id="guideTitle" tabindex="-1"></h2>
+  <p class="walkSub" id="walkSub"></p>
+  <div id="walkSpace"></div>
+  <div id="walkScan"></div>
+  <div id="walkAlert" role="status" hidden></div>
+ </div>
+ <div class="walkBar"><button id="guidePrev">上一步</button><button class="primary" id="guideNext">下一步</button></div>
+</dialog>
+<aside id="quickHelp" hidden></aside>
+<dialog id="standby" aria-labelledby="standbyTitle">
+  <h2 id="standbyTitle">训练面板已打开</h2>
+  <p>关闭原标签页后自动接续训练。</p>
+</dialog>
+<dialog id="wakeDialog" aria-labelledby="wakeTitle">
+  <h2 id="wakeTitle">tosu 已断开</h2><p id="wakeText">启动 tosu 后继续训练</p>
+  <button type="button" class="primary" id="wake">重新连接</button>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<dialog id="modal"><h2 id="mTitle"></h2><div id="mContent"></div><form method="dialog" class="actions"><button value="cancel" id="mCancel">取消</button><button value="yes" id="mAccept" class="primary">确定</button></form></dialog>
+</body>
+</html>

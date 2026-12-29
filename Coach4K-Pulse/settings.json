@@ -1,0 +1,95 @@
+[
+  {
+    "uniqueID": "panel",
+    "type": "button",
+    "title": "训练面板",
+    "description": "连接曲库，选择计划，查看成绩",
+    "value": "/Coach4K-Pulse/control.html",
+    "options": []
+  },
+  {
+    "uniqueID": "plan",
+    "type": "header",
+    "title": "叠加层显示",
+    "options": [],
+    "value": ""
+  },
+  {
+    "uniqueID": "theme",
+    "type": "options",
+    "title": "主题色",
+    "description": "",
+    "options": [
+      "离子绿",
+      "冰川蓝",
+      "霓虹粉"
+    ],
+    "value": "离子绿"
+  },
+  {
+    "uniqueID": "song",
+    "type": "checkbox",
+    "title": "选歌推荐",
+    "description": "键型、段位和剩余首数",
+    "options": [],
+    "value": true
+  },
+  {
+    "uniqueID": "meter",
+    "type": "checkbox",
+    "title": "打歌面板",
+    "description": "在面板设置 KPS、偏移和 ACC",
+    "options": [],
+    "value": true
+  },
+  {
+    "uniqueID": "lanes",
+    "type": "checkbox",
+    "title": "分轨结算",
+    "description": "关闭后使用综合成绩",
+    "options": [],
+    "value": true
+  },
+  {
+    "uniqueID": "history",
+    "type": "header",
+    "title": "结算与外观",
+    "options": [],
+    "value": ""
+  },
+  {
+    "uniqueID": "result",
+    "type": "checkbox",
+    "title": "曲后总结",
+    "description": "显示本局准确率和偏移",
+    "options": [],
+    "value": true
+  },
+  {
+    "uniqueID": "motion",
+    "type": "checkbox",
+    "title": "流光与动画",
+    "description": "",
+    "options": [],
+    "value": true
+  },
+  {
+    "uniqueID": "keyRelay",
+    "type": "header",
+    "title": "面板外观",
+    "options": [],
+    "value": ""
+  },
+  {
+    "uniqueID": "surface",
+    "type": "options",
+    "title": "面板底色",
+    "description": "",
+    "options": [
+      "深色",
+      "半透明",
+      "透明"
+    ],
+    "value": "深色"
+  }
+]

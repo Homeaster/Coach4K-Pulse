@@ -1,0 +1,7 @@
+* -text
+*.exe binary
+*.wasm binary
+*.onnx binary
+*.zip binary
+*.png binary
+/docs/*.png export-ignore

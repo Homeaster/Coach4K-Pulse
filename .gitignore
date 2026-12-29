@@ -1,0 +1,16 @@
+*.pulse
+*.osr
+*.db
+*.log
+*.osu
+*.cfg
+*.osz
+*.osk
+*.bak
+*.tmp
+*.pdb
+*.user
+.env*
+.vs/
+.vscode/
+node_modules/
