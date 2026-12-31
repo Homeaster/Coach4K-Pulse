@@ -45,7 +45,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-8e5dd2129a9b.svg" alt="安装位置和升级提示" width="121" height="21" align="absmiddle"></summary>
+<summary>安装位置和升级提示</summary>
 
 <p align="center">
   <a href="docs/2.5/installer-choose.png"><img src="docs/2.5/installer-choose.png" width="684" alt="确认 tosu 安装位置"></a><br><br><strong>确认 tosu 安装位置</strong>
@@ -69,7 +69,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-a7a400f85c47.svg" alt="读取本机曲库或选择数据库" width="160" height="21" align="absmiddle"></summary>
+<summary>读取本机曲库或选择数据库</summary>
 
 <p align="center">
   <a href="docs/2.5/bridge-found.png"><img src="docs/2.5/bridge-found.png" width="604" alt="在引导中识别 PulseBridge"></a><br><br><strong>在引导中识别 PulseBridge</strong>
@@ -96,7 +96,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 <img src="docs/style/action-2719349c390b.svg" alt="「自己勾选谱面」" width="122" height="23" align="absmiddle">适合只练指定谱包。完成引导后进入<img src="docs/style/action-a7b35ce319b5.svg" alt="「曲库 → 更新与收录」" width="163" height="23" align="absmiddle">，搜索谱包，勾选结果，选<img src="docs/style/action-cdda39180c9a.svg" alt="「只收录勾选」" width="107" height="23" align="absmiddle">，应用筛选。要排除某些谱面，改选<img src="docs/style/action-9bab1bcb6594.svg" alt="「排除已勾选」" width="107" height="23" align="absmiddle">。
 
 <details>
-<summary><img src="docs/style/expand-9ba32b0fd7e7.svg" alt="手动选择谱面和确认计算内容" width="173" height="21" align="absmiddle"></summary>
+<summary>手动选择谱面和确认计算内容</summary>
 
 <p align="center">
   <a href="docs/2.5/entry-manual.png"><img src="docs/2.5/entry-manual.png" width="456" alt="首次使用时手选收录范围"></a><br><br><strong>首次使用时手选收录范围</strong>
@@ -124,7 +124,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 4. 点<img src="docs/style/action-fcc96efa99ae.svg" alt="「复制谱面 ID」" width="112" height="23" align="absmiddle">，回到 osu! 选歌页按 `Ctrl + V`。核对难度和 Mod 后开打。训练期间保留面板标签页。
 
 <details>
-<summary><img src="docs/style/expand-07497ace3df7.svg" alt="首次练习快捷键并添加叠加层" width="173" height="21" align="absmiddle"></summary>
+<summary>首次练习快捷键并添加叠加层</summary>
 
 <p align="center">
   <a href="docs/2.5/keys-walk.png"><img src="docs/2.5/keys-walk.png" width="456" alt="试用复制谱面 ID"></a><br><br><strong>试用复制谱面 ID</strong>
@@ -141,7 +141,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-98c2ce3a496d.svg" alt="从第一次进入到拿到推荐" width="147" height="21" align="absmiddle"></summary>
+<summary>从第一次进入到拿到推荐</summary>
 
 <p align="center">
   <a href="docs/2.5/start-panel.png"><img src="docs/2.5/start-panel.png" width="732" alt="进入今日训练"></a><br><br><strong>进入今日训练</strong>
@@ -160,7 +160,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 当天中断后点<img src="docs/style/action-a0c916fcaefc.svg" alt="「继续今日训练」" width="122" height="23" align="absmiddle">。跨天续练时点上次训练的日期，接着完成上次的阶段。点<img src="docs/style/action-c7aba53816e0.svg" alt="「返回今日进度」" width="122" height="23" align="absmiddle">切回当天。
 
 <details>
-<summary><img src="docs/style/expand-ab178d9ba5e4.svg" alt="启动训练和恢复未完进度" width="147" height="21" align="absmiddle"></summary>
+<summary>启动训练和恢复未完进度</summary>
 
 <p align="center">
   <a href="docs/2.5/startup.png"><img src="docs/2.5/startup.png" width="582" alt="生成一键启动文件"></a><br><br><strong>生成一键启动文件</strong>
@@ -180,7 +180,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 <img src="docs/style/section-keys-2.svg" alt="1K–3K、5K–10K 各自保存训练范围、评级和分轨记录。点击 ! 查看支持范围和局限。菜单提示「读取 osu!.db」时重新读取索引，显示「暂无谱面」时先添加对应键数的谱面。" width="861" height="52">
 
 <details>
-<summary><img src="docs/style/expand-9479ccbe9698.svg" alt="在选歌时切换键数" width="108" height="21" align="absmiddle"></summary>
+<summary>在选歌时切换键数</summary>
 
 <p align="center">
   <a href="docs/2.5/use-multikey.png"><img src="docs/2.5/use-multikey.png" width="582" alt="开启多键数训练"></a><br><br><strong>开启多键数训练</strong>
@@ -222,7 +222,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-1c0cf1c0d28c.svg" alt="选择预设与今日侧重" width="121" height="21" align="absmiddle"></summary>
+<summary>选择预设与今日侧重</summary>
 
 <p align="center">
   <a href="docs/2.5/goal.png"><img src="docs/2.5/goal.png" width="756" alt="在训练计划里选准度目标"></a><br><br><strong>在训练计划里选准度目标</strong>
@@ -247,7 +247,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-fc1374c1a3d4.svg" alt="新增阶段并修改目标" width="121" height="21" align="absmiddle"></summary>
+<summary>新增阶段并修改目标</summary>
 
 <p align="center">
   <a href="docs/2.5/routine-stage.png"><img src="docs/2.5/routine-stage.png" width="756" alt="设置阶段顺序和时长"></a><br><br><strong>设置阶段顺序和时长</strong>
@@ -258,7 +258,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 点<img src="docs/style/action-a9822fd87b20.svg" alt="「导出计划」" width="92" height="23" align="absmiddle">分享 `.training.json`。对方切到相同键数，点<img src="docs/style/action-d722259bcbe6.svg" alt="「导入计划」" width="92" height="23" align="absmiddle">，检查阶段和筛选参数，保存后生效。迁移成绩和评级请用[训练备份](#设置)。
 
 <details>
-<summary><img src="docs/style/expand-19691eac60dc.svg" alt="导入计划并检查阶段" width="121" height="21" align="absmiddle"></summary>
+<summary>导入计划并检查阶段</summary>
 
 <p align="center">
   <a href="docs/2.5/routine-warning.png"><img src="docs/2.5/routine-warning.png" width="580" alt="核对导入计划"></a><br><br><strong>核对导入计划</strong>
@@ -287,7 +287,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-f99d7869b2f7.svg" alt="分配训练量和自动升降档" width="147" height="21" align="absmiddle"></summary>
+<summary>分配训练量和自动升降档</summary>
 
 <p align="center">
   <a href="docs/2.5/plan-auto.png"><img src="docs/2.5/plan-auto.png" width="471" alt="调整动态难度"></a><br><br><strong>调整动态难度</strong>
@@ -310,7 +310,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-98e0184b452e.svg" alt="调整长条比例和难度" width="121" height="21" align="absmiddle"></summary>
+<summary>调整长条比例和难度</summary>
 
 <p align="center">
   <a href="docs/2.5/plan-split.png"><img src="docs/2.5/plan-split.png" width="756" alt="调整 LN 抽取比例"></a><br><br><strong>调整 LN 抽取比例</strong>
@@ -338,7 +338,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 <img src="docs/style/section-patterns-2.svg" alt="细分识别可能漏掉短段或混合排列。覆盖率表示排列占比。识别反键需要把 LN 纳入收录和训练范围。" width="721" height="26">
 
 <details>
-<summary><img src="docs/style/expand-ef410cf7eae1.svg" alt="设置细分偏好和排除条件" width="147" height="21" align="absmiddle"></summary>
+<summary>设置细分偏好和排除条件</summary>
 
 <p align="center">
   <a href="docs/2.5/plan-patterns.png"><img src="docs/2.5/plan-patterns.png" width="617" alt="展开详细键型偏好"></a><br><br><strong>展开详细键型偏好</strong>
@@ -360,7 +360,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 <img src="docs/style/section-coach-3.svg" alt="可比成绩少时建议波动较大。片段定位需要逐键记录。" width="388" height="26">
 
 <details>
-<summary><img src="docs/style/expand-c1231936c1e5.svg" alt="开启教练功能和周期计划" width="147" height="21" align="absmiddle"></summary>
+<summary>开启教练功能和周期计划</summary>
 
 <p align="center">
   <a href="docs/2.5/coach-settings.png"><img src="docs/2.5/coach-settings.png" width="756" alt="查看教练选项"></a><br><br><strong>查看教练选项</strong>
@@ -381,7 +381,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </details>
 
 <details>
-<summary><img src="docs/style/expand-1dd6b8b2c03c.svg" alt="从建议进入针对性练习" width="134" height="21" align="absmiddle"></summary>
+<summary>从建议进入针对性练习</summary>
 
 <p align="center">
   <a href="docs/2.5/coach-answer.png"><img src="docs/2.5/coach-answer.png" width="582" alt="查看本局建议"></a><br><br><strong>查看本局建议</strong>
@@ -420,7 +420,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-468ceaf74c0c.svg" alt="换歌、调档和手选队列" width="134" height="21" align="absmiddle"></summary>
+<summary>换歌、调档和手选队列</summary>
 
 <p align="center">
   <a href="docs/2.5/skip.png"><img src="docs/2.5/skip.png" width="658" alt="换一首后检查推荐"></a><br><br><strong>换一首后检查推荐</strong>
@@ -447,7 +447,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 同一推荐难度改用其他支持的速度打完，成绩按实际速度记录。开启<img src="docs/style/action-c4d0bd58e558.svg" alt="「参考历史成绩」" width="122" height="23" align="absmiddle">后，后续选曲会在可用版本里优先考虑上次打过的速度。
 
 <details>
-<summary><img src="docs/style/expand-d08635edd27a.svg" alt="核对当前难度和速度" width="121" height="21" align="absmiddle"></summary>
+<summary>核对当前难度和速度</summary>
 
 <p align="center">
   <a href="docs/2.5/mod-need.png"><img src="docs/2.5/mod-need.png" width="480" alt="选歌时核对推荐 Mod"></a><br><br><strong>选歌时核对推荐 Mod</strong>
@@ -479,7 +479,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 - 完成目标时，点<img src="docs/style/action-dd619a8af567.svg" alt="「继续三首」" width="92" height="23" align="absmiddle">加练，也可点<img src="docs/style/action-4baf7f3fa2c0.svg" alt="「今天收工」" width="92" height="23" align="absmiddle">。
 
 <details>
-<summary><img src="docs/style/expand-bb8737e6a366.svg" alt="自由练习、跳过阶段与完成训练" width="186" height="21" align="absmiddle"></summary>
+<summary>自由练习、跳过阶段与完成训练</summary>
 
 <p align="center">
   <a href="docs/2.5/open-session.png"><img src="docs/2.5/open-session.png" width="756" alt="临时改为自由练习"></a><br><br><strong>临时改为自由练习</strong>
@@ -515,7 +515,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-6b2919decbe1.svg" alt="应用筛选和查看命中数" width="134" height="21" align="absmiddle"></summary>
+<summary>应用筛选和查看命中数</summary>
 
 <p align="center">
   <a href="docs/2.5/grade-conflict.png"><img src="docs/2.5/grade-conflict.png" width="620" alt="定位互相冲突的 LN 条件"></a><br><br><strong>定位互相冲突的 LN 条件</strong>
@@ -534,7 +534,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 评级自动选择并行数，最多 32 线程。勾选<img src="docs/style/action-42cdcfbcdfa1.svg" alt="「降低扫描负载」" width="122" height="23" align="absmiddle">将自动档减半，也可直接指定线程数。开始计算后按最近的处理速度显示剩余时间。可以点<img src="docs/style/action-b3a00eb4e820.svg" alt="「暂停评级」" width="92" height="23" align="absmiddle">，空闲时点<img src="docs/style/action-2c7ce083cdfa.svg" alt="「继续评级」" width="92" height="23" align="absmiddle">。进入打歌时暂停评级，返回选歌后接续。
 
 <details>
-<summary><img src="docs/style/expand-37851e79dfd9.svg" alt="查看进度、并行数和占用" width="147" height="21" align="absmiddle"></summary>
+<summary>查看进度、并行数和占用</summary>
 
 <p align="center">
   <a href="docs/2.5/library-update.png"><img src="docs/2.5/library-update.png" width="582" alt="连接与更新曲库"></a><br><br><strong>连接与更新曲库</strong>
@@ -569,7 +569,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 - **详细键型** 用于细分偏好和成长分析。选<img src="docs/style/action-04fd2f921d8e.svg" alt="「全部计算」" width="92" height="23" align="absmiddle">时会一并处理当前键数支持的项目。
 
 <details>
-<summary><img src="docs/style/expand-b76a37d1ca59.svg" alt="补算、复用和强制重算" width="134" height="21" align="absmiddle"></summary>
+<summary>补算、复用和强制重算</summary>
 
 <p align="center">
   <a href="docs/2.5/scope-all.png"><img src="docs/2.5/scope-all.png" width="580" alt="选择全库计算的范围和内容"></a><br><br><strong>选择全库计算的范围和内容</strong>
@@ -596,7 +596,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 出现<img src="docs/style/action-9cf354f20496.svg" alt="「未完成的评级」" width="122" height="23" align="absmiddle">时点<img src="docs/style/action-6d0dfcad9935.svg" alt="「查看原因」" width="92" height="23" align="absmiddle">，按曲名、难度和速度定位问题。修复谱面文件或恢复连接后，点<img src="docs/style/action-d124d2f23169.svg" alt="「重试失败项」" width="107" height="23" align="absmiddle">。已完成的谱面仍可训练。
 
 <details>
-<summary><img src="docs/style/expand-3e083fdd27df.svg" alt="旧评级和失败项分别处理" width="147" height="21" align="absmiddle"></summary>
+<summary>旧评级和失败项分别处理</summary>
 
 <p align="center">
   <a href="docs/2.5/grade-old.png"><img src="docs/2.5/grade-old.png" width="620" alt="查看待更新评级"></a><br><br><strong>查看待更新评级</strong>
@@ -627,7 +627,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-72ce6c3b32c9.svg" alt="浏览曲库和翻页" width="95" height="21" align="absmiddle"></summary>
+<summary>浏览曲库和翻页</summary>
 
 <p align="center">
   <a href="docs/2.5/catalogue.png"><img src="docs/2.5/catalogue.png" width="756" alt="浏览可选谱面"></a><br><br><strong>浏览可选谱面</strong>
@@ -660,7 +660,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 搜标题、状态或 BPM 时，列表也能显示训练范围外的谱，并标出原因。要让 Ranked 参与推荐，先在<img src="docs/style/action-15f9ee474b44.svg" alt="「更新与收录」" width="107" height="23" align="absmiddle">勾选 Ranked，应用筛选并补算。按键型、段位或 Mod 搜索需要对应的评级。找不到目标时，先清除筛选，再查谱面 ID。旧曲库缺 BPM 时点<img src="docs/style/action-0d2550a5e9de.svg" alt="「从 osu!.db 补齐 BPM」" width="178" height="23" align="absmiddle">。
 
 <details>
-<summary><img src="docs/style/expand-6d6c81e263e8.svg" alt="搜索谱面和筛选难度" width="121" height="21" align="absmiddle"></summary>
+<summary>搜索谱面和筛选难度</summary>
 
 <p align="center">
   <a href="docs/2.5/search-id.png"><img src="docs/2.5/search-id.png" width="756" alt="用谱面 ID 搜索"></a><br><br><strong>用谱面 ID 搜索</strong>
@@ -681,7 +681,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 收藏保留具体难度，可从<img src="docs/style/action-a57f563a9c34.svg" alt="「收藏」" width="62" height="23" align="absmiddle">重新加入队列。黑名单按歌曲屏蔽全部难度和速度，保留原谱与已有成绩。在<img src="docs/style/action-3c8c72114f5e.svg" alt="「曲库 → 黑名单」" width="133" height="23" align="absmiddle">搜索歌名，点<img src="docs/style/action-48d511c74d54.svg" alt="「移出黑名单」" width="107" height="23" align="absmiddle">即可再次推荐。
 
 <details>
-<summary><img src="docs/style/expand-2dd8a7f69f61.svg" alt="收藏、拉黑和恢复" width="108" height="21" align="absmiddle"></summary>
+<summary>收藏、拉黑和恢复</summary>
 
 <p align="center">
   <a href="docs/2.5/starred.png"><img src="docs/2.5/starred.png" width="756" alt="打开已收藏谱面"></a><br><br><strong>打开已收藏谱面</strong>
@@ -702,7 +702,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 <img src="docs/style/action-b75a79e08dc2.svg" alt="「导出今日收藏夹」" width="137" height="23" align="absmiddle">和收藏页的<img src="docs/style/action-758c023f0739.svg" alt="「导出收藏夹」" width="107" height="23" align="absmiddle">会读取 `collection.db`，把新列表追加到下载的副本。先退出游戏并备份原文件，再将副本放回游戏目录，文件名保持为 `collection.db`。
 
 <details>
-<summary><img src="docs/style/expand-0223f7f28fdd.svg" alt="导出为游戏收藏夹" width="108" height="21" align="absmiddle"></summary>
+<summary>导出为游戏收藏夹</summary>
 
 <p align="center">
   <a href="docs/2.5/star-export.png"><img src="docs/2.5/star-export.png" width="580" alt="导出收藏"></a><br><br><strong>导出收藏</strong>
@@ -731,7 +731,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-f468044235f0.svg" alt="从预设曲包中找到专项练习" width="160" height="21" align="absmiddle"></summary>
+<summary>从预设曲包中找到专项练习</summary>
 
 <p align="center">
   <a href="docs/2.5/series-list.png"><img src="docs/2.5/series-list.png" width="756" alt="按类别展开精选系列"></a><br><br><strong>按类别展开精选系列</strong>
@@ -757,7 +757,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 - **试听** 选择本机曲库中的音频，也可手动打开音频文件。
 
 <details>
-<summary><img src="docs/style/expand-3d0307310393.svg" alt="从推荐帖、Loved和整包进入" width="171" height="21" align="absmiddle"></summary>
+<summary>从推荐帖、Loved和整包进入</summary>
 
 <p align="center">
   <a href="docs/2.5/pack-threads.png"><img src="docs/2.5/pack-threads.png" width="756" alt="打开练习包来源"></a><br><br><strong>打开练习包来源</strong>
@@ -795,7 +795,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-801074ee9fa9.svg" alt="选择分卷并查看进度" width="121" height="21" align="absmiddle"></summary>
+<summary>选择分卷并查看进度</summary>
 
 <p align="center">
   <a href="docs/2.5/pack-queue.png"><img src="docs/2.5/pack-queue.png" width="756" alt="核对待下载项目"></a><br><br><strong>核对待下载项目</strong>
@@ -822,7 +822,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 在<img src="docs/style/action-a99ec699e738.svg" alt="「下载曲包 → 目录管理 → 导入清单」" width="264" height="23" align="absmiddle">选择 JSON 文件。核对键数和谱集后点<img src="docs/style/action-8e29dceb309a.svg" alt="「加入全部缺包」" width="122" height="23" align="absmiddle">。待下载列表按键数保存，浏览其他键数的曲包会保留原计划。
 
 <details>
-<summary><img src="docs/style/expand-a664ad669a08.svg" alt="暂停、关页和恢复队列" width="134" height="21" align="absmiddle"></summary>
+<summary>暂停、关页和恢复队列</summary>
 
 <p align="center">
   <a href="docs/2.5/install-paused-before-close.png"><img src="docs/2.5/install-paused-before-close.png" width="756" alt="暂停安装队列"></a><br><br><strong>暂停安装队列</strong>
@@ -856,7 +856,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-1fa1eb6ae3c9.svg" alt="从当前选曲生成练习谱" width="134" height="21" align="absmiddle"></summary>
+<summary>从当前选曲生成练习谱</summary>
 
 <p align="center">
   <a href="docs/2.5/rate-main.png"><img src="docs/2.5/rate-main.png" width="456" alt="进入倍速练习"></a><br><br><strong>进入倍速练习</strong>
@@ -881,7 +881,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 | 反复练同一段并逐档提速 | 同时勾选两项，核对片段和倍速列表再生成 |
 
 <details>
-<summary><img src="docs/style/expand-0c217aa6ba0e.svg" alt="片段、循环和分档" width="108" height="21" align="absmiddle"></summary>
+<summary>片段、循环和分档</summary>
 
 <p align="center">
   <a href="docs/2.5/rate-section.png"><img src="docs/2.5/rate-section.png" width="635" alt="设定片段起止和循环次数"></a><br><br><strong>设定片段起止和循环次数</strong>
@@ -896,7 +896,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 读取失败时先核对助手连接，再点<img src="docs/style/action-8363310ac5bd.svg" alt="「重新读取」" width="92" height="23" align="absmiddle">。手动选音频时，文件名要与原谱记录一致。处理过程中可以取消生成。页面显示<img src="docs/style/action-0ee6d5fee156.svg" alt="「已另存为」" width="92" height="23" align="absmiddle">时，将生成的 `.osz` 导入 osu!。
 
 <details>
-<summary><img src="docs/style/expand-59080d87ddbe.svg" alt="取消、重试和保存练习包" width="147" height="21" align="absmiddle"></summary>
+<summary>取消、重试和保存练习包</summary>
 
 <p align="center">
   <a href="docs/2.5/rate-read-error.png"><img src="docs/2.5/rate-read-error.png" width="700" alt="查看练习谱读取错误"></a><br><br><strong>查看练习谱读取错误</strong>
@@ -937,7 +937,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-57221544d657.svg" alt="从当日概览查看一局" width="121" height="21" align="absmiddle"></summary>
+<summary>从当日概览查看一局</summary>
 
 <p align="center">
   <a href="docs/2.5/daily-trends.png"><img src="docs/2.5/daily-trends.png" width="483" alt="选择训练日期"></a><br><br><strong>选择训练日期</strong>
@@ -952,7 +952,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 当天曲线选<img src="docs/style/action-f816f75d0110.svg" alt="「逐曲」" width="62" height="23" align="absmiddle">时，每局一个点。选键型看对应折线，点单个点看详情。切到<img src="docs/style/action-f8ae07ce6afa.svg" alt="「整体」" width="62" height="23" align="absmiddle">或用加减按钮调整每组局数，点组内数据展开。可对比谱面难度、段位分、Etterna、ACC、彩率和偏移。
 
 <details>
-<summary><img src="docs/style/expand-c9c12403fcfc.svg" alt="按曲和按日查看变化" width="121" height="21" align="absmiddle"></summary>
+<summary>按曲和按日查看变化</summary>
 
 <p align="center">
   <a href="docs/2.5/one-day.png"><img src="docs/2.5/one-day.png" width="756" alt="逐曲查看当日变化"></a><br><br><strong>逐曲查看当日变化</strong>
@@ -977,7 +977,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-7d5e60eaad6a.svg" alt="键型成长、状态和阶段报告" width="160" height="21" align="absmiddle"></summary>
+<summary>键型成长、状态和阶段报告</summary>
 
 <p align="center">
   <a href="docs/2.5/log-form.png"><img src="docs/2.5/log-form.png" width="456" alt="查看近期状态"></a><br><br><strong>查看近期状态</strong>
@@ -996,7 +996,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 <img src="docs/style/action-1ca4276967c4.svg" alt="「长条」" width="62" height="23" align="absmiddle">包含带长条的完整 RC 混合谱。先看长条总数和有头尾记录的局数，再按轨道、长度和歌曲查看起按、松开、早晚分布与重按。长条数量来自谱面，具体按下和松开时机来自逐键记录。旧成绩缺少时机数据时，可连接本机回放补齐。
 
 <details>
-<summary><img src="docs/style/expand-6f6805c09e2e.svg" alt="单曲和长条头尾" width="95" height="21" align="absmiddle"></summary>
+<summary>单曲和长条头尾</summary>
 
 <p align="center">
   <a href="docs/2.5/log-song.png"><img src="docs/2.5/log-song.png" width="683" alt="查看同一难度的 DT 历史"></a><br><br><strong>查看同一难度的 DT 历史</strong>
@@ -1022,7 +1022,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 4. 预测取最近 10 次挑战，每首至少有 3 次可用结果。点<img src="docs/style/action-35e398393f6f.svg" alt="「设为今日目标」" width="122" height="23" align="absmiddle">把分曲表现用于训练。
 
 <details>
-<summary><img src="docs/style/expand-d6eb6d6de2a1.svg" alt="查看段位挑战并补录分曲" width="147" height="21" align="absmiddle"></summary>
+<summary>查看段位挑战并补录分曲</summary>
 
 <p align="center">
   <a href="docs/2.5/course-log.png"><img src="docs/2.5/course-log.png" width="456" alt="查看段位挑战记录"></a><br><br><strong>查看段位挑战记录</strong>
@@ -1045,7 +1045,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 <img src="docs/style/action-d8eb4c800491.svg" alt="「成绩 → 成绩补录」" width="148" height="23" align="absmiddle">可以用 PulseBridge 读取本机记录，也可选择 `Data/r` 或导入单个 `.osr`。点<img src="docs/style/action-269afafb870f.svg" alt="「找回漏记」" width="92" height="23" align="absmiddle">核对并勾选缺少的成绩，点<img src="docs/style/action-a3ce0885f94a.svg" alt="「补录勾选」" width="92" height="23" align="absmiddle">后计入自由练习。已有记录需要分轨数据时点<img src="docs/style/action-9ddacc505eb2.svg" alt="「补齐偏移」" width="92" height="23" align="absmiddle">。
 
 <details>
-<summary><img src="docs/style/expand-b912a3f0dc70.svg" alt="在游戏里查看回放并补录成绩" width="173" height="21" align="absmiddle"></summary>
+<summary>在游戏里查看回放并补录成绩</summary>
 
 <p align="center">
   <a href="docs/2.5/sample-4k-replay.png"><img src="docs/2.5/sample-4k-replay.png" width="480" alt="回放时的分轨数据"></a><br><br><strong>回放时的分轨数据</strong>
@@ -1097,7 +1097,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-50fed81d569f.svg" alt="打开快捷键和独立菜单" width="134" height="21" align="absmiddle"></summary>
+<summary>打开快捷键和独立菜单</summary>
 
 <p align="center">
   <a href="docs/2.5/key-config.png"><img src="docs/2.5/key-config.png" width="456" alt="配置游戏内快捷键"></a><br><br><strong>配置游戏内快捷键</strong>
@@ -1124,7 +1124,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 <img src="docs/style/action-fa5dd2004183.svg" alt="「设置 → 训练快捷键 → 打开独立菜单」" width="279" height="23" align="absmiddle">可以把菜单留在另一个窗口。也可复制独立菜单网址，在同一台电脑上打开。
 
 <details>
-<summary><img src="docs/style/expand-86a41265f831.svg" alt="从布局编辑器打开交互窗口，收起菜单和调整位置" width="290" height="21" align="absmiddle"></summary>
+<summary>从布局编辑器打开交互窗口，收起菜单和调整位置</summary>
 
 <p align="center">
   <a href="docs/2.5/menu-tosu.png"><img src="docs/2.5/menu-tosu.png" width="756" alt="右击原版 tosu 菜单，选择 interact"></a><br><br><strong>右击原版 tosu 菜单，选择 interact</strong>
@@ -1177,7 +1177,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 <img src="docs/style/action-b368201fced4.svg" alt="「键型配色」" width="92" height="23" align="absmiddle">可修改每种键型的颜色。<img src="docs/style/action-2f56a56c9696.svg" alt="「KPS 配色」" width="98" height="23" align="absmiddle">可调整常规色阶和彩虹渐变。每组都能单独恢复默认。
 
 <details>
-<summary><img src="docs/style/expand-e83f53286b6a.svg" alt="打歌开关和数值配色" width="121" height="21" align="absmiddle"></summary>
+<summary>打歌开关和数值配色</summary>
 
 <p align="center">
   <a href="docs/2.5/display.png"><img src="docs/2.5/display.png" width="756" alt="调整游戏内显示"></a><br><br><strong>调整游戏内显示</strong>
@@ -1217,7 +1217,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 | 综合详情 | 总体表现、分轨明细和判定统计 |
 
 <details>
-<summary><img src="docs/style/expand-f4740cc8f71e.svg" alt="六种结算样式" width="82" height="21" align="absmiddle"></summary>
+<summary>六种结算样式</summary>
 
 <p align="center">
   <a href="docs/2.5/results-picker.png"><img src="docs/2.5/results-picker.png" width="513" alt="切换结算样式"></a><br><br><strong>切换结算样式</strong>
@@ -1254,7 +1254,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 | 单键发光阈值（CPS） | 20 | 19 | 18 | 16 | 14 | 12 | 10 |
 
 <details>
-<summary><img src="docs/style/expand-223fd849e51c.svg" alt="多键数排列和分轨数据" width="134" height="21" align="absmiddle"></summary>
+<summary>多键数排列和分轨数据</summary>
 
 <p align="center">
   <a href="docs/2.5/sample-7k-lanes.png"><img src="docs/2.5/sample-7k-lanes.png" width="480" alt="7K 单排"></a><br><br><strong>7K 单排</strong>
@@ -1307,7 +1307,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 底色可选深色、半透明或透明。顶部滑动条可单独设置动画，整体流光与动画可在 tosu 的插件设置里开关。
 
 <details>
-<summary><img src="docs/style/expand-4b75fe665237.svg" alt="切换主题、底色和动画" width="134" height="21" align="absmiddle"></summary>
+<summary>切换主题、底色和动画</summary>
 
 <p align="center">
   <a href="docs/2.5/theme-green.png"><img src="docs/2.5/theme-green.png" width="756" alt="绿色主题"></a><br><br><strong>绿色主题</strong>
@@ -1345,7 +1345,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 | 预览和应用 | <img src="docs/style/action-2196b571dff0.svg" alt="「实际效果」" width="92" height="23" align="absmiddle">查看成品。<img src="docs/style/action-a31331247e04.svg" alt="「继续编辑」" width="92" height="23" align="absmiddle">返回。点<img src="docs/style/action-ea4b023f6a21.svg" alt="「保存并使用」" width="107" height="23" align="absmiddle">或按 `Ctrl + S` 保存。Esc 退出编辑 |
 
 <details>
-<summary><img src="docs/style/expand-7e97ae9a871d.svg" alt="移动、缩放和隐藏元素" width="134" height="21" align="absmiddle"></summary>
+<summary>移动、缩放和隐藏元素</summary>
 
 <p align="center">
   <a href="docs/2.5/edit-view.png"><img src="docs/2.5/edit-view.png" width="756" alt="选中卡片底色"></a><br><br><strong>选中卡片底色</strong>
@@ -1372,7 +1372,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 双击固定文字或按 F2 修改文案，字体可选预设或填写本机字体名。点<img src="docs/style/action-04d0790338ae.svg" alt="「替换为图片」" width="107" height="23" align="absmiddle">选择 12 MB 以内的 PNG、JPG 或 WebP。点<img src="docs/style/action-38f1699db11e.svg" alt="「还原元素」" width="92" height="23" align="absmiddle">恢复原内容。
 
 <details>
-<summary><img src="docs/style/expand-320ac7ac992d.svg" alt="改文字、改字体、交换位置和使用图片" width="225" height="21" align="absmiddle"></summary>
+<summary>改文字、改字体、交换位置和使用图片</summary>
 
 <p align="center">
   <a href="docs/2.5/rename-item.png"><img src="docs/2.5/rename-item.png" width="756" alt="修改固定文字"></a><br><br><strong>修改固定文字</strong>
@@ -1399,7 +1399,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 各个场景独立编辑。切换预览后，可分别调整曲中读数、回放、六种结算、训练完成页、快捷菜单、操作提示和 Mod 警告。
 
 <details>
-<summary><img src="docs/style/expand-f8ad2c562b35.svg" alt="编辑选歌、打歌和回放" width="134" height="21" align="absmiddle"></summary>
+<summary>编辑选歌、打歌和回放</summary>
 
 <p align="center">
   <a href="docs/2.5/layout-select.png"><img src="docs/2.5/layout-select.png" width="756" alt="编辑选歌卡"></a><br><br><strong>编辑选歌卡</strong>
@@ -1424,7 +1424,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </details>
 
 <details>
-<summary><img src="docs/style/expand-619e8bd3adc7.svg" alt="编辑各个结算页面" width="108" height="21" align="absmiddle"></summary>
+<summary>编辑各个结算页面</summary>
 
 <p align="center">
   <a href="docs/2.5/layout-summary.png"><img src="docs/2.5/layout-summary.png" width="756" alt="编辑结算概览"></a><br><br><strong>编辑结算概览</strong>
@@ -1453,7 +1453,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </details>
 
 <details>
-<summary><img src="docs/style/expand-3e48cde5274a.svg" alt="编辑完成页、快捷键、提示和警告" width="199" height="21" align="absmiddle"></summary>
+<summary>编辑完成页、快捷键、提示和警告</summary>
 
 <p align="center">
   <a href="docs/2.5/layout-finish.png"><img src="docs/2.5/layout-finish.png" width="756" alt="编辑训练完成页"></a><br><br><strong>编辑训练完成页</strong>
@@ -1498,7 +1498,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 在设置页切换简体中文或 English。<img src="docs/style/action-00223d508b46.svg" alt="「界面与提示」" width="107" height="23" align="absmiddle">分别控制首次访问引导和问题提醒。左下角一次显示一条提示，引导优先。点 × 关闭本次，点<img src="docs/style/action-e8da5b7340b6.svg" alt="「不再提醒」" width="92" height="23" align="absmiddle">停用这一类。<img src="docs/style/action-179b53df5478.svg" alt="「恢复提示」" width="92" height="23" align="absmiddle">可以重新开启。
 
 <details>
-<summary><img src="docs/style/expand-162308a2fd63.svg" alt="切换语言和调整引导" width="121" height="21" align="absmiddle"></summary>
+<summary>切换语言和调整引导</summary>
 
 <p align="center">
   <a href="docs/2.5/language-en.png"><img src="docs/2.5/language-en.png" width="756" alt="切换英文界面"></a><br><br><strong>切换英文界面</strong>
@@ -1521,7 +1521,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 展开<img src="docs/style/action-43a1dfdfa2fb.svg" alt="「显示详细设置」" width="122" height="23" align="absmiddle">，集中查看曲库与计算、训练计划、倍速与曲包、打歌与结算、训练快捷键和通用设置。这里与各页面共用配置。
 
 <details>
-<summary><img src="docs/style/expand-467572fdeda4.svg" alt="从详细设置直达同一组配置" width="160" height="21" align="absmiddle"></summary>
+<summary>从详细设置直达同一组配置</summary>
 
 <p align="center">
   <a href="docs/2.5/detail-library.png"><img src="docs/2.5/detail-library.png" width="729" alt="详细设置中的曲库选项"></a><br><br><strong>详细设置中的曲库选项</strong>
@@ -1556,7 +1556,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 <img src="docs/style/action-bf4d3a150fe0.svg" alt="「运行状态 → 检测」" width="148" height="23" align="absmiddle">可检查连接。需要反馈时点<img src="docs/style/action-4067b70a6538.svg" alt="「复制状态」" width="92" height="23" align="absmiddle">，先核对复制内容再分享。
 
 <details>
-<summary><img src="docs/style/expand-469fac25ca37.svg" alt="直播源和运行状态" width="108" height="21" align="absmiddle"></summary>
+<summary>直播源和运行状态</summary>
 
 <p align="center">
   <a href="docs/2.5/obs-source.png"><img src="docs/2.5/obs-source.png" width="534" alt="复制叠加层地址"></a><br><br><strong>复制叠加层地址</strong>
@@ -1579,7 +1579,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 </p>
 
 <details>
-<summary><img src="docs/style/expand-03b2d8a82be2.svg" alt="备份和还原" width="69" height="21" align="absmiddle"></summary>
+<summary>备份和还原</summary>
 
 <p align="center">
   <a href="docs/2.5/backup-export.png"><img src="docs/2.5/backup-export.png" width="582" alt="导出训练数据备份"></a><br><br><strong>导出训练数据备份</strong>
@@ -1592,7 +1592,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 <img src="docs/style/action-21b56939f2ba.svg" alt="「版本更新」" width="92" height="23" align="absmiddle">支持自动检查和手动检查。发现新版后可查看更新说明、跳过该版本、下载 ZIP 或打开更新助手。保存编辑并完成本局后，再确认安装。
 
 <details>
-<summary><img src="docs/style/expand-2487fd7717f5.svg" alt="发现更新和选用安装方式" width="147" height="21" align="absmiddle"></summary>
+<summary>发现更新和选用安装方式</summary>
 
 <p align="center">
   <a href="docs/2.5/versions.png"><img src="docs/2.5/versions.png" width="582" alt="手动检查版本"></a><br><br><strong>手动检查版本</strong>
@@ -1622,7 +1622,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 | 提示训练面板已打开 | 回到原标签页操作。关闭原标签页后，新页面会接续训练 |
 
 <details>
-<summary><img src="docs/style/expand-c05ff3ea9e5f.svg" alt="恢复连接和处理缺图" width="121" height="21" align="absmiddle"></summary>
+<summary>恢复连接和处理缺图</summary>
 
 <p align="center">
   <a href="docs/2.5/tosu-dropped.png"><img src="docs/2.5/tosu-dropped.png" width="756" alt="重新连接 tosu"></a><br><br><strong>重新连接 tosu</strong>
@@ -1693,5 +1693,20 @@ Coach 将整图结果归入四种 RC 主类，单独计算 Stamina。偏好筛�
 软件按现状提供，使用者自行承担使用、修改及传播风险。在适用法律允许的范围内，作者及发布者对由此引发的账号处置、数据丢失、软件冲突及其他问题或损失概不负责。
 
 本项目代码由 ChatGPT 6.3 Astra 构建。
+
+<details>
+<summary>English disclaimer</summary>
+
+You may use, copy, modify and redistribute the original project code and release package, including modified versions. Third-party components retain their own copyrights and licenses. Keep the corresponding notices when redistributing them.
+
+Coach Pulse is an independent training tool. Ratings, Etterna scores, dan scores and lane statistics are training aids. The game record determines the official result. Check the rules of your platform and competitions before use.
+
+The software is provided as is. You assume the risks of using, modifying and distributing it. To the extent permitted by applicable law, the author and publisher accept no liability for account actions, data loss, conflicts or other problems or losses arising from its use.
+
+The project code was built by ChatGPT 6.3 Astra.
+
+[English (TXT)](DISCLAIMER.txt)　[简体中文 (TXT)](%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E.txt)
+
+</details>
 
 by homeaster

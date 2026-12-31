@@ -44,7 +44,7 @@ Keep using the same browser profile and panel URL to retain your ratings, settin
 </p>
 
 <details>
-<summary><img src="docs/style/expand-e165b20739e0.svg" alt="Install or update Coach Pulse" width="186" height="21" align="absmiddle"></summary>
+<summary>Install or update Coach Pulse</summary>
 
 <p align="center">
   <a href="docs/2.5-en/installer-choose.png"><img src="docs/2.5-en/installer-choose.png" width="684" alt="Select a folder"></a><br><br><strong>Select a folder</strong>
@@ -68,7 +68,7 @@ Choose a preset, a training mode, a scan method and the ratings you want. **Dan 
 </p>
 
 <details>
-<summary><img src="docs/style/expand-21668697f884.svg" alt="Connect the local library" width="156" height="21" align="absmiddle"></summary>
+<summary>Connect the local library</summary>
 
 <p align="center">
   <a href="docs/2.5-en/bridge-found.png"><img src="docs/2.5-en/bridge-found.png" width="604" alt="PulseBridge detected"></a><br><br><strong>PulseBridge detected</strong>
@@ -95,7 +95,7 @@ Choose a preset, a training mode, a scan method and the ratings you want. **Dan 
 For a specific pack, choose manual selection. Under <img src="docs/style/action-8df285a8ce28.svg" alt="Library → Update and filters" width="205" height="23" align="absmiddle">, search for the pack, check the matches and include only those maps. To skip a set of maps, exclude the checked items instead.
 
 <details>
-<summary><img src="docs/style/expand-02ebe725414e.svg" alt="Pick maps by hand" width="121" height="21" align="absmiddle"></summary>
+<summary>Pick maps by hand</summary>
 
 <p align="center">
   <a href="docs/2.5-en/entry-manual.png"><img src="docs/2.5-en/entry-manual.png" width="456" alt="Manual selection"></a><br><br><strong>Manual selection</strong>
@@ -121,7 +121,7 @@ For a specific pack, choose manual selection. Under <img src="docs/style/action-
 2. Add **Coach Pulse** to the in-game layout in tosu. Start at **480 × 282**. The [interactive menu](#shortcuts) also supports mouse clicks.
 
 <details>
-<summary><img src="docs/style/expand-b90bf4751300.svg" alt="Set up the in-game controls" width="177" height="21" align="absmiddle"></summary>
+<summary>Set up the in-game controls</summary>
 
 <p align="center">
   <a href="docs/2.5-en/keys-walk.png"><img src="docs/2.5-en/keys-walk.png" width="456" alt="Try a shortcut"></a><br><br><strong>Try a shortcut</strong>
@@ -140,7 +140,7 @@ Once the first eligible difficulty has a rating, open <img src="docs/style/actio
 </p>
 
 <details>
-<summary><img src="docs/style/expand-5aff64ee73c9.svg" alt="Start a session" width="97" height="21" align="absmiddle"></summary>
+<summary>Start a session</summary>
 
 <p align="center">
   <a href="docs/2.5-en/start-panel.png"><img src="docs/2.5-en/start-panel.png" width="732" alt="Open the panel"></a><br><br><strong>Open the panel</strong>
@@ -157,7 +157,7 @@ When the game closes, the launcher closes the helper and tosu instances it start
 Resume today's progress or choose the date of a previous run to finish its remaining stages. Return to today to continue the current plan.
 
 <details>
-<summary><img src="docs/style/expand-2f179b9eb8e4.svg" alt="Launch and resume" width="124" height="21" align="absmiddle"></summary>
+<summary>Launch and resume</summary>
 
 <p align="center">
   <a href="docs/2.5-en/startup.png"><img src="docs/2.5-en/startup.png" width="582" alt="Start with one click"></a><br><br><strong>Start with one click</strong>
@@ -177,7 +177,7 @@ Resume today's progress or choose the date of a previous run to finish its remai
 <img src="docs/style/section-keys-2-en.svg" alt="1K–3K and 5K–10K keep separate plans, filters, ratings and results. Select ! to check the available ratings for each key count." width="827" height="52">
 
 <details>
-<summary><img src="docs/style/expand-f01a68895b19.svg" alt="Switch key counts at song select" width="210" height="21" align="absmiddle"></summary>
+<summary>Switch key counts at song select</summary>
 
 <p align="center">
   <a href="docs/2.5-en/use-multikey.png"><img src="docs/2.5-en/use-multikey.png" width="582" alt="Enable multiple key counts"></a><br><br><strong>Enable multiple key counts</strong>
@@ -217,7 +217,7 @@ Each 4K preset starts with **3 warm-ups** and **57 main plays**. Limit is the de
 </p>
 
 <details>
-<summary><img src="docs/style/expand-2f9b00b126c7.svg" alt="Choose a preset and a focus" width="178" height="21" align="absmiddle"></summary>
+<summary>Choose a preset and a focus</summary>
 
 <p align="center">
   <a href="docs/2.5-en/goal.png"><img src="docs/2.5-en/goal.png" width="756" alt="Today&#x27;s focus"></a><br><br><strong>Today&#x27;s focus</strong>
@@ -242,7 +242,7 @@ Add, copy, reorder, disable or delete stages. Keep at least one stage active.
 </p>
 
 <details>
-<summary><img src="docs/style/expand-f9e91dc76031.svg" alt="Customize a stage" width="119" height="21" align="absmiddle"></summary>
+<summary>Customize a stage</summary>
 
 <p align="center">
   <a href="docs/2.5-en/routine-stage.png"><img src="docs/2.5-en/routine-stage.png" width="756" alt="Stage goals"></a><br><br><strong>Stage goals</strong>
@@ -253,7 +253,7 @@ Add, copy, reorder, disable or delete stages. Keep at least one stage active.
 Save with `Ctrl + S`. Export a `.training.json` file to share a plan. Import it under the same key count, review the settings and save. Use a [backup](#settings) to transfer scores and ratings.
 
 <details>
-<summary><img src="docs/style/expand-56b62ebea573.svg" alt="Check and save a plan" width="143" height="21" align="absmiddle"></summary>
+<summary>Check and save a plan</summary>
 
 <p align="center">
   <a href="docs/2.5-en/routine-warning.png"><img src="docs/2.5-en/routine-warning.png" width="580" alt="Review a warning"></a><br><br><strong>Review a warning</strong>
@@ -278,7 +278,7 @@ A pattern adjustment shifts both ends of the range. Jack at **+6** moves γ–δ
 </p>
 
 <details>
-<summary><img src="docs/style/expand-562f461f886f.svg" alt="Balance RC patterns and difficulty" width="216" height="21" align="absmiddle"></summary>
+<summary>Balance RC patterns and difficulty</summary>
 
 <p align="center">
   <a href="docs/2.5-en/plan-auto.png"><img src="docs/2.5-en/plan-auto.png" width="471" alt="Automatic difficulty"></a><br><br><strong>Automatic difficulty</strong>
@@ -305,7 +305,7 @@ The five starting groups cover rice-heavy hybrids, hybrid, LN-heavy hybrids, LN 
 </p>
 
 <details>
-<summary><img src="docs/style/expand-b3c680493aa3.svg" alt="Set the LN mix" width="98" height="21" align="absmiddle"></summary>
+<summary>Set the LN mix</summary>
 
 <p align="center">
   <a href="docs/2.5-en/plan-split.png"><img src="docs/2.5-en/plan-split.png" width="756" alt="RC and LN split"></a><br><br><strong>RC and LN split</strong>
@@ -331,7 +331,7 @@ The five starting groups cover rice-heavy hybrids, hybrid, LN-heavy hybrids, LN 
 <img src="docs/style/section-patterns-1-en.svg" alt="Calculate detailed patterns to filter by tags and minimum coverage. Only accepts any selected tag. Exclude takes priority and a 0% threshold excludes every detection. Prefer gives matches a 25%, 50% or 75% priority chance. Compare the detected and eligible counts to see the effect of your plan." width="857" height="78">
 
 <details>
-<summary><img src="docs/style/expand-7d8dda97d977.svg" alt="Set detailed pattern preferences" width="201" height="21" align="absmiddle"></summary>
+<summary>Set detailed pattern preferences</summary>
 
 <p align="center">
   <a href="docs/2.5-en/plan-patterns.png"><img src="docs/2.5-en/plan-patterns.png" width="617" alt="Pattern families"></a><br><br><strong>Pattern families</strong>
@@ -349,7 +349,7 @@ The five starting groups cover rice-heavy hybrids, hybrid, LN-heavy hybrids, LN 
 <img src="docs/style/section-coach-1-en.svg" alt="Enable coaching in the training plan. A review highlights timing bias, individual lanes and difficult sections when data is available. Section practice needs individual input events. Recommendations improve as comparable scores accumulate." width="846" height="52">
 
 <details>
-<summary><img src="docs/style/expand-dbbddd969066.svg" alt="Set up coaching" width="102" height="21" align="absmiddle"></summary>
+<summary>Set up coaching</summary>
 
 <p align="center">
   <a href="docs/2.5-en/coach-settings.png"><img src="docs/2.5-en/coach-settings.png" width="756" alt="Enable options"></a><br><br><strong>Enable options</strong>
@@ -372,7 +372,7 @@ The five starting groups cover rice-heavy hybrids, hybrid, LN-heavy hybrids, LN 
 <img src="docs/style/section-coach-2-en.svg" alt="A focused drill schedules two similar maps and a retest on the original. You can leave at any time. For longer goals, choose a 7, 14 or 30-day cycle, a pattern and a target range. Today shows the next step for a push, consolidation or recovery cycle." width="870" height="78">
 
 <details>
-<summary><img src="docs/style/expand-f6516dda4a41.svg" alt="Work through a focused drill" width="177" height="21" align="absmiddle"></summary>
+<summary>Work through a focused drill</summary>
 
 <p align="center">
   <a href="docs/2.5-en/coach-answer.png"><img src="docs/2.5-en/coach-answer.png" width="582" alt="Review the last play"></a><br><br><strong>Review the last play</strong>
@@ -409,7 +409,7 @@ The five starting groups cover rice-heavy hybrids, hybrid, LN-heavy hybrids, LN 
 </p>
 
 <details>
-<summary><img src="docs/style/expand-a1bec33bfab3.svg" alt="Change the next map" width="133" height="21" align="absmiddle"></summary>
+<summary>Change the next map</summary>
 
 <p align="center">
   <a href="docs/2.5-en/skip.png"><img src="docs/2.5-en/skip.png" width="658" alt="Skip a pick"></a><br><br><strong>Skip a pick</strong>
@@ -436,7 +436,7 @@ Selecting a different difficulty of the same song triggers a warning. If DT is r
 Results use the speed you actually played. With score history enabled, future picks favor the last supported speed for that difficulty.
 
 <details>
-<summary><img src="docs/style/expand-ee78a5079cb4.svg" alt="Check the difficulty and mods" width="189" height="21" align="absmiddle"></summary>
+<summary>Check the difficulty and mods</summary>
 
 <p align="center">
   <a href="docs/2.5-en/mod-need.png"><img src="docs/2.5-en/mod-need.png" width="480" alt="DT required"></a><br><br><strong>DT required</strong>
@@ -468,7 +468,7 @@ Results use the speed you actually played. With score history enabled, future pi
 - At the finish, add three more songs or finish for the day.
 
 <details>
-<summary><img src="docs/style/expand-a0b4eeb824ea.svg" alt="Manage a session" width="114" height="21" align="absmiddle"></summary>
+<summary>Manage a session</summary>
 
 <p align="center">
   <a href="docs/2.5-en/open-session.png"><img src="docs/2.5-en/open-session.png" width="756" alt="Free play"></a><br><br><strong>Free play</strong>
@@ -500,7 +500,7 @@ Results use the speed you actually played. With score history enabled, future pi
 </p>
 
 <details>
-<summary><img src="docs/style/expand-b901a5b58406.svg" alt="Apply library filters" width="124" height="21" align="absmiddle"></summary>
+<summary>Apply library filters</summary>
 
 <p align="center">
   <a href="docs/2.5-en/grade-conflict.png"><img src="docs/2.5-en/grade-conflict.png" width="620" alt="Check conflicts"></a><br><br><strong>Check conflicts</strong>
@@ -523,7 +523,7 @@ Ratings stay in the current browser profile. The size check shows saved versions
 Automatic parallelism uses up to 32 threads. Reduced load halves the automatic count. You can also pick a thread count. The time estimate uses recent throughput. Rating pauses during play and resumes at song select. You can also pause and resume manually.
 
 <details>
-<summary><img src="docs/style/expand-15ccb6c82eee.svg" alt="Scan and rate new maps" width="157" height="21" align="absmiddle"></summary>
+<summary>Scan and rate new maps</summary>
 
 <p align="center">
   <a href="docs/2.5-en/library-update.png"><img src="docs/2.5-en/library-update.png" width="582" alt="Update the index"></a><br><br><strong>Update the index</strong>
@@ -552,7 +552,7 @@ Automatic parallelism uses up to 32 threads. Reduced load halves the automatic c
 | Force recalculation | Replace all ratings within the selected scope. |
 
 <details>
-<summary><img src="docs/style/expand-d03ae60c3403.svg" alt="Choose what to calculate" width="161" height="21" align="absmiddle"></summary>
+<summary>Choose what to calculate</summary>
 
 <p align="center">
   <a href="docs/2.5-en/scope-all.png"><img src="docs/2.5-en/scope-all.png" width="580" alt="All maps"></a><br><br><strong>All maps</strong>
@@ -583,7 +583,7 @@ Choose what new maps get by default. Use the library-wide action to extend older
 Open incomplete ratings to see each affected difficulty and mod. Restore the missing map or reconnect, then retry the failed items. Finished ratings remain usable.
 
 <details>
-<summary><img src="docs/style/expand-89e4248e0882.svg" alt="Resolve incomplete ratings" width="173" height="21" align="absmiddle"></summary>
+<summary>Resolve incomplete ratings</summary>
 
 <p align="center">
   <a href="docs/2.5-en/grade-old.png"><img src="docs/2.5-en/grade-old.png" width="620" alt="Old ratings"></a><br><br><strong>Old ratings</strong>
@@ -614,7 +614,7 @@ Choose cards or a list. Sort by RC, LN, stars, title, artist, mapper, difficulty
 </p>
 
 <details>
-<summary><img src="docs/style/expand-7dc53887e092.svg" alt="Browse local maps" width="123" height="21" align="absmiddle"></summary>
+<summary>Browse local maps</summary>
 
 <p align="center">
   <a href="docs/2.5-en/catalogue.png"><img src="docs/2.5-en/catalogue.png" width="756" alt="Eligible maps"></a><br><br><strong>Eligible maps</strong>
@@ -643,7 +643,7 @@ Search by title, map ID, link or a combination of filters. Prefix an ID with `#`
 | `diff=="Another"` | Exact difficulty name |
 
 <details>
-<summary><img src="docs/style/expand-2692f3cf86c3.svg" alt="Search by ID or conditions" width="167" height="21" align="absmiddle"></summary>
+<summary>Search by ID or conditions</summary>
 
 <p align="center">
   <a href="docs/2.5-en/search-id.png"><img src="docs/2.5-en/search-id.png" width="756" alt="Exact ID"></a><br><br><strong>Exact ID</strong>
@@ -668,7 +668,7 @@ A search by title, status or BPM can show a map outside the training filters and
 A favorite stores one difficulty. Queue it again from Favorites. Blocking a song covers every difficulty and rate while preserving the files and history. Search for the song in the blocklist to restore it.
 
 <details>
-<summary><img src="docs/style/expand-626dff7c630b.svg" alt="Manage favorites and blocked songs" width="228" height="21" align="absmiddle"></summary>
+<summary>Manage favorites and blocked songs</summary>
 
 <p align="center">
   <a href="docs/2.5-en/starred.png"><img src="docs/2.5-en/starred.png" width="756" alt="Favorites"></a><br><br><strong>Favorites</strong>
@@ -689,7 +689,7 @@ The CSV starts with the next pick and queue, then includes eligible songs for th
 To export an osu! collection, select `collection.db` and download the copy with the new list appended. Close the game and back up the original before placing the copy in the game folder under the same name.
 
 <details>
-<summary><img src="docs/style/expand-594308950706.svg" alt="Export a selection" width="116" height="21" align="absmiddle"></summary>
+<summary>Export a selection</summary>
 
 <p align="center">
   <a href="docs/2.5-en/star-export.png"><img src="docs/2.5-en/star-export.png" width="580" alt="Export favorites"></a><br><br><strong>Export favorites</strong>
@@ -712,7 +712,7 @@ To export an osu! collection, select `collection.db` and download the copy with 
 </p>
 
 <details>
-<summary><img src="docs/style/expand-5b36182e5fc3.svg" alt="Browse recommended packs" width="180" height="21" align="absmiddle"></summary>
+<summary>Browse recommended packs</summary>
 
 <p align="center">
   <a href="docs/2.5-en/series-list.png"><img src="docs/2.5-en/series-list.png" width="756" alt="Series by category"></a><br><br><strong>Series by category</strong>
@@ -740,7 +740,7 @@ The catalog contains **6,604 unique sets** and **77,993 difficulties**. A set ca
 - Preview local audio from your library or choose a file.
 
 <details>
-<summary><img src="docs/style/expand-d6d8177cd4cb.svg" alt="Explore other sources" width="137" height="21" align="absmiddle"></summary>
+<summary>Explore other sources</summary>
 
 <p align="center">
   <a href="docs/2.5-en/pack-threads.png"><img src="docs/2.5-en/pack-threads.png" width="756" alt="Community posts"></a><br><br><strong>Community posts</strong>
@@ -776,7 +776,7 @@ The catalog contains **6,604 unique sets** and **77,993 difficulties**. A set ca
 </p>
 
 <details>
-<summary><img src="docs/style/expand-6afec70152a3.svg" alt="Install packs in a batch" width="149" height="21" align="absmiddle"></summary>
+<summary>Install packs in a batch</summary>
 
 <p align="center">
   <a href="docs/2.5-en/pack-queue.png"><img src="docs/2.5-en/pack-queue.png" width="756" alt="Download queue"></a><br><br><strong>Download queue</strong>
@@ -797,7 +797,7 @@ Downloads start with Sayobot. If the mirror lacks a source, Coach uses the offic
 Pause after the current pack, cancel one item, stop the queue or resume. Leave PulseBridge running when closing the browser. Reopen the panel to check progress.
 
 <details>
-<summary><img src="docs/style/expand-64c929709241.svg" alt="Pause and resume the queue" width="180" height="21" align="absmiddle"></summary>
+<summary>Pause and resume the queue</summary>
 
 <p align="center">
   <a href="docs/2.5-en/install-paused-before-close.png"><img src="docs/2.5-en/install-paused-before-close.png" width="756" alt="Pause after this pack"></a><br><br><strong>Pause after this pack</strong>
@@ -837,7 +837,7 @@ Under <img src="docs/style/action-2086d8bc7a5e.svg" alt="Library → Rate practi
 </p>
 
 <details>
-<summary><img src="docs/style/expand-45c1720d1115.svg" alt="Create a full-length rate" width="153" height="21" align="absmiddle"></summary>
+<summary>Create a full-length rate</summary>
 
 <p align="center">
   <a href="docs/2.5-en/rate-main.png"><img src="docs/2.5-en/rate-main.png" width="456" alt="Rate settings"></a><br><br><strong>Rate settings</strong>
@@ -862,7 +862,7 @@ Under <img src="docs/style/action-2086d8bc7a5e.svg" alt="Library → Rate practi
 | Speed up one passage | Select both options and check the section and rates before generating. |
 
 <details>
-<summary><img src="docs/style/expand-8d42b56b06e4.svg" alt="Practice a passage or a range of rates" width="238" height="21" align="absmiddle"></summary>
+<summary>Practice a passage or a range of rates</summary>
 
 <p align="center">
   <a href="docs/2.5-en/rate-section.png"><img src="docs/2.5-en/rate-section.png" width="635" alt="Section repeats"></a><br><br><strong>Section repeats</strong>
@@ -877,7 +877,7 @@ Under <img src="docs/style/action-2086d8bc7a5e.svg" alt="Library → Rate practi
 If the read fails, check PulseBridge and try again. A manually selected audio file must match the name in the beatmap. You can cancel an active job. If the panel saves an `.osz`, open it in osu! to import it.
 
 <details>
-<summary><img src="docs/style/expand-bccbbc815be7.svg" alt="Finish a rate job" width="106" height="21" align="absmiddle"></summary>
+<summary>Finish a rate job</summary>
 
 <p align="center">
   <a href="docs/2.5-en/rate-read-error.png"><img src="docs/2.5-en/rate-read-error.png" width="700" alt="Read error"></a><br><br><strong>Read error</strong>
@@ -908,7 +908,7 @@ Choose a date, then select a play for details or open Trends for the same map. L
 </p>
 
 <details>
-<summary><img src="docs/style/expand-42d4bf610ded.svg" alt="Review the day" width="100" height="21" align="absmiddle"></summary>
+<summary>Review the day</summary>
 
 <p align="center">
   <a href="docs/2.5-en/daily-trends.png"><img src="docs/2.5-en/daily-trends.png" width="483" alt="Daily trends"></a><br><br><strong>Daily trends</strong>
@@ -933,7 +933,7 @@ Eligible plays enter the training log. Other maps may still show a result overla
 In the daily chart, the per-play view shows one point per song. Filter by pattern or open a point for details. The grouped view combines several plays per point. Adjust the group size to compare map difficulty, dan score, Etterna, ACC, MAX rate and timing.
 
 <details>
-<summary><img src="docs/style/expand-07a2bdb9bc1c.svg" alt="Compare individual plays" width="161" height="21" align="absmiddle"></summary>
+<summary>Compare individual plays</summary>
 
 <p align="center">
   <a href="docs/2.5-en/one-day.png"><img src="docs/2.5-en/one-day.png" width="756" alt="One point per play"></a><br><br><strong>One point per play</strong>
@@ -958,7 +958,7 @@ In the daily chart, the per-play view shows one point per song. Filter by patter
 </p>
 
 <details>
-<summary><img src="docs/style/expand-25e4f6c07346.svg" alt="Track progress by pattern" width="161" height="21" align="absmiddle"></summary>
+<summary>Track progress by pattern</summary>
 
 <p align="center">
   <a href="docs/2.5-en/log-form.png"><img src="docs/2.5-en/log-form.png" width="456" alt="Form"></a><br><br><strong>Form</strong>
@@ -977,7 +977,7 @@ Song history separates difficulties and speeds. Compare the best, most recent an
 Hold analysis includes completed RC maps containing holds. Filter by lane, duration or song to review presses, releases, early and late hits and repeated presses. The map supplies the hold count. Input events supply the timing. Local replays can fill gaps in older records.
 
 <details>
-<summary><img src="docs/style/expand-1886d9bdbf08.svg" alt="Review a song or hold notes" width="180" height="21" align="absmiddle"></summary>
+<summary>Review a song or hold notes</summary>
 
 <p align="center">
   <a href="docs/2.5-en/log-song.png"><img src="docs/2.5-en/log-song.png" width="683" alt="Song history"></a><br><br><strong>Song history</strong>
@@ -1003,7 +1003,7 @@ Open the course breakdown in song history. Coach recognizes Marathon difficultie
 4. Forecasts use up to ten recent attempts and require at least three results per song. Set the course as today's focus to train the relevant patterns.
 
 <details>
-<summary><img src="docs/style/expand-acc9113f4208.svg" alt="Analyze a dan course" width="136" height="21" align="absmiddle"></summary>
+<summary>Analyze a dan course</summary>
 
 <p align="center">
   <a href="docs/2.5-en/course-log.png"><img src="docs/2.5-en/course-log.png" width="456" alt="Challenge history"></a><br><br><strong>Challenge history</strong>
@@ -1026,7 +1026,7 @@ Start playback in osu! and let Coach locate the active replay. When the `.osr` m
 Use PulseBridge to read local scores, select `Data/r` or import one `.osr`. Review missing scores and import selected plays as free play. Fill missing timing on existing records separately.
 
 <details>
-<summary><img src="docs/style/expand-8344f85abf5c.svg" alt="Review a replay and recover plays" width="218" height="21" align="absmiddle"></summary>
+<summary>Review a replay and recover plays</summary>
 
 <p align="center">
   <a href="docs/2.5-en/sample-4k-replay.png"><img src="docs/2.5-en/sample-4k-replay.png" width="480" alt="In-game replay"></a><br><br><strong>In-game replay</strong>
@@ -1078,7 +1078,7 @@ In shortcut settings, enable training shortcuts. Select a field and press a new 
 </p>
 
 <details>
-<summary><img src="docs/style/expand-343e93921e76.svg" alt="Configure shortcuts" width="123" height="21" align="absmiddle"></summary>
+<summary>Configure shortcuts</summary>
 
 <p align="center">
   <a href="docs/2.5-en/key-config.png"><img src="docs/2.5-en/key-config.png" width="456" alt="Key bindings"></a><br><br><strong>Key bindings</strong>
@@ -1101,7 +1101,7 @@ In shortcut settings, enable training shortcuts. Select a field and press a new 
 3. In tosu 4.27, right-click the card and choose **interact**. Click an action to skip, change difficulty or switch to free play. Collapse the menu to a handle.
 
 <details>
-<summary><img src="docs/style/expand-62c38c14a6d4.svg" alt="Use the menu in tosu" width="135" height="21" align="absmiddle"></summary>
+<summary>Use the menu in tosu</summary>
 
 <p align="center">
   <a href="docs/2.5-en/menu-tosu.png"><img src="docs/2.5-en/menu-tosu.png" width="756" alt="Menu overlay"></a><br><br><strong>Menu overlay</strong>
@@ -1156,7 +1156,7 @@ Under <img src="docs/style/action-f1aa5ac92506.svg" alt="ACC colors" width="81" 
 Set each pattern color individually. Edit the KPS palette and rainbow gradient separately. Each color group has its own reset.
 
 <details>
-<summary><img src="docs/style/expand-4206369e93f4.svg" alt="Configure live stats" width="125" height="21" align="absmiddle"></summary>
+<summary>Configure live stats</summary>
 
 <p align="center">
   <a href="docs/2.5-en/display.png"><img src="docs/2.5-en/display.png" width="756" alt="Display options"></a><br><br><strong>Display options</strong>
@@ -1196,7 +1196,7 @@ Set each pattern color individually. Edit the KPS palette and rainbow gradient s
 | Full details | Overall scores, lanes and judgments. |
 
 <details>
-<summary><img src="docs/style/expand-3ec6e5b2adcb.svg" alt="Compare result layouts" width="147" height="21" align="absmiddle"></summary>
+<summary>Compare result layouts</summary>
 
 <p align="center">
   <a href="docs/2.5-en/results-picker.png"><img src="docs/2.5-en/results-picker.png" width="496" alt="Layout picker"></a><br><br><strong>Layout picker</strong>
@@ -1233,7 +1233,7 @@ From 5K onward, choose a row or a staggered layout. 7K defaults to one row. Its 
 | Glow threshold per key (CPS) | 20 | 19 | 18 | 16 | 14 | 12 | 10 |
 
 <details>
-<summary><img src="docs/style/expand-ea972ea768d1.svg" alt="Compare 7K and 10K layouts" width="183" height="21" align="absmiddle"></summary>
+<summary>Compare 7K and 10K layouts</summary>
 
 <p align="center">
   <a href="docs/2.5-en/sample-7k-lanes.png"><img src="docs/2.5-en/sample-7k-lanes.png" width="480" alt="7K row"></a><br><br><strong>7K row</strong>
@@ -1286,7 +1286,7 @@ Choose song select, play, results or an extra scene. Click the preview or <img s
 Choose a dark, translucent or transparent surface. The moving top bar has its own control. The plugin settings in tosu control animation and glow.
 
 <details>
-<summary><img src="docs/style/expand-93d6fcb41687.svg" alt="Choose a theme" width="102" height="21" align="absmiddle"></summary>
+<summary>Choose a theme</summary>
 
 <p align="center">
   <a href="docs/2.5-en/theme-green.png"><img src="docs/2.5-en/theme-green.png" width="756" alt="Ion Green"></a><br><br><strong>Ion Green</strong>
@@ -1324,7 +1324,7 @@ Choose a dark, translucent or transparent surface. The moving top bar has its ow
 | Preview and save | Preview the final appearance. Save with `Ctrl + S`. Esc exits the editor. |
 
 <details>
-<summary><img src="docs/style/expand-1edf3a52b14d.svg" alt="Move and hide elements" width="154" height="21" align="absmiddle"></summary>
+<summary>Move and hide elements</summary>
 
 <p align="center">
   <a href="docs/2.5-en/edit-view.png"><img src="docs/2.5-en/edit-view.png" width="756" alt="Layout editor"></a><br><br><strong>Layout editor</strong>
@@ -1351,7 +1351,7 @@ Choose a dark, translucent or transparent surface. The moving top bar has its ow
 Double-click a fixed label or press F2 to edit it. Select a preset font or type an installed font name. Replace an element with a PNG, JPG or WebP up to 12 MB. Restore the element to return to its original content.
 
 <details>
-<summary><img src="docs/style/expand-8882a0623680.svg" alt="Customize text and images" width="173" height="21" align="absmiddle"></summary>
+<summary>Customize text and images</summary>
 
 <p align="center">
   <a href="docs/2.5-en/rename-item.png"><img src="docs/2.5-en/rename-item.png" width="756" alt="Edit a label"></a><br><br><strong>Edit a label</strong>
@@ -1378,7 +1378,7 @@ Double-click a fixed label or press F2 to edit it. Select a preset font or type 
 Song select, live layouts, replay, six result layouts, completion, the menu, notifications and mod warnings each have separate settings.
 
 <details>
-<summary><img src="docs/style/expand-b5e6b21ede1f.svg" alt="Edit live scenes" width="104" height="21" align="absmiddle"></summary>
+<summary>Edit live scenes</summary>
 
 <p align="center">
   <a href="docs/2.5-en/layout-select.png"><img src="docs/2.5-en/layout-select.png" width="756" alt="Song select"></a><br><br><strong>Song select</strong>
@@ -1403,7 +1403,7 @@ Song select, live layouts, replay, six result layouts, completion, the menu, not
 </details>
 
 <details>
-<summary><img src="docs/style/expand-e3833385ea3c.svg" alt="Edit results" width="76" height="21" align="absmiddle"></summary>
+<summary>Edit results</summary>
 
 <p align="center">
   <a href="docs/2.5-en/layout-summary.png"><img src="docs/2.5-en/layout-summary.png" width="756" alt="Summary"></a><br><br><strong>Summary</strong>
@@ -1432,7 +1432,7 @@ Song select, live layouts, replay, six result layouts, completion, the menu, not
 </details>
 
 <details>
-<summary><img src="docs/style/expand-078a23df6ced.svg" alt="Edit other scenes" width="111" height="21" align="absmiddle"></summary>
+<summary>Edit other scenes</summary>
 
 <p align="center">
   <a href="docs/2.5-en/layout-finish.png"><img src="docs/2.5-en/layout-finish.png" width="756" alt="Session complete"></a><br><br><strong>Session complete</strong>
@@ -1477,7 +1477,7 @@ Song select, live layouts, replay, six result layouts, completion, the menu, not
 Switch between English and Simplified Chinese in Settings. <img src="docs/style/action-3512063099aa.svg" alt="Display and tips" width="118" height="23" align="absmiddle"> controls first-visit guidance and issue alerts. The lower-left corner shows one message at a time, with guidance first. Close the current message with × or dismiss that type permanently. Reset tips to bring them back.
 
 <details>
-<summary><img src="docs/style/expand-82c147358ea9.svg" alt="Set the language and tips" width="161" height="21" align="absmiddle"></summary>
+<summary>Set the language and tips</summary>
 
 <p align="center">
   <a href="docs/2.5-en/language-en.png"><img src="docs/2.5-en/language-en.png" width="756" alt="English panel"></a><br><br><strong>English panel</strong>
@@ -1500,7 +1500,7 @@ Switch between English and Simplified Chinese in Settings. <img src="docs/style/
 Detailed settings bring library access, ratings, plans, rates, packs, play, results, shortcuts and general options together. They use the same values as their individual pages.
 
 <details>
-<summary><img src="docs/style/expand-d4f9e5c58a70.svg" alt="Browse detailed settings" width="158" height="21" align="absmiddle"></summary>
+<summary>Browse detailed settings</summary>
 
 <p align="center">
   <a href="docs/2.5-en/detail-library.png"><img src="docs/2.5-en/detail-library.png" width="729" alt="Library"></a><br><br><strong>Library</strong>
@@ -1535,7 +1535,7 @@ Copy the browser source URL into OBS. Start with **480 × 282** and scale to fit
 Run the connection check in Settings. If you share the diagnostic output, review it first.
 
 <details>
-<summary><img src="docs/style/expand-95e5e4ee59e8.svg" alt="Set up OBS and check connections" width="222" height="21" align="absmiddle"></summary>
+<summary>Set up OBS and check connections</summary>
 
 <p align="center">
   <a href="docs/2.5-en/obs-source.png"><img src="docs/2.5-en/obs-source.png" width="534" alt="Browser source"></a><br><br><strong>Browser source</strong>
@@ -1558,7 +1558,7 @@ Run the connection check in Settings. If you share the diagnostic output, review
 </p>
 
 <details>
-<summary><img src="docs/style/expand-cef91d5bb295.svg" alt="Move your training data" width="149" height="21" align="absmiddle"></summary>
+<summary>Move your training data</summary>
 
 <p align="center">
   <a href="docs/2.5-en/backup-export.png"><img src="docs/2.5-en/backup-export.png" width="582" alt="Export a backup"></a><br><br><strong>Export a backup</strong>
@@ -1571,7 +1571,7 @@ Run the connection check in Settings. If you share the diagnostic output, review
 Check manually or enable automatic update checks. Read the release notes, skip a version, download the ZIP or open the updater. Save pending changes and finish the current song before installing.
 
 <details>
-<summary><img src="docs/style/expand-0075a6c13a74.svg" alt="Check for updates" width="114" height="21" align="absmiddle"></summary>
+<summary>Check for updates</summary>
 
 <p align="center">
   <a href="docs/2.5-en/versions.png"><img src="docs/2.5-en/versions.png" width="582" alt="Installed version"></a><br><br><strong>Installed version</strong>
@@ -1601,7 +1601,7 @@ Check manually or enable automatic update checks. Read the release notes, skip a
 | A panel is already open | Return to the original tab. A new tab can take over when the original closes. |
 
 <details>
-<summary><img src="docs/style/expand-6f6e83bd0499.svg" alt="Troubleshoot a connection" width="166" height="21" align="absmiddle"></summary>
+<summary>Troubleshoot a connection</summary>
 
 <p align="center">
   <a href="docs/2.5-en/tosu-dropped.png"><img src="docs/2.5-en/tosu-dropped.png" width="756" alt="tosu disconnected"></a><br><br><strong>tosu disconnected</strong>
@@ -1672,5 +1672,7 @@ Coach Pulse is an independent training tool. Ratings, Etterna scores, dan scores
 The software is provided as is. You assume the risks of using, modifying and distributing it. To the extent permitted by applicable law, the author and publisher accept no liability for account actions, data loss, conflicts or other problems or losses arising from its use.
 
 The project code was built by ChatGPT 6.3 Astra.
+
+[English (TXT)](DISCLAIMER.txt)　[简体中文 (TXT)](%E5%85%8D%E8%B4%A3%E5%A3%B0%E6%98%8E.txt)
 
 by homeaster

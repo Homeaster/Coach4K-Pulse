@@ -1,0 +1,11 @@
+Coach Pulse 2.5 Beta Disclaimer
+
+You may use, copy, modify and redistribute the original project code and release package, including modified versions. Third-party components retain their own copyrights and licenses. Keep the corresponding notices when redistributing them.
+
+Coach Pulse is an independent training tool. Ratings, Etterna scores, dan scores and lane statistics are training aids. The game record determines the official result. Check the rules of your platform and competitions before use.
+
+The software is provided as is. You assume the risks of using, modifying and distributing it. To the extent permitted by applicable law, the author and publisher accept no liability for account actions, data loss, conflicts or other problems or losses arising from its use.
+
+The project code was built by ChatGPT 6.3 Astra.
+
+by homeaster
