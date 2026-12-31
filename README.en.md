@@ -6,9 +6,7 @@ Coach Pulse is an osu!mania training plugin for [tosu](https://github.com/tosuap
 
 **[Download 2.5 Beta](https://github.com/Homeaster/Coach4K-Pulse/releases/download/v2.5.0-beta.1/Coach-Pulse-2.5-Beta.zip)**　[Install](#getting-started)　[Open panel](http://127.0.0.1:24050/Coach4K-Pulse/control.html)　[Shortcuts](#shortcuts)　[FAQ](#faq)　[2.4 stable](https://github.com/Homeaster/Coach4K-Pulse/releases/tag/v2.4.0)
 
-<p align="center">
-  <a href="docs/2.5-en/sample-4k-lanes.png"><img src="docs/2.5-en/sample-4k-lanes.png" width="480" alt="Lane KPS and timing"></a><br><br><strong>Lane KPS and timing</strong>
-</p>
+![Song selection, live KPS and timing, and per-lane results (sample data)](docs/overview.en.png)
 
 **Windows**　osu!stable　tosu　**4K** by default
 

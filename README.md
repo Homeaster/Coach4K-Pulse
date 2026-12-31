@@ -6,9 +6,7 @@ Coach Pulse 是一款基于 [tosu](https://github.com/tosuapp/tosu/releases) 的
 
 **[下载 2.5 Beta](https://github.com/Homeaster/Coach4K-Pulse/releases/download/v2.5.0-beta.1/Coach-Pulse-2.5-Beta.zip)**　[安装与升级](#开始训练)　[打开训练面板](http://127.0.0.1:24050/Coach4K-Pulse/control.html)　[快捷键](#快捷键)　[常见问题](#常见问题)　[2.4 稳定版](https://github.com/Homeaster/Coach4K-Pulse/releases/tag/v2.4.0)
 
-<p align="center">
-  <a href="docs/2.5/sample-4k-lanes.png"><img src="docs/2.5/sample-4k-lanes.png" width="480" alt="每轨打击偏移和 KPS"></a><br><br><strong>每轨打击偏移和 KPS</strong>
-</p>
+![选歌推荐、打歌时的分轨 KPS 与结算偏移（模拟数据）](docs/overview.png)
 
 **Windows**　osu!stable　tosu　默认 **4K**
 

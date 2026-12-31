@@ -1,4 +1,5 @@
-Coach Pulse 2.5 Beta Disclaimer
+Coach Pulse 2.5 Beta
+Disclaimer
 
 You may use, copy, modify and redistribute the original project code and release package, including modified versions. Third-party components retain their own copyrights and licenses. Keep the corresponding notices when redistributing them.
 
