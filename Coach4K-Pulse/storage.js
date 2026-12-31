@@ -1,4 +1,4 @@
-import {Reader} from './chart.js?v=240'
+import {Reader} from './chart.js?v=250'
 export class Cache{
  async start(){
   this.db=await new Promise((ok,bad)=>{
@@ -57,23 +57,10 @@ export function openFile(accept,multiple=false){
 }
 export const pathKey=(folder,name)=>(folder.replace(/[. ]+$/,'')+'/'+name).toLowerCase()
 export async function songFiles(){
- const input=document.createElement('input')
- if(!('webkitdirectory' in input))throw Error('请启动 osu!stable 和 tosu，选择 osu!.db 读取谱面。')
- const list=await new Promise((ok,bad)=>{
-   input.type='file';input.webkitdirectory=true;input.multiple=true;input.accept='.osu'
-   input.onchange=()=>ok(input.files)
-   input.oncancel=()=>bad(new DOMException('已取消','AbortError'))
-   input.click()
- })
- const charts=new Map()
- for(let i=0;i<list.length;i++){
-   const file=list[i]
-   if(!/\.osu$/i.test(file.name))continue
-   const parts=file.webkitRelativePath.split('/')
-   if(parts.length===3)charts.set(pathKey(parts[1],parts[2]),file)
- }
- if(!charts.size)throw Error('请选择 Songs 本身，文件夹下要有谱面子目录。')
- return charts
+ const {songReader,resetSongReader}=await import('./nativeSongs.js')
+ resetSongReader()
+ if(!await songReader())throw Error('请打开 PulseBridge.exe，再点「连接 PulseBridge」。')
+ return {nativeSongs:true}
 }
 export async function directory(id){
  if(typeof window.showDirectoryPicker!=='function')throw Error(id==='replays'?'请点击「导入 .osr」选择回放。':'请点击「选择 osu!.db」连接曲库。')
@@ -107,7 +94,8 @@ export function mergedCollection(raw,date,list){
    for(let j=0;j<k;j++)f.text(true)
  }
  if(f.i!==f.u.length)throw Error('收藏夹内容不完整。')
- let title='Coach4K '+date,j=1
- while(names.has(title))title='Coach4K '+date+' ('+(++j)+')'
+ const prefix=(list[0].columns??4)===4?'Coach4K ':'Pulse '+list[0].columns+'K '
+ let title=prefix+date,j=1
+ while(names.has(title))title=prefix+date+' ('+(++j)+')'
  return new Blob([number(ver),number(n+1),f.u.slice(8),string(title),number(list.length),...list.map(a=>string(a.md))],{type:'application/octet-stream'})
 }

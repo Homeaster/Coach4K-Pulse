@@ -18,6 +18,20 @@ body[data-bg="透明"] #panel:not([data-tint]){background:none;box-shadow:none;b
 .logo svg{display:block;width:100%;height:100%}
 .brand{font:italic 900 18px/24px 'Arial Black','Segoe UI';letter-spacing:.3px}
 .scene{font:700 10.5px/15px 'Segoe UI',sans-serif;letter-spacing:1.7px;color:var(--muted)}
+.reviewRate,.reviewSummary{font:750 17px/24px 'Segoe UI',sans-serif;font-variant-numeric:tabular-nums}
+.reviewRate{color:var(--hot)}
+.reviewState{color:var(--muted);font-size:14px}
+.reviewAcc,.reviewKps,.reviewDelay{font-weight:800;font-size:19px;font-variant-numeric:tabular-nums}
+.reviewDelay{font-size:14px}
+.reviewKps:after{content:' KPS';font-size:.56em}
+#hud[data-style="replay"] .grade{font-size:10px}
+#hud[data-style="replay"] .count{font-size:14px}
+#hud[data-style="replay"][data-order="stagger"] :is(.reviewAcc,.reviewKps){font-size:14px}
+#hud[data-style="replay"][data-order="stagger"] .reviewDelay{font-size:11px}
+#hud[data-style="replay"].slim :is(.reviewAcc,.reviewKps){font-size:13px}
+#hud[data-style="replay"].slim .reviewDelay{font-size:11px}
+#hud[data-style="replay"].tight :is(.reviewAcc,.reviewKps,.reviewDelay){font-size:10.5px}
+#hud[data-style="replay"].tight .reviewAcc.long{font-size:9px}
 .tag{font-size:14px;font-weight:650;max-width:219px}
 .label,.ln,.scoreLabel,.legend,.detail,.diff,.bid{font-size:13px;color:var(--muted)}
 .label,.ln,.scoreLabel,.legend{font-weight:600}
@@ -28,6 +42,7 @@ body[data-bg="透明"] #panel:not([data-tint]){background:none;box-shadow:none;b
 .score.long{font-size:14px}.tier.long{font-size:11.5px}
 .kind,.rank{font-size:46px;font-weight:800;letter-spacing:-1.5px}
 .kind{font-style:italic}
+.kind .staminaBadge{display:inline-block;margin-left:.48em;padding:.14em .43em .22em;background:linear-gradient(110deg,#100709,#390910);border:1px solid currentColor;border-radius:.33em;color:var(--pulse-Stamina,#bb1f35);font-size:.32em;font-weight:750;line-height:1.1;letter-spacing:.01em;font-style:normal;vertical-align:baseline}
 .kind.long{font-size:39px}.rank.long{font-size:31px}
 .mod{font-size:13px;font-weight:800;padding:4px 7px;color:var(--hot);border-radius:5px;border:1px solid #b7ff632e;background:#a9ff750d}
 .title{font-size:18px;font-weight:700;max-width:290px}
@@ -42,6 +57,7 @@ body[data-bg="透明"] #panel:not([data-tint]){background:none;box-shadow:none;b
 .hit{font-size:25px;font-weight:800;letter-spacing:-.4px}
 .hit.long{font-size:20px}
 .rate,.number,.keyMean{font:italic 900 81px/1.12 'Segoe UI',Arial;letter-spacing:-3px}
+.rate.triple{font-size:64px}
 .kpsUnit{font:italic 900 29px 'Segoe UI';letter-spacing:1px}
 .kpsUnit.waiting{font:600 14px 'Segoe UI','Microsoft YaHei UI';color:var(--muted);letter-spacing:0}
 .metric{font-size:16px;font-weight:700}
@@ -52,6 +68,8 @@ body[data-bg="透明"] #panel:not([data-tint]){background:none;box-shadow:none;b
 .key{font:800 15px/23px 'Segoe UI';text-align:center;max-width:51px;min-width:28px;color:#f1f4ff;padding:0 3px;border:1px solid #cccfff31;background:#080b165e;border-radius:5px}
 .key.long{font-size:10px}
 .key.pressed{color:#071420;background:var(--hot);box-shadow:0 0 12px #aaffb426}
+#hud .key[data-judged]{color:#071420;background:var(--judge);border-color:var(--judge)}
+#hud .key[data-judged].pressed{box-shadow:0 0 9px var(--judge)}
 .delay{font-size:15px;font-weight:700;letter-spacing:-.2px}
 .number{font-size:50px;letter-spacing:-1.8px;padding-inline:.12em}
 .percent,.accMean{font-size:25px;font-weight:800;letter-spacing:-.8px}
@@ -78,9 +96,7 @@ body[data-bg="透明"] #panel:not([data-tint]){background:none;box-shadow:none;b
 .count{font-size:20px;font-weight:800}
 .keyMean{font-size:32px;letter-spacing:-1px;padding:0 .12em}
 .accMean{font-size:22px}.accMean.long{font-size:20px}
-#hud [data-award]:not([data-award=""]){border-radius:6px;padding:0 3px}
-#hud [data-award]:not([data-award=""])::after{inset:-1px -1px;padding:1.6px}
-#hud [data-piece][data-award]{position:absolute}
+#hud [data-piece][data-award]:not([data-award=""]){padding:0 .1em}
 #hud #rate[data-kps]{margin:0}
 .songName{font-size:14px;font-weight:650;max-width:202px}
 .songType{max-width:99px;color:var(--alt);font-size:12px;font-weight:700}
@@ -91,6 +107,39 @@ body[data-bg="透明"] #panel:not([data-tint]){background:none;box-shadow:none;b
 [data-style="all"] .count{font-size:15px}
 [data-style="all"] .miniScore.long{font-size:13px}
 .action,.quick{font-size:13px;color:#d8dcee}
+#hud.wide .finger,#hud.wide .samples{font-size:10.5px}
+#hud.wide .key{font-size:13px;line-height:19px;max-width:34px;min-width:25px}
+#hud.wide .key.long{font-size:9px}
+#hud.wide .delay{font-size:12px}
+#hud.wide :is(.percent,.accMean){font-size:19px;letter-spacing:-.55px}
+#hud.wide :is(.percent,.accMean).long{font-size:16px}
+#hud.wide .keyMean{font-size:25px}
+#hud.dense .number,#hud[data-order="stagger"] .number{font-size:34px}
+#hud.dense .keyMean{font-size:21px}
+#hud.dense .rowLabel{font-size:12px}
+#hud.dense .barValue{font-size:13px}
+#hud.dense :is(.barValue,.rowLabel){line-height:1}
+#hud[data-columns="10"] :is(.barValue,.rowLabel){font-size:11.5px}
+#hud.slim .number{font-size:32px}
+#hud.slim :is(.percent,.accMean){font-size:15px}
+#hud.slim :is(.percent,.accMean).long{font-size:13px}
+#hud.slim .keyMean{font-size:18px}
+#hud.slim .padNumber{font-size:16px}
+#hud.tight :is(.percent,.accMean){font-size:12px}
+#hud.tight :is(.percent,.accMean).long{font-size:10.5px}
+#hud.tight .keyMean,#hud.tight .padNumber{font-size:13px}
+#hud.tight .delay{font-size:10px}
+#hud.tight .number{font-size:24px}
+#hud[data-order="stagger"][data-columns="10"] :is(.percent,.accMean).long{font-size:14px}
+#hud.wide[data-style="all"] :is(.hint,.grade){font-size:10px}
+#hud.wide[data-style="all"] .count{font-size:11.5px}
+#hud.wide[data-style="all"] .miniScore{font-size:13px}
+#hud.wide[data-style="all"] .songName{font-size:12px}
+#hud.wide[data-style="all"] .cell{font-size:12px}
+#hud.dense[data-style="all"] :is(.cell,.finger){font-size:11px;line-height:1.02}
+#hud[data-columns="9"][data-style="all"] :is(.cell,.finger),#hud[data-columns="10"][data-style="all"] :is(.cell,.finger){font-size:10.5px}
+#chartGrade,#rank,.ln{max-width:182px;text-overflow:ellipsis;overflow:hidden}
+#chartGrade,.ln{max-width:103px}
 .message{font-weight:700;font-size:19px;max-width:434px}
 #openPanel{position:fixed;right:18px;top:18px;font:700 15px "Segoe UI",sans-serif;color:#111827;background:var(--hot);border-radius:10px;padding:11px 20px;text-decoration:none}
 #hud [data-tint]{color:var(--tint)!important}
@@ -110,3 +159,22 @@ body[data-bg="透明"] #panel:not([data-tint]){background:none;box-shadow:none;b
 body:not(.still,.editing) #scan:not([data-fixed]){animation:scan 8s ease-in-out infinite alternate}
 @keyframes scan{to{margin-left:var(--travel)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+#hud [data-piece][data-picture]{
+  background:var(--image) no-repeat center/contain!important;border:0!important;box-shadow:none!important;
+  color:transparent!important;text-shadow:none!important;padding:0!important;overflow:hidden!important;
+  max-width:480px!important;min-width:0!important;min-height:0!important;filter:none!important;border-radius:0!important;
+  animation:none!important;font-size:0!important
+}
+#hud [data-piece][data-picture]>*{visibility:hidden}
+#hud [data-piece][data-picture]::after,#hud [data-piece][data-picture]::before{display:none!important}
+#hud #panel[data-picture]{background-size:cover!important;border-radius:20px 5px!important}
+#hud[data-style=keys] .action{max-width:108px;overflow:hidden;text-overflow:ellipsis}
+#hud[data-style=finish] .finishNote:empty{min-width:110px;min-height:14px}
+
+
+#hud.compactMenu>[data-piece]{display:none!important}
+#hud .menuHandle{position:absolute;left:4px;top:22px;display:block;background:var(--a);color:var(--hot);font:600 15px/1.2 "Segoe UI","Microsoft YaHei UI",sans-serif;border:1px solid var(--line);padding:10px 16px;border-radius:12px;cursor:pointer;pointer-events:auto}
+#hud .menuHandle:hover{border-color:var(--hot)}
+:lang(en) #hud[data-style=keys] .action{font-size:12px;letter-spacing:-.12px}
+

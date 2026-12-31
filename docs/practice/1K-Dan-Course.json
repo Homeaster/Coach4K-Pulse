@@ -1,0 +1,233 @@
+{
+ "beatmapsets": [
+  {
+   "id": 2252601,
+   "artist": "BilliumMoto feat. sonniet",
+   "title": "VOCAT1ON",
+   "creator": "Sparxe",
+   "status": "graveyard",
+   "play_count": 173,
+   "source": "1K Dan Course",
+   "beatmaps": [
+    {
+     "id": 4791095,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 171,
+     "difficulty_rating": 6.53826,
+     "count_circles": 1995,
+     "count_sliders": 55,
+     "version": "[1K] 1NF1N1TY"
+    }
+   ]
+  },
+  {
+   "id": 2252609,
+   "artist": "ZxNX",
+   "title": "PASS1ON",
+   "creator": "Sparxe",
+   "status": "graveyard",
+   "play_count": 39,
+   "source": "1K Dan Course",
+   "beatmaps": [
+    {
+     "id": 4791104,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 155,
+     "difficulty_rating": 6.12199,
+     "count_circles": 1006,
+     "count_sliders": 495,
+     "version": "[1K] 1NF1N1TY"
+    }
+   ]
+  },
+  {
+   "id": 2239702,
+   "artist": "VeetaCrush",
+   "title": "Alcyonelegy",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 55,
+   "source": "1K Dan Course",
+   "beatmaps": [
+    {
+     "id": 4759879,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 117,
+     "difficulty_rating": 5.63995,
+     "count_circles": 1313,
+     "count_sliders": 0,
+     "version": "[1K] Ethereal Threnody"
+    }
+   ]
+  },
+  {
+   "id": 2254548,
+   "artist": "Sydosys",
+   "title": "MISS1ON",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 75,
+   "source": "1K Dan Course",
+   "beatmaps": [
+    {
+     "id": 4795848,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 138,
+     "difficulty_rating": 5.63292,
+     "count_circles": 1521,
+     "count_sliders": 0,
+     "version": "[1K] 1NF1N1TY"
+    }
+   ]
+  },
+  {
+   "id": 2254553,
+   "artist": "Frums",
+   "title": "PROFESS1ON",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 159,
+   "source": "1K Dan Course",
+   "beatmaps": [
+    {
+     "id": 4795863,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 172,
+     "difficulty_rating": 5.62095,
+     "count_circles": 0,
+     "count_sliders": 1238,
+     "version": "[1K] 1NF1N1TY"
+    }
+   ]
+  },
+  {
+   "id": 2249570,
+   "artist": "Aquellex",
+   "title": "Ozoneflux",
+   "creator": "Sparxe",
+   "status": "graveyard",
+   "play_count": 15,
+   "source": "1K Dan Course",
+   "beatmaps": [
+    {
+     "id": 4783826,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 130,
+     "difficulty_rating": 5.24655,
+     "count_circles": 1474,
+     "count_sliders": 10,
+     "version": "[1K] Fluctuating Finger"
+    }
+   ]
+  },
+  {
+   "id": 2239701,
+   "artist": "Nirotiy",
+   "title": "Series Planet Exploration - Dione -",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 46,
+   "source": "1K Dan Course",
+   "beatmaps": [
+    {
+     "id": 4759878,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 171,
+     "difficulty_rating": 5.10785,
+     "count_circles": 1034,
+     "count_sliders": 459,
+     "version": "[1K] Saturnian Encounter"
+    }
+   ]
+  },
+  {
+   "id": 2249563,
+   "artist": "Trina Lydia",
+   "title": "TETRATONE ALTiSSiMO",
+   "creator": "Sparxe",
+   "status": "graveyard",
+   "play_count": 280,
+   "source": "1K Dan Course",
+   "beatmaps": [
+    {
+     "id": 4783804,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 131,
+     "difficulty_rating": 1.27994,
+     "count_circles": 178,
+     "count_sliders": 128,
+     "version": "[1K] Easy"
+    },
+    {
+     "id": 4783805,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 131,
+     "difficulty_rating": 3.46783,
+     "count_circles": 575,
+     "count_sliders": 349,
+     "version": "[1K] Hard"
+    },
+    {
+     "id": 4783806,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 131,
+     "difficulty_rating": 4.25373,
+     "count_circles": 561,
+     "count_sliders": 523,
+     "version": "[1K] Insane"
+    },
+    {
+     "id": 4783807,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 131,
+     "difficulty_rating": 2.18716,
+     "count_circles": 431,
+     "count_sliders": 146,
+     "version": "[1K] Normal"
+    },
+    {
+     "id": 4783808,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 131,
+     "difficulty_rating": 5.0705,
+     "count_circles": 641,
+     "count_sliders": 606,
+     "version": "[1K] Rising Finger"
+    }
+   ]
+  },
+  {
+   "id": 2239699,
+   "artist": "NIWASHI",
+   "title": "Crystal Skullbone",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 54,
+   "source": "1K Dan Course",
+   "beatmaps": [
+    {
+     "id": 4759876,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 235,
+     "difficulty_rating": 4.67926,
+     "count_circles": 1913,
+     "count_sliders": 0,
+     "version": "[1K] Clear Quartz Artifact"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+#tracks .patternCell:has(.skillLink){gap:5px;min-width:74px}
+#tracks .patternCell .skillLink{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--blue);font-weight:600}
+#tracks .patternCell:hover .skillLink{color:var(--acid)}
+.skillStrip{display:flex;gap:1px;overflow:hidden;height:9px;border-radius:4px}
+.skillLink .skillStrip{width:48px;height:5px}
+#modal:has(#skillDetail){width:min(670px,94vw);max-height:91vh}
+#modal:has(#skillDetail) #mContent{margin-top:15px;margin-bottom:12px}
+.chartSkills header,.skillHeading,.msdHead,.skillMix div,.skillMix div span{display:flex;align-items:center}
+.chartSkills header{gap:15px;justify-content:space-between}
+.chartSkills header div{min-width:0}
+.chartSkills header strong{display:block;font-size:18px;line-height:1.35}
+.chartSkills header div span,.skillHeading>span,.skillMix small,.msdHead span{color:var(--sub);font-size:13px}
+.chartSkills header>b,.skillGrade{flex:none;background:var(--subtle);color:var(--acid);font-size:14px;padding:3px 9px;border-radius:6px}
+.skillHeading{gap:10px;margin:18px 0 12px}
+.skillHeading>.skillSub{font-weight:600;color:var(--blue)}
+.skillHeading .skillGrade{margin-left:auto}
+.skillMix div{flex-wrap:wrap;gap:5px 16px;margin:9px 0}
+.skillMix div span{gap:6px;font-size:13px;font-variant-numeric:tabular-nums}
+.skillMix div i{width:8px;height:8px;border-radius:3px}
+.msdHead{margin:19px 0 5px;border-top:1px solid var(--border);padding-top:16px;gap:16px}
+.msdHead strong{margin-right:auto}
+.msdHead span b{font-size:17px;color:var(--fg);margin-left:4px}
+.msdHead span:first-of-type b{color:var(--acid)}
+.msdBody{display:grid;grid-template-columns:43% 1fr;gap:16px;align-items:center;margin:10px 0}
+.msdRadar{width:100%;display:block;overflow:visible}
+.msdRadar .msdArea{fill:color-mix(in srgb,var(--acid) 17%,transparent);stroke:var(--acid);stroke-width:2;stroke-linejoin:round}
+.msdRadar circle{fill:var(--block);stroke:var(--acid);stroke-width:2}
+.msdRadar text{font-size:12px;text-anchor:middle;font-weight:650;fill:var(--sub)}
+.msdRow{display:grid;grid-template-columns:95px 1fr 49px;gap:8px;font-size:13px;line-height:1.25;align-items:center;padding:8px 0}
+.msdRow.high{color:var(--acid)}
+.msdRow b{font-size:15px;text-align:right;font-variant-numeric:tabular-nums}
+.msdBar{height:6px;background:var(--border);overflow:hidden;border-radius:4px}
+.msdBar i{display:block;background:var(--blue);border-radius:inherit;height:100%}
+.msdRow.high i{background:var(--acid)}
+.skillDetailMore{border-top:1px solid var(--border);padding-top:13px;color:var(--fg)}
+.skillDetailMore summary{font-weight:600;cursor:pointer;color:var(--blue)}
+.skillDetailMore .patternScroll{max-height:29vh}

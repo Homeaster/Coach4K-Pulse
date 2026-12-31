@@ -17,7 +17,7 @@ internal sealed partial class PulseKeys : ApplicationContext {
   internal const string Root = "http://127.0.0.1:24050";
   internal const string Endpoint = "/api/counters/settings/Coach4K-Pulse";
   internal static readonly string[] Styles = {"Jack", "Stream", "Speed", "Tech", "Stamina", "LN"};
-  internal static readonly string[] Actions = {"copy","title","skip","back","free","block","focus","help","quit"};
+  internal static readonly string[] Actions = {"copy","title","skip","back","free","block","focus","help","quit","panel","favorite","practice","drill"};
   static long Now { get { return (DateTime.UtcNow.Ticks-621355968000000000L)/10000; } }
   static string Text(Map m, string n) {
     object v; return m!=null&&m.TryGetValue(n,out v)?Convert.ToString(v,CultureInfo.InvariantCulture):"";
@@ -46,10 +46,11 @@ internal sealed partial class PulseKeys : ApplicationContext {
     if(string.IsNullOrEmpty(raw))return null;
     return Json().Deserialize<Map>(raw);
   }
-  internal static bool Eligible(Map p) {
+  internal static bool Eligible(Map p) {return ActiveTraining(p)&&Obj(p,"hot")!=null;}
+  static bool ActiveTraining(Map p) {
     Map state=Obj(p,"state");
     return Text(state,"date")==DateTime.Now.ToString("yyyy-MM-dd",CultureInfo.InvariantCulture)&&
-      Text(state,"active")=="True"&&Obj(p,"hot")!=null&&!string.IsNullOrEmpty(Text(state,"startedAt"));
+      Text(state,"active")=="True"&&!string.IsNullOrEmpty(Text(state,"startedAt"));
   }
   internal static int Scene(out string md) {
     var data=Request("/json/v2");
@@ -58,7 +59,7 @@ internal sealed partial class PulseKeys : ApplicationContext {
     return Text(data,"client")=="stable"&&int.TryParse(Text(Obj(data,"state"),"number"),out scene)?scene:-1;
   }
   internal static bool Selection(int scene){return scene==5||scene==13;}
-  internal static string Song(Map plan,bool title) {
+  internal static string Song(Map plan,bool title,bool idOnly=false) {
     var s=Obj(plan,"state");
     if(Text(s,"free")=="True"||s==null||!plan.ContainsKey("songs"))return "";
     string id=Text(s,"current");
@@ -67,11 +68,31 @@ internal sealed partial class PulseKeys : ApplicationContext {
       if(arr==null||arr.Count<5||(arr[0]+":"+arr[1])!=id)continue;
       int n;
       if(!title&&int.TryParse(Convert.ToString(arr[4]),out n)&&n>0)return n.ToString(CultureInfo.InvariantCulture);
+      if(idOnly)return "";
       var name=Convert.ToString(arr[2]).Replace("\r"," ").Replace("\n"," ").Replace("\0","").Trim();
       return name.Length>110?name.Substring(0,110):name;
     }
     return "";
   }
+  internal sealed class NextIdCopy {
+    readonly long started;
+    long handled;
+    internal NextIdCopy(long at){started=at;}
+    internal bool Apply(Map plan,long now,Action<string> write){
+      var request=Obj(plan,"copyNext");
+      long at;
+      if(request==null||!ActiveTraining(plan)||!long.TryParse(Text(request,"at"),out at)||
+         at<started||at<=handled||at>now||now-at>=12000)return false;
+      var state=Obj(plan,"state");
+      if(Text(state,"paused")=="True"||Text(state,"free")=="True"||
+         Text(request,"id")!=Text(state,"current"))return false;
+      string id=Song(plan,false,true);
+      if(id.Length==0)return false;
+      try{write(id);}catch(ExternalException){return false;}
+      handled=at;return true;
+    }
+  }
+  readonly NextIdCopy nextCopy=new NextIdCopy(Now);
   internal static Dictionary<int,string> Keymap(Map plan) {
     var hot=Obj(plan,"hot");
     var actions=new Dictionary<int,string>();
@@ -89,7 +110,7 @@ internal sealed partial class PulseKeys : ApplicationContext {
     queue.RemoveAll(item=>at-Convert.ToInt64(item["at"])>=5500||Text(item,"owner")!=Text(plan,"owner"));
     if(queue.Count>8)queue.RemoveAt(0);
     var msg=new Map{{"at",pressed>0?pressed:at},{"owner",Text(plan,"owner")},{"start",Obj(plan,"state")["startedAt"]},{"op",action}};
-    if(action=="block"&&md.Length==32)msg.Add("md",md);
+    if((action=="block"||action=="favorite"||action=="practice")&&md.Length==32)msg.Add("md",md);
     queue.Add(msg);
     var result=Request(Endpoint,new[]{new{uniqueID="keyRelay",value=Json().Serialize(queue)}});
     if(Text(result,"result")!="success"){queue.Remove(msg);throw new IOException("tosu command");}
@@ -108,7 +129,7 @@ internal sealed partial class PulseKeys : ApplicationContext {
   delegate IntPtr KeyProc(int n,IntPtr w,IntPtr l);
   sealed class HotWindow:NativeWindow {
     internal Action<int> action;
-    internal HotWindow(){CreateHandle(new CreateParams{Parent=new IntPtr(-3),Caption="PulseKeys"});}
+    internal HotWindow(){CreateHandle(new CreateParams{Parent=new IntPtr(-3),Caption="PulseBridge"});}
     protected override void WndProc(ref Message m) {
       if(m.Msg==0x312||m.Msg==0x8054){if(action!=null)action(m.WParam.ToInt32());return;}
       base.WndProc(ref m);
@@ -137,27 +158,31 @@ internal sealed partial class PulseKeys : ApplicationContext {
     foreach(var id in registered)UnregisterHotKey(window.Handle,id);
     registered.Clear();conflicts.Clear();held.Clear();mapId="";
   }
-  internal static Dictionary<int,string> SceneKeys(Map plan,bool result,bool helpOnly){
+  internal static Dictionary<int,string> SceneKeys(Map plan,bool result,bool helpOnly,bool panelOnly=false){
     var keys=Keymap(plan);
+    if(panelOnly){
+      foreach(var key in new List<int>(keys.Keys))if(keys[key]!="panel")keys.Remove(key);
+      return keys;
+    }
     if(helpOnly||result)foreach(var key in new List<int>(keys.Keys))
-      if(keys[key]!="help"&&(!result||keys[key]!="block"))keys.Remove(key);
+      if(keys[key]!="help"&&(!result||keys[key]!="block"&&keys[key]!="panel"))keys.Remove(key);
     return keys;
   }
-  void Bind(IntPtr h,Map plan,bool result,bool helpOnly=false) {
-    var id=Json().Serialize(Obj(plan,"hot"))+(result?"result":helpOnly?"help":"menu");
+  void Bind(IntPtr h,Map plan,bool result,bool helpOnly=false,bool panelOnly=false) {
+    var id=Json().Serialize(Obj(plan,"hot"))+(panelOnly?"panel":result?"result":helpOnly?"help":"menu");
     validUntil=Now+2500;
     if(active==h&&id==mapId)return;
-    Release();active=h;mapId=id;actions=SceneKeys(plan,result,helpOnly);
+    Release();active=h;mapId=id;actions=SceneKeys(plan,result,helpOnly,panelOnly);
     foreach(var key in actions.Keys) {
       if(RegisterHotKey(window.Handle,key,0x4003,(uint)key))registered.Add(key);
       else if(Marshal.GetLastWin32Error()==1409)conflicts.Add(key);
     }
-    if(!result&&!helpOnly){
+    if(!panelOnly&&!result&&!helpOnly){
       if(RegisterHotKey(window.Handle,0x200+187,0x4007,187))registered.Add(0x200+187);
       else if(Marshal.GetLastWin32Error()==1409)conflicts.Add(0x200+187);
     }
     if(conflicts.Count>0)handler=SetWindowsHookEx(13,combo,GetModuleHandle(null),0);
-    Status(handler==IntPtr.Zero&&conflicts.Count>0?"部分组合键已被占用":result?"结算后 5 秒可拉黑":helpOnly?"快捷键速查可用":"已连接选歌界面");
+    Status(handler==IntPtr.Zero&&conflicts.Count>0?"部分组合键已被占用":result?"结算后 5 秒可拉黑":helpOnly?"快捷键速查可用":panelOnly?"可打开训练面板":"已连接选歌界面");
   }
   // Only resolve collisions for declared Ctrl+Alt actions in the active osu! menu.
   IntPtr Conflict(int n,IntPtr w,IntPtr l) {
@@ -175,14 +200,21 @@ internal sealed partial class PulseKeys : ApplicationContext {
     }
     return CallNextHookEx(IntPtr.Zero,n,w,l);
   }
+  string trayMessage="";
   void Status(string text) {
-    if(!exiting&&icon.Text!="Pulse 4K  "+text)icon.Text="Pulse 4K  "+text;
+    if(exiting)return;
+    text=TrayStatus(text);
+    if(trayMessage==text)return;
+    trayMessage=text;
+    icon.Text="Pulse  "+text;
   }
   int lastScene=-1;
   long resultUntil=0,refreshPlayPlan=0;
   Map playPlan;
+  static EventWaitHandle sessionEnd;
   async void Tick(object sender,EventArgs ev) {
     if(exiting)return;
+    if(sessionEnd!=null&&sessionEnd.WaitOne(0)){ExitThread();return;}
     if(!checkingHost&&Now>=nextHostCheck)CheckHost();
     if(exiting||!hostReady)return;
     var current=GetForegroundWindow();
@@ -215,7 +247,12 @@ internal sealed partial class PulseKeys : ApplicationContext {
       lastScene=scene;
       var p=Selection(scene)||scene==7?await Task.Run(()=>ReadPlan()):null;
       if(exiting||!hostReady||current!=GetForegroundWindow()||!enabled)return;
-      if(!Eligible(p)){Release();Status("等待训练面板与选歌");return;}
+      if(p!=null&&!sending)nextCopy.Apply(p,Now,Clipboard.SetText);
+      if(!Eligible(p)){
+        if(Selection(scene)&&Obj(p,"hot")!=null&&SceneKeys(p,false,false,true).Count==1)Bind(current,p,false,false,true);
+        else{Release();Status("等待训练面板与选歌");}
+        return;
+      }
       Bind(current,p,scene==7&&Now<resultUntil,scene==7&&Now>=resultUntil);
     }catch{
       StopMeter();stream.Status="idle";Release();Status("等待本机 tosu");
@@ -254,6 +291,7 @@ internal sealed partial class PulseKeys : ApplicationContext {
     if(!actions.TryGetValue(id&0xff,out op))return;
     sending=true;
     try{
+      if(op=="panel"){if(!PulseLink.OpenPanel())Status("请从 tosu 打开训练面板");return;}
       string selected="";
       long pressed=Now;
       var p=await Task.Run(()=>{
@@ -270,33 +308,99 @@ internal sealed partial class PulseKeys : ApplicationContext {
     }catch{Status("操作未完成，请检查 Coach 面板");}
     finally{sending=false;}
   }
+  static readonly bool englishTray=CultureInfo.CurrentUICulture.TwoLetterISOLanguageName!="zh";
+  static string TrayStatus(string text){
+    if(!englishTray)return text;
+    switch(text){
+      case "部分组合键已被占用":return "Some shortcuts are in use";
+      case "结算后 5 秒可拉黑":return "Block the last song within 5s";
+      case "快捷键速查可用":return "Shortcut menu ready";
+      case "可打开训练面板":return "Panel ready";
+      case "已连接选歌界面":return "Song select connected";
+      case "等待 osu! 选歌":case "等待选歌":return "Waiting for song select";
+      case "等待训练面板与选歌":return "Waiting for panel and song select";
+      case "等待本机 tosu":return "Waiting for tosu";
+      case "请从 tosu 打开训练面板":return "Open Coach from tosu";
+      case "暂无可复制的推荐":return "No suggested map";
+      case "操作未完成，请检查 Coach 面板":return "Check the training panel";
+      case "实时计数端口占用":return "Input port in use";
+      case "已暂停":return "Paused";
+    }
+    if(text.EndsWith("K 实时按键已连接"))return text.Split(' ')[0]+" input connected";
+    if(text.StartsWith("未读取到游戏内 "))return "Check "+text.Split(' ')[1]+" bindings";
+    return "PulseBridge";
+  }
+  sealed class TrayColors:ProfessionalColorTable{
+    public override Color ToolStripDropDownBackground{get{return Color.FromArgb(22,25,33);}}
+    public override Color MenuBorder{get{return Color.FromArgb(61,68,80);}}
+    public override Color MenuItemSelected{get{return Color.FromArgb(46,60,44);}}
+    public override Color MenuItemBorder{get{return Color.FromArgb(69,93,54);}}
+    public override Color SeparatorLight{get{return ToolStripDropDownBackground;}}
+    public override Color SeparatorDark{get{return MenuBorder;}}
+  }
+  static ContextMenuStrip BuildTray(bool en,Icon logo,Action panel,Action library,Action pause,Action quit){
+    var menu=new ContextMenuStrip{ShowImageMargin=false,ShowCheckMargin=false,Padding=new Padding(7,7,7,7)};
+    var title=new ToolStripLabel("Coach Pulse   2.5 Beta");
+    var strong=new Font(menu.Font,FontStyle.Bold);
+    title.Font=strong;
+    var mark=logo.ToBitmap();title.Image=mark;
+    title.Padding=new Padding(9,5,18,2);
+    var status=new ToolStripLabel{Padding=new Padding(10,1,22,7),Name="status"};
+    var trainer=new ToolStripMenuItem(en?"Open training panel":"打开训练面板",null,(s,e)=>panel());
+    var songs=new ToolStripMenuItem(en?"Link library (osu!.db)":"关联本机曲库 (osu!.db)",null,(s,e)=>library());
+    var toggle=new ToolStripMenuItem{ Name="toggle" };
+    toggle.Click+=(s,e)=>pause();
+    var close=new ToolStripMenuItem(en?"Exit PulseBridge":"退出 PulseBridge",null,(s,e)=>quit());
+    menu.Items.AddRange(new ToolStripItem[]{title,status,new ToolStripSeparator(),trainer,songs,toggle,new ToolStripSeparator(),close});
+    foreach(ToolStripMenuItem item in new[]{trainer,songs,toggle,close})item.Padding=new Padding(10,6,22,6);
+    if(!SystemInformation.HighContrast){
+      menu.Renderer=new ToolStripProfessionalRenderer(new TrayColors()){RoundedEdges=false};
+      menu.BackColor=Color.FromArgb(22,25,33);
+      menu.ForeColor=Color.FromArgb(240,243,250);
+      title.ForeColor=Color.FromArgb(192,254,100);
+      status.ForeColor=Color.FromArgb(180,196,215);
+    }
+    menu.Disposed+=(s,e)=>{strong.Dispose();mark.Dispose();};
+    return menu;
+  }
+  static void TrayLabels(ContextMenuStrip menu,bool en,bool active,string status){
+    menu.Items["status"].Text=status;
+    menu.Items["toggle"].Text=active?(en?"Pause shortcuts and KPS":"暂停快捷键与计数"):(en?"Resume shortcuts and KPS":"恢复快捷键与计数");
+  }
+  void ToggleShortcuts(){
+    enabled=!enabled;
+    if(!enabled){StopMeter();Release();}
+    nextCheck=0;
+    stream.Status=enabled?"idle":"paused";
+    Status(enabled?"等待选歌":"已暂停");
+  }
   PulseKeys(){
     combo=Conflict;window.action=Press;
-    icon.Icon=SystemIcons.Application;
-    var menu=new ContextMenuStrip();
-    menu.Items.Add("Pulse 4K  |  快捷键与四轨 KPS").Enabled=false;
-    menu.Items.Add("打开训练面板",null,(s,e)=>Process.Start(Root+"/Coach4K-Pulse/control.html"));
-    var pause=new ToolStripMenuItem("暂停快捷键与计数");
-    pause.Click+=(s,e)=>{enabled=!enabled;if(!enabled){StopMeter();Release();}nextCheck=0;pause.Text=enabled?"暂停快捷键与计数":"恢复快捷键与计数";stream.Status=enabled?"idle":"paused";Status(enabled?"等待选歌":"已暂停");};
-    menu.Items.Add(pause);menu.Items.Add("退出 PulseKeys",null,(s,e)=>ExitThread());
+    icon.Icon=Icon.ExtractAssociatedIcon(Application.ExecutablePath)??SystemIcons.Application;
+    var menu=BuildTray(englishTray,icon.Icon,()=>PulseLink.OpenPanel(),()=>KeyFeed.LocalSongs.Choose(),ToggleShortcuts,()=>ExitThread());
+    menu.Opening+=(s,e)=>TrayLabels(menu,englishTray,enabled,enabled?trayMessage:TrayStatus("已暂停"));
     icon.ContextMenuStrip=menu;Status("等待选歌");icon.Visible=true;
     StartMeter();
     timer.Interval=65;timer.Tick+=Tick;timer.Start();
   }
   protected override void ExitThreadCore(){
     if(exiting)return;
-    exiting=true;timer.Stop();stopReader=true;StopMeter();stream.Dispose();Release();window.DestroyHandle();
-    icon.Visible=false;icon.Dispose();timer.Dispose();
+    exiting=true;timer.Stop();stopReader=true;StopMeter();resumeReader.Set();stream.Dispose();Release();window.DestroyHandle();
+    icon.Visible=false;var menu=icon.ContextMenuStrip;icon.ContextMenuStrip=null;icon.Dispose();if(menu!=null)menu.Dispose();timer.Dispose();
     base.ExitThreadCore();
   }
-  [STAThread] static void Main() {
+  [STAThread] static void Main(string[] args) {
     bool first;
     using(var mutex=new Mutex(true,@"Local\Coach4KPulseKeys",out first)){
       if(!first)return;
+      if(args.Length==2&&args[0]=="--session"){
+        Guid token;
+        if(!Guid.TryParseExact(args[1],"N",out token)||!EventWaitHandle.TryOpenExisting(@"Local\Coach4K.Session."+token.ToString("N"),out sessionEnd)||sessionEnd.WaitOne(0))return;
+      }
       try{PulseLink.Register(Application.ExecutablePath);}catch{}
       ServicePointManager.Expect100Continue=false;
       Application.EnableVisualStyles();
-      Application.Run(new PulseKeys());
+      try{Application.Run(new PulseKeys());}finally{if(sessionEnd!=null)sessionEnd.Dispose();}
       GC.KeepAlive(mutex);
     }
   }

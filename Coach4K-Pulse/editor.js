@@ -1,19 +1,21 @@
-import {layouts,cleanLayouts,cleanPiece,styleNames,sceneFor} from './layouts.js?v=240.1'
+import {prepareArtwork,discardDraft,keepArtwork} from './artwork.js'
+import {layoutsFor,cleanLayouts,cleanPiece,styleNames,sceneFor} from './layouts.js?v=250'
 
 const $=id=>document.getElementById(id)
 const bound=(v,lo,hi)=>Math.max(lo,Math.min(v,hi))
 const round=x=>Math.round(x*10)/10
 const copy=value=>structuredClone(value)
-const defKeys={total:'rate',lanes:'value0',accuracy:'value0',select:'kind',keys:'scene',brief:'brief'}
+const defKeys={total:'rate',lanes:'value0',accuracy:'value0',select:'kind',keys:'scene',brief:'brief',finish:'finishTitle',warning:'hot',replay:'watchRate'}
 const inputTags='input,select,textarea,[contenteditable]'
 function colorHex(value){
  const rgb=value.match(/\d+(\.\d+)?/g)
  return rgb&&rgb.length>=3?'#'+rgb.slice(0,3).map(c=>Math.round(+c).toString(16).padStart(2,'0')).join(''):'#c0fe64'
 }
+import {tr,layoutText} from './i18n.js'
 export function createEditor({sample,visual,save}){
  const modal=$('layoutEditor'),frame=$('layoutFrame')
  const themes=[...$('layoutTheme').querySelectorAll('[data-theme]')],surface=$('layoutSurface')
- let appearance={}
+ let appearance={},columns=4,laneOrder,layouts=layoutsFor()
  let style='',key='',data={},start='',real=false,saving=false,drag=null,doc,undo=[],redo=[],group=null
  const spec=()=>layouts[style].find(s=>s.key===key)
  const props=()=>data[style]?.[key]||{}
@@ -25,7 +27,7 @@ export function createEditor({sample,visual,save}){
    $('layoutStatus').textContent=text
    $('layoutStatus').classList.toggle('error',error)
  }
- const groupChoices={select:'选歌',play:'打歌',results:'结算',keys:'提示',brief:'提示'}
+ const groupChoices={select:'选歌',play:'打歌',results:'结算',keys:'提示',brief:'提示',warning:'提示',replay:'打歌',finish:'结算'}
  for(const category of ['选歌','打歌','结算','提示']){
    const groupEl=document.createElement('optgroup')
    groupEl.label=category
@@ -52,26 +54,33 @@ export function createEditor({sample,visual,save}){
    $('realView').querySelector('span').textContent=real?'继续编辑':'实际效果'
    $('moveHint').textContent=real?'模拟数据':'拖动改位置，双击改字，方向键微调'
    const n=Object.values(data[style]||{}).filter(x=>x.hide).length
-   $('hideCount').textContent=n?'已隐藏 '+n+' 项':''
+   $('hideCount').textContent=n?tr('已隐藏 '+n+' 项'):''
  }
  function refreshPicker(){
    const picker=$('pieceList')
    const items=layouts[style].map(p=>{
      const text=data[style]?.[p.key]?.text
-     const title=text&&p.text!==null?text+'（'+p.label+'）':p.label
-     return new Option((data[style]?.[p.key]?.hide?'已隐藏　':'')+title,p.key)
+     const title=text&&p.text!==null?text+' ('+tr(p.label)+')':tr(p.label)
+     const item=new Option((data[style]?.[p.key]?.hide?tr('已隐藏')+'　':'')+title,p.key)
+     item.setAttribute('translate','no')
+     return item
    })
    picker.replaceChildren(...items);picker.value=key
+   $('switchTarget').replaceChildren(...items.filter(n=>n.value!==key).map(n=>new Option(n.text,n.value)))
  }
  function inspect(focus=null){
    const a=spec(),p=props()
    const val=(id,x)=>{if(focus!==id)$(id).value=x}
    $('layoutPage').value=style
    $('pieceList').value=key
-   $('textBlock').hidden=a.text===null
-   val('pieceText',p.text??a.text??'')
-   val('partX',p.x??a.x);val('partY',p.y??a.y)
-   const panel=key==='panel'
+   $('textBlock').hidden=a.text===null||!!p.picture
+   $('fontBlock').hidden=!!p.picture||!!a.width
+   $('clearImage').hidden=!p.picture
+   $('pickImage').textContent=p.picture?'更换图片':'替换为图片'
+   val('partFont',p.font||'')
+   val('pieceText',p.text??layoutText(style,a)??'')
+   val('partX',round(p.x??a.x));val('partY',round(p.y??a.y))
+   const panel=key==='panel'||!!p.picture
    $('panelDimensions').hidden=!panel
    $('sizeLabel').textContent=panel?'缩放':'大小'
    $('sizeValue').setAttribute('aria-label',panel?'底色缩放百分比':'大小百分比')
@@ -81,7 +90,7 @@ export function createEditor({sample,visual,save}){
    }
    val('partSize',p.s??100);val('sizeValue',p.s??100)
    val('partAlpha',p.a??100);val('alphaValue',p.a??100)
-   $('motionBlock').hidden=key!=='scan'
+   $('motionBlock').hidden=key!=='scan'||!!p.picture
    $('partMotion').checked=!p.still
    const el=node()
    let color=p.color
@@ -147,7 +156,7 @@ export function createEditor({sample,visual,save}){
    if(Object.keys(current).length)data[style]=current
    else delete data[style]
    if(before)remember(before,opts.group)
-   if(prev.text!==next.text||prev.hide!==next.hide)refreshPicker()
+   if(prev.text!==next.text||prev.hide!==next.hide||prev.picture!==next.picture)refreshPicker()
    paint();inspect(opts.focus)
  }
  function toggle(){
@@ -211,7 +220,8 @@ export function createEditor({sample,visual,save}){
    }
  }
  function keys(e){
-   if(!modal.open||saving||e.isComposing)return
+   if(!modal.open||saving||e.isComposing||e.defaultPrevented)return
+   if(CSS.supports('selector(select:open)')&&modal.querySelector('select:open'))return
    if(e.key==='Escape'){e.preventDefault();close();return}
    const k=e.key.toLowerCase(),ctrl=e.ctrlKey||e.metaKey
    if(ctrl&&k==='s'){e.preventDefault();commit();return}
@@ -253,6 +263,51 @@ export function createEditor({sample,visual,save}){
  $('togglePart').onclick=toggle
  $('resetLayout').onclick=reset
  $('resetPart').onclick=()=>modify({},{reset:true})
+ $('partFont').onchange=()=>{
+   const font=$('partFont').value.trim()
+   if(font&&!cleanPiece(spec(),{font}).font){notice('请输入本机字体名称',true);return}
+   modify({font})
+   notice()
+ }
+ $('pickImage').onclick=()=>$('partImage').click()
+ $('partImage').onchange=async()=>{
+   const input=$('partImage'),file=input.files?.[0]
+   input.value=''
+   if(!file||saving||real)return
+   const before=style,target=key,box=node()?.getBoundingClientRect()
+   const density=frame.contentWindow.innerWidth/480
+   try{
+     const {id,ratio}=await prepareArtwork(file)
+     if(!modal.open||style!==before||key!==target||saving||real)return
+     const original=spec(),p=props()
+     const nativeSize=v=>Math.round(v/(density||1)*100/(p.s||100))
+     const limitX=bound(p.width||original.width||nativeSize(box?.width||80),2,480)
+     const limitY=bound(p.height||original.height||nativeSize(box?.height||24),2,282)
+     const width=key==='panel'?limitX:bound(Math.round(Math.min(limitX,limitY*ratio)),2,480)
+     const height=key==='panel'?limitY:bound(Math.round(Math.min(limitY,limitX/ratio)),2,282)
+     modify({picture:id,width,height})
+     notice()
+   }catch(e){notice(e.message||'图片导入失败',true)}
+ }
+ $('clearImage').onclick=()=>modify({picture:null,...(key==='panel'?{}:{width:null,height:null})})
+ $('switchPiece').onclick=()=>{
+   const other=layouts[style].find(x=>x.key===$('switchTarget').value)
+   if(!other||key===other.key||saving||real)return
+   const here=spec(),a=props(),b=data[style]?.[other.key]||{}
+   const original=snap()
+   const centered=(s,p)=>{
+     const el=doc.getElementById(s.key),w=(el?.offsetWidth||s.width)*(p.s??100)/100
+     return (p.x??s.x)+(s.align==='center'?0:s.align==='right'?-w/2:w/2)
+   }
+   const dx=centered(other,b)-centered(here,a)
+   const page=data[style]={...data[style]}
+   for(const [s,p,x,y] of [[here,a,(a.x??here.x)+dx,b.y??other.y],[other,b,(b.x??other.x)-dx,a.y??here.y]]){
+     const v=cleanPiece(s,{...p,x,y})
+     if(Object.keys(v).length)page[s.key]=v
+     else delete page[s.key]
+   }
+   remember(original);paint();inspect();notice()
+ }
  $('partMotion').onchange=()=>modify({still:!$('partMotion').checked})
  $('clearTint').onclick=()=>modify({color:null})
  $('toFront').onclick=()=>modify({z:Math.min(300,1+Math.max(...layouts[style].map(s=>data[style]?.[s.key]?.z??s.z)))})
@@ -277,10 +332,16 @@ export function createEditor({sample,visual,save}){
  async function commit(){
    if(saving||!modal.open||!frame.contentWindow.previewLayout)return
    saving=true;controls();notice('正在保存')
-   try{await save(cleanLayouts(data),style,{...appearance});modal.close()}
+   try{
+     const layout=cleanLayouts(data,columns,laneOrder)
+     await keepArtwork(layout)
+     await save(layout,style,{...appearance},laneOrder)
+     modal.close()
+   }
    catch(e){notice(e.message||'保存失败，请重试',true)}
    finally{saving=false;controls()}
  }
+ modal.addEventListener('close',()=>{if(!modal.open)discardDraft().catch(()=>{})})
  $('saveLayout').onclick=commit
  $('layoutClose').onclick=$('cancelLayout').onclick=close
  return {
@@ -291,7 +352,9 @@ export function createEditor({sample,visual,save}){
      paint();inspect(document.activeElement?.id)
    },
    open(page,value,id){
-     if(modal.open||!Object.hasOwn(layouts,page))return
+     if(modal.open||!Object.hasOwn(styleNames,page))return
+     const mode=sample(page)
+     columns=mode.columns??4;laneOrder=mode.laneOrder;layouts=layoutsFor(columns,laneOrder)
      undo=[];redo=[];appearance={};data=copy(value);start=JSON.stringify(data);real=false
      wire();notice();$('editWaiting').hidden=!!frame.contentWindow.previewLayout
      modal.showModal();choose(page,id);$('layoutPage').blur()

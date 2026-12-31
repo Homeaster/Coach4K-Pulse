@@ -1,0 +1,7 @@
+Usecase: ingame, obs-overlay
+Name: Coach Pulse Menu
+Author: Homeaster
+Version: 2.5.0
+CompatibleWith: tosu
+Resolution: 480x282
+Notes: 训练快捷操作。选歌时独立显示，游戏中按 Ctrl + Alt + H 查看。

@@ -1,5 +1,8 @@
-import {presets,defaultPreset,focusPlan,curves,newStage,lnBand,lnPercent,lnLabel,enabled,fits,lnSteps,defaultGroups,lnDifficulty,validateGroups,balanceGroups} from './plan.js?v=240'
+import {presets,defaultPreset,focusPlan,curves,newStage,lnBand,lnPercent,gradeScale,kindStage,stageLabel,enabled,fits,defaultGroups,lnDifficulty,validateGroups,balanceGroups} from './plan.js?v=250'
 
+import {rcKinds} from './kind.js'
+import {getName,setName} from './i18n.js'
+import {laneOrderFor,defaultCps} from './keymode.js'
 const $=id=>document.getElementById(id)
 const all=(s,root=document)=>Array.from(root.querySelectorAll(s))
 const set=(id,text)=>{const el=$(id);if(el.textContent!==text)el.textContent=text}
@@ -13,8 +16,7 @@ function typeLabel(focus,n,p){
 export function trainingForm({trainer,grades,number,picker,options,readForm,replace,dirty,esc}){
  const undo=[]
  let tab='rc',timer=0
- const fields=['on','name','curve','amount','unit','short','long','low','high','lnLow','lnHigh','keyGoal']
- const templates=presets.map(p=>({...p,stages:focusPlan(p.id).stages}))
+ const fields=['on','name','curve','amount','unit','short','long','low','high','lnLow','lnHigh','keyGoal','bias']
  function first(){
    const focus=$('firstFocus').value,share=Number($('firstShare').value),id=Number($('firstPlan').value)
    visible('firstRatio',focus==='both')
@@ -24,19 +26,26 @@ export function trainingForm({trainer,grades,number,picker,options,readForm,repl
  function setup(config){
    const input=$('firstShare')
    if(!input.disabled&&!input.reportValidity())throw Error('LN 抽取比例应在 0% 至 100% 之间。')
-   const c={...structuredClone(config),...focusPlan(+$('firstPlan').value),focus:$('firstFocus').value}
+   const multiKey=$('firstMultiKey').checked,columns=multiKey?+$('firstColumns').value:4
+   const c={...structuredClone(config),columns,multiKey,maxCps:defaultCps(columns),...focusPlan(+$('firstPlan').value,columns),focus:$('firstFocus').value}
+   c.laneOrder=laneOrderFor(columns,config.columns===columns?config.laneOrder:null)
    if(!input.disabled)c.lnShare=input.valueAsNumber
    return c
  }
- function build(types,aliases){
+ function build(){
    $('firstPlan').innerHTML=options(presets.map(p=>[p.id,p.name]),defaultPreset)
    for(const id of ['firstPlan','firstFocus','firstShare'])$(id).addEventListener('input',first)
    first()
    $('presets').innerHTML=presets.map(p=>'<button data-profile="'+p.id+'"><b>'+p.name+'</b></button>').join('')
    const cell=(key,min,max,title)=>number('',key,min,max).replace('aria-label="'+key+'"','aria-label="'+title+'"')
-   const cols=(name,k,lk,caption)=>'<div class="tt"><div>'+name+'</div>'+cell(k,0,100,caption+' 权重')+cell(lk,-20,20,caption+' 增减小段')+'</div>'
-   const headline=name=>'<div class="tt"><small>'+name+'</small><small>抽取权重</small><small>增减小段</small></div>'
-   $('types').innerHTML=headline('键型')+types.filter(k=>k!=='LN').map((k,i)=>cols('<b>'+k+'</b> <small>'+aliases[i]+'</small>','weights.'+k,'shifts.'+k,k)).join('')
+   const cols=(name,k,lk,caption)=>'<div class="tt"><div>'+name+'</div>'+cell(k,0,100,caption+' 权重')+cell(lk,-20,20,caption+' 调整档数')+'<output data-range-kind="'+caption+'"></output></div>'
+   const headline=name=>'<div class="tt"><small>'+name+'</small><small>抽取权重</small><small>调整档数</small><select id="rangeStage" aria-label="查看阶段范围"></select></div>'
+   $('types').innerHTML=headline('键型')+rcKinds.map(k=>cols('<b>'+k+'</b>','weights.'+k,'shifts.'+k,k)).join('')
+   $('rangeStage').addEventListener('change',()=>totals(readForm(true)))
+   $('staminaSlider').addEventListener('input',()=>{
+     $('staminaShare').value=$('staminaSlider').value
+     dirty();sync()
+   })
    $('mixSlider').addEventListener('input',()=>{
      $('lnShare').value=$('mixSlider').value
      dirty();sync()
@@ -64,6 +73,7 @@ export function trainingForm({trainer,grades,number,picker,options,readForm,repl
    const current=focus==='both'?tab:focus
    visible('weightTabs',focus==='both')
    set('weightTitle',current==='ln'?'LN 分配':'RC 键型分配')
+   visible('staminaMix',current==='rc')
    visible('types',current==='rc');visible('lnTypes',current==='ln')
    visible('rcNote',current==='rc');visible('editLn',current==='ln')
    for(const el of all('[data-weight]')){
@@ -71,7 +81,7 @@ export function trainingForm({trainer,grades,number,picker,options,readForm,repl
      el.classList.toggle('active',active)
      el.setAttribute('aria-pressed',String(active))
    }
-   for(const el of all('#types input'))el.disabled=focus==='ln'
+   for(const el of all('#types input,#staminaMix input'))el.disabled=focus==='ln'
  }
  function capacities(c,groups){
    const active=c.stages.filter(t=>t.on)
@@ -92,20 +102,21 @@ export function trainingForm({trainer,grades,number,picker,options,readForm,repl
    if(groupDialog.open)updateLn()
    if($('lnTypes').hidden)return
    const groups=c.lnGroups
-   const summary=$('lnTypes'),key=JSON.stringify(groups)
+   const summary=$('lnTypes'),key=JSON.stringify([c.columns,groups])
    if(summary.dataset.groups!==key){
      summary.dataset.groups=key
-     summary.innerHTML='<div class="lnSummary lnHead"><span>分组</span><span>长条占比</span><span>抽取比例</span><span>难度</span><span>曲目</span></div>'+
-       groups.map((b,i)=>'<button class="lnSummary" data-edit-group="'+i+'" style="--share:'+b.weight+'%"><b>'+esc(b.label)+'</b><span>'+(b.min===b.max?'100':b.min+'–'+b.max)+'%</span><strong>'+b.weight+'%</strong><span>'+lnDifficulty(b)+'</span><span id="cap-'+i+'">—</span></button>').join('')
+     summary.innerHTML='<div class="lnSummary lnHead"><span>分组</span><span>LN 占比</span><span>抽取比例</span><span>难度</span><span>曲目</span></div>'+
+       groups.map((b,i)=>'<button class="lnSummary" data-edit-group="'+i+'" style="--share:'+b.weight+'%"><b>'+esc(b.label)+'</b><span>'+(b.min===b.max?'100':b.min+'–'+b.max)+'%</span><strong>'+b.weight+'%</strong><span>'+esc(lnDifficulty(b,c.columns))+'</span><span id="cap-'+i+'">—</span></button>').join('')
    }
    timer=setTimeout(()=>capacities(c,groups).forEach((v,i)=>set('cap-'+i,v+' 首')),90)
  }
  function readLn(){
-   return all('.lnRow').map(row=>Object.fromEntries(all('[data-ln]',row).map(e=>[e.dataset.ln,e.type==='text'?e.value:e.type==='number'?e.valueAsNumber:Number(e.value)])))
+   return all('.lnRow').map(row=>Object.fromEntries(all('[data-ln]',row).map(e=>[e.dataset.ln,e.type==='text'?getName(e):e.type==='number'?e.valueAsNumber:Number(e.value)])))
  }
  function difficultyOptions(){
+   const {steps,label,stars}=gradeScale(trainer.config.columns,true)
    const shifts=[...Array.from({length:20},(_,i)=>i+1),...Array.from({length:20},(_,i)=>-i-1)]
-   return '<option value="0">跟随阶段</option><optgroup label="指定段位">'+options(lnSteps.map(n=>[n,lnLabel(n)]))+'</optgroup><optgroup label="随阶段调整">'+options(shifts.map(n=>[n,lnDifficulty({difficulty:n})]))+'</optgroup>'
+   return '<option value="0">跟随阶段</option><optgroup label="指定'+(stars?'星级':'段位')+'">'+options(steps.map(n=>[n,label(n)]))+'</optgroup><optgroup label="随阶段调整">'+options(shifts.map(n=>[n,lnDifficulty({difficulty:n},trainer.config.columns)]))+'</optgroup>'
  }
  function drawLn(groups,index=-1){
    const grades=difficultyOptions()
@@ -115,12 +126,16 @@ export function trainingForm({trainer,grades,number,picker,options,readForm,repl
      const n=i+1
      const btn=(op,title,symbol,disabled=false)=>'<button class="small" data-group-op="'+op+'" title="'+title+'" '+heading(n,title)+(disabled?' disabled':'')+'>'+symbol+'</button>'
      return '<div class="lnGrid lnRow"><input type="text" autocomplete="off" maxlength="12" required data-ln="label" placeholder="组名" '+heading(n,'名称')+'>'+
-       num(n,'min','长条占比下限')+num(n,'max','长条占比上限')+num(n,'weight','抽取比例')+
+       num(n,'min','LN 占比下限')+num(n,'max','LN 占比上限')+num(n,'weight','抽取比例')+
        '<select data-ln="difficulty" '+heading(n,'难度')+'>'+grades+'</select><span class="lnCount">—</span>'+
        '<div class="stageButtons">'+btn('split','拆分','拆分',b.max-b.min<.02)+btn('remove','删除','删除',groups.length===1)+'</div></div>'
    }).join('')
    const rows=all('.lnRow')
-   rows.forEach((row,i)=>{for(const e of all('[data-ln]',row))e.value=groups[i][e.dataset.ln]??''})
+   rows.forEach((row,i)=>{for(const e of all('[data-ln]',row)){
+     const value=groups[i][e.dataset.ln]??''
+     if(e.type==='text')setName(e,value)
+     else e.value=value
+   }})
    visible('lnUndo',!!groupUndo.length)
    updateLn()
    if(rows[index]){
@@ -238,11 +253,26 @@ export function trainingForm({trainer,grades,number,picker,options,readForm,repl
  function totals(c){
    if(!c)return
    const active=c.stages.filter(t=>t.on),totals=new Map()
+   const stage=$('rangeStage'),key=JSON.stringify(active.map(t=>[t.id,t.name]))
+   if(stage.dataset.list!==key){
+     const selected=active.find(t=>String(t.id)===stage.value)??active.find(t=>t.curve==='rise')??active.at(-1)
+     stage.replaceChildren(...active.map(t=>new Option(t.name,t.id,false,t===selected)))
+     stage.dataset.list=key
+   }
+   const preview=active.find(t=>String(t.id)===stage.value)
+   for(const out of all('[data-range-kind]')){
+     const k=out.dataset.rangeKind
+     const label=!preview||!c.weights[k]?'—':stageLabel(kindStage(preview,c,k),'rc')
+     if(out.textContent!==label)out.textContent=label
+     out.classList.toggle('adjusted',!!(c.weights[k]&&c.shifts[k]))
+   }
    for(const t of active)totals.set(t.unit,(totals.get(t.unit)||0)+t.amount)
    set('planTotal',active.length+' 个阶段'+[...totals].map(([unit,n])=>'　'+n.toLocaleString('en-US')+' '+unit).join(''))
-   set('focusNote',typeLabel(c.focus,totals.size===1?totals.get('局'):null,c.lnShare))
+   const n=totals.size===1?totals.get('局'):null
+   set('focusNote',typeLabel(c.focus,n,lnPercent(c)))
+   set('staminaHint',c.staminaShare===100?'只抽取 Stamina RC':c.staminaShare===0?'只抽取常规 RC':'按 RC 曲数分配，段位跟随主键型')
    for(const button of all('[data-profile]')){
-     const p=templates.find(v=>v.id===+button.dataset.profile)
+     const p=focusPlan(+button.dataset.profile,c.columns)
      const chosen=active.length===p.stages.length&&active.every((t,i)=>fields.every(k=>t[k]===p.stages[i][k]))
      button.classList.toggle('chosen',chosen)
      button.setAttribute('aria-pressed',String(chosen))
@@ -250,10 +280,13 @@ export function trainingForm({trainer,grades,number,picker,options,readForm,repl
  }
  function sync(){
    const focus=$('focus').value,share=$('lnShare')
-   share.disabled=focus!=='both'
+   const stamina=$('staminaShare').valueAsNumber
+   const locked=stamina===100&&focus==='both'
+   $('staminaSlider').value=Number.isFinite(stamina)?stamina:0
+   share.disabled=focus!=='both'||locked
    visible('lnMix',!share.disabled)
    $('mixSlider').value=share.value
-   const mode=focus
+   const mode=locked?'rc':focus
    for(const row of all('.stg')){
      const off=!row.querySelector('input[type=checkbox]').checked
      const byPlay=row.querySelector('[data-field$=".unit"]').value==='局'
@@ -281,12 +314,13 @@ export function trainingForm({trainer,grades,number,picker,options,readForm,repl
      if(!undo.length)return true
      Object.assign(draft,undo.pop())
    }else{
-     undo.push(structuredClone(a.profile!=null?{stages:rows,weights:draft.weights,shifts:draft.shifts}:{stages:rows}))
+     undo.push(structuredClone(a.profile!=null?{stages:rows,weights:draft.weights,shifts:draft.shifts,staminaShare:draft.staminaShare}:{stages:rows}))
      if(undo.length>40)undo.shift()
      if(a.profile!=null){
-       const preset=focusPlan(+a.profile)
+       const preset=focusPlan(+a.profile,draft.columns)
        draft.stages=preset.stages
        draft.weights=preset.weights
+       draft.staminaShare=preset.staminaShare
        draft.shifts=preset.shifts
      }
      else if(op==='add'||op==='copy'){

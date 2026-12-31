@@ -1,4 +1,4 @@
-import {danCredit} from './scores.js?v=240'
+import {danCredit} from './scores.js?v=250'
 
 const total=(rows,f)=>rows.reduce((n,r)=>n+f(r),0)
 const mean=xs=>xs.length?total(xs,x=>x)/xs.length:null
@@ -16,8 +16,8 @@ export function overview(rows){
     bias:samples?total(bias,r=>r.mean*r.n)/samples:null,dan:mean(dan),ett:mean(ett)}
 }
 export const metricsList={acc:'ACC',gold:'彩率',bias:'偏移',keys:'键数',ett:'Etterna',dan:'段位分'}
-export function model(series,date,key){
- const list=series.map(d=>({date:d.date,...overview(d.rows)}))
+export function model(series,date,key,metric){
+ const list=series.map(d=>metric?{date:d.date,n:d.rows.length,[key]:metric(d.rows)}:{date:d.date,...overview(d.rows)})
  const row=list.find(d=>d.date===date)
  const before=list.filter(d=>d.date<date&&Number.isFinite(d[key])&&d.n).at(-1)
  const val=d=>d?.n&&Number.isFinite(d[key])?d[key]:null

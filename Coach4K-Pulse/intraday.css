@@ -1,0 +1,48 @@
+#intraday{border-top:1px solid var(--border);margin:22px 0 24px;padding-top:18px;--day-left:94px}
+.dayHead,.dayModes,.dayZoom,.dayLegend,.dayRead,.dayRead>div{display:flex;align-items:center;gap:10px}
+.dayHead h3{font-size:17px;margin:0}
+#dayMetric{height:32px;min-height:32px;width:auto;font-size:13px;padding:3px 10px;background:var(--subtle)}
+.dayModes{margin-left:auto;gap:4px}
+#intraday button{font-size:13px;min-height:30px;padding:3px 12px;border-radius:7px;justify-content:center;border:1px solid transparent;background:transparent;color:var(--sub)}
+#intraday button:hover:not(:disabled){background:var(--subtle);color:var(--fg)}
+#intraday button[aria-pressed=true]{color:var(--acid);background:var(--selected);border-color:var(--selected-border)}
+.dayZoom{border:1px solid var(--border);border-radius:8px;gap:0;margin-left:12px}
+.dayZoom span{min-width:54px;text-align:center;font-size:12px;color:var(--fg)}
+#intraday .dayZoom button{font:500 17px var(--n);padding:0;width:32px}
+.dayLegend{flex-wrap:wrap;gap:7px;margin:14px 0 6px}
+#intraday .dayLegend button{padding:2px 10px;gap:7px;color:var(--fg);background:var(--subtle);font-weight:500}
+#intraday .dayLegend button[aria-pressed=true]{color:var(--day-tone);border-color:color-mix(in srgb,var(--day-tone) 50%,var(--block));background:color-mix(in srgb,var(--day-tone) 10%,var(--block))}
+.dayLegend i{width:8px;height:8px;border-radius:50%;background:var(--day-tone)}
+.dayLegend span{color:var(--sub);font-size:12px}
+.dayScroll{overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.dayCanvas{padding-right:31px}
+.dayTrack{display:grid;grid-template-columns:var(--day-left) minmax(0,1fr);margin:42px 0 17px}
+.dayAxis,.dayTrace,.dayTicks{position:relative}
+.dayAxis{font:500 12px var(--n);color:var(--sub)}
+.dayAxis span{position:absolute;right:20px;white-space:nowrap;transform:translateY(50%)}
+.dayAxis b{position:absolute;right:20px;top:-30px;font:700 11px var(--n);letter-spacing:.4px;color:var(--fg)}
+.dayTrace{height:194px;isolation:isolate}
+.dayTrack:not([data-scale=all]):has(~.dayTrack) .dayTrace{height:166px}
+.dayTrack+.dayTrack .dayTrace{height:126px}
+.dayTrace svg,.dayRule,.dayZero{pointer-events:none;position:absolute;left:0;width:100%}
+.dayTrace svg{inset:0;height:100%;overflow:visible}
+.dayRule{border-bottom:1px dashed var(--border)}
+.dayRule:first-child,.dayZero{border-bottom:1px solid var(--line)}
+.dayTrace path{fill:none;stroke:var(--day-tone);stroke-width:1.8px;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round;opacity:.82}
+#intraday button.dayDot,#intraday button.dayDot:hover{min-height:0;height:18px;width:18px;padding:0;border:0;background:transparent;display:grid;place-items:center;transform:translate(-50%,-50%);position:absolute}
+.dayDot i{display:block;width:9px;height:9px;background:var(--day-tone);border:1.5px solid var(--block);border-radius:50%}
+.dayDot.partial i{background:var(--block);border:2px solid var(--day-tone)}
+.dayDot.void i{background:var(--sub);border:none;height:3px;width:7px;border-radius:1px}
+.dayDot.chosen,.dayDot:focus-visible{z-index:1}
+.dayDot.chosen i,.dayDot:focus-visible i{outline:2px solid var(--day-tone);outline-offset:2px}
+.dayDot:focus-visible{outline:0}
+.dayTicks{margin-left:var(--day-left);font:500 12px var(--n);color:var(--sub);height:23px}
+.dayTicks span{position:absolute;white-space:nowrap;transform:translateX(-50%)}
+.dayRead{min-height:51px;gap:15px;border-radius:9px;background:var(--subtle);margin-top:8px;padding:7px 14px;font-size:13px}
+.dayRead>span,.dayRead small{color:var(--sub);font-weight:400;font-size:13px}
+.dayRead b{color:var(--day-tone);white-space:nowrap}
+.dayRead strong{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.dayRead small{margin-left:8px}
+.dayRead>div{gap:16px;font-weight:650}
+#intraday .dayRead button{padding:0 2px;color:var(--blue)}
+@media(max-width:1100px){.dayRead,.dayRead>div{gap:9px}.dayRead small{display:none}.dayLegend{gap:5px}#intraday .dayLegend button{padding-inline:7px}}

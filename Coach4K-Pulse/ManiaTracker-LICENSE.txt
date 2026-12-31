@@ -2,6 +2,15 @@ Mania Tracker algorithms
 https://github.com/aleju03/mania-tracker/tree/main/algorithms
 player/dan-credit.ts, player/wife-calibration.ts, player/wife-calibration-model.ts, player/tap-wife-accuracy.ts, player/skill-ratings.ts
 
+lib/mania-tracker.js
+https://github.com/aleju03/mania-tracker/tree/3be1060c26b3d7e9441f0efbf7489bc93a99a961/algorithms
+chart/beatmap.ts, classification/{jack-demand,motion-features}.ts, dan-estimator/{features,labels,ln-effective,ln,math,patterns}.ts,
+ln/{skill,skillset-classifier,skillsets,timeline,workload}.ts, player/{dan-clears,skill-ratings}.ts, vibro/detection.ts
+Selected functions compiled from TypeScript for the browser. Chart data supplied in memory.
+lib/trackerMix.js
+https://github.com/aleju03/mania-tracker/tree/3be1060c26b3d7e9441f0efbf7489bc93a99a961/src
+components/maps/SearchCard.tsx, lib/pattern-labels.ts, lib/skill-axes.ts
+
 MIT License
 
 Copyright (c) 2026 aleju03

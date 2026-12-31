@@ -1,0 +1,556 @@
+{
+ "beatmapsets": [
+  {
+   "id": 2253713,
+   "artist": "Blueberry",
+   "title": "Eva 2",
+   "creator": "Pikachui",
+   "status": "graveyard",
+   "play_count": 195,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 4793812,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 41,
+     "difficulty_rating": 6.01413,
+     "count_circles": 578,
+     "count_sliders": 0,
+     "version": "[2K] Shinji's vibro 0.86x (180bpm) OD7"
+    },
+    {
+     "id": 4793813,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 139,
+     "difficulty_rating": 6.35562,
+     "count_circles": 1989,
+     "count_sliders": 11,
+     "version": "[2K] Shinji's vibro 0.9x (190bpm) OD7"
+    },
+    {
+     "id": 4793814,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 126,
+     "difficulty_rating": 6.98127,
+     "count_circles": 1989,
+     "count_sliders": 11,
+     "version": "[2K] Shinji's vibro"
+    }
+   ]
+  },
+  {
+   "id": 2526213,
+   "artist": "Cardboard Box",
+   "title": "The Limit Does Not Exist",
+   "creator": "replcu",
+   "status": "graveyard",
+   "play_count": 334,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5580350,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 113,
+     "difficulty_rating": 4.37279,
+     "count_circles": 1341,
+     "count_sliders": 1,
+     "version": "[2K] 17.33kps"
+    },
+    {
+     "id": 5580351,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 108,
+     "difficulty_rating": 4.57883,
+     "count_circles": 1341,
+     "count_sliders": 1,
+     "version": "18.2kps"
+    },
+    {
+     "id": 5580352,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 103,
+     "difficulty_rating": 4.78348,
+     "count_circles": 1341,
+     "count_sliders": 1,
+     "version": "[2K] 19.06kps"
+    },
+    {
+     "id": 5580353,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 98,
+     "difficulty_rating": 4.98779,
+     "count_circles": 1341,
+     "count_sliders": 1,
+     "version": "[2K] 19.93kps"
+    },
+    {
+     "id": 5580354,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 94,
+     "difficulty_rating": 5.19081,
+     "count_circles": 1341,
+     "count_sliders": 1,
+     "version": "[2K] 20.8kps"
+    },
+    {
+     "id": 5580355,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 90,
+     "difficulty_rating": 5.39673,
+     "count_circles": 1341,
+     "count_sliders": 1,
+     "version": "[2K] 21.66kps"
+    },
+    {
+     "id": 5580356,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 87,
+     "difficulty_rating": 5.60078,
+     "count_circles": 1341,
+     "count_sliders": 1,
+     "version": "[2K] 22.53kps"
+    },
+    {
+     "id": 5580357,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 84,
+     "difficulty_rating": 5.80494,
+     "count_circles": 1341,
+     "count_sliders": 1,
+     "version": "[2K] 23.4kps"
+    },
+    {
+     "id": 5580358,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 81,
+     "difficulty_rating": 6.00898,
+     "count_circles": 1341,
+     "count_sliders": 1,
+     "version": "[2K] 24.26kps"
+    },
+    {
+     "id": 5580359,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 78,
+     "difficulty_rating": 6.2138,
+     "count_circles": 1341,
+     "count_sliders": 1,
+     "version": "[2K] 25.13kps"
+    }
+   ]
+  },
+  {
+   "id": 2556951,
+   "artist": "osu! training man",
+   "title": "TRAINING-1",
+   "creator": "kaishimii",
+   "status": "graveyard",
+   "play_count": 83,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5680095,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 190,
+     "difficulty_rating": 4.04591,
+     "count_circles": 1733,
+     "count_sliders": 0,
+     "version": "[2K] left hand"
+    },
+    {
+     "id": 5680113,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 131,
+     "difficulty_rating": 5.65127,
+     "count_circles": 1733,
+     "count_sliders": 0,
+     "version": "[2K] left hand 1.45x (145bpm) OD10"
+    }
+   ]
+  },
+  {
+   "id": 2019420,
+   "artist": "Unknown",
+   "title": "2K Extra~Zeta",
+   "creator": "power ink",
+   "status": "graveyard",
+   "play_count": 585,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 4205465,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 466,
+     "difficulty_rating": 5.08754,
+     "count_circles": 5404,
+     "count_sliders": 87,
+     "version": "2K Insane"
+    }
+   ]
+  },
+  {
+   "id": 2396016,
+   "artist": "Type R",
+   "title": "Astellion",
+   "creator": "AsaelmasterHola",
+   "status": "graveyard",
+   "play_count": 122,
+   "source": "vivid/stasis",
+   "beatmaps": [
+    {
+     "id": 5190636,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 415,
+     "difficulty_rating": 4.31575,
+     "count_circles": 2286,
+     "count_sliders": 1337,
+     "version": "[2K] I pray you will not disappoint me"
+    }
+   ]
+  },
+  {
+   "id": 2621697,
+   "artist": "",
+   "title": "LachrymaRe:QueenMGuitar",
+   "creator": "firdyth",
+   "status": "graveyard",
+   "play_count": 13,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5885237,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 118,
+     "difficulty_rating": 4.29398,
+     "count_circles": 591,
+     "count_sliders": 200,
+     "version": "[2K] Guitar - Remake (Neft)"
+    },
+    {
+     "id": 5885238,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 119,
+     "difficulty_rating": 4.12537,
+     "count_circles": 488,
+     "count_sliders": 180,
+     "version": "[2K] Guitar RHYTHM MAN"
+    },
+    {
+     "id": 5912350,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 119,
+     "difficulty_rating": 3.76881,
+     "count_circles": 352,
+     "count_sliders": 122,
+     "version": "[2K] Guitar - Remake (LASTEST UPDATE)"
+    }
+   ]
+  },
+  {
+   "id": 1713914,
+   "artist": "Marcovei",
+   "title": "Parallax",
+   "creator": "golbolaquadrad0",
+   "status": "graveyard",
+   "play_count": 40,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 3502132,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 843,
+     "difficulty_rating": 3.49295,
+     "count_circles": 11340,
+     "count_sliders": 0,
+     "version": "[2K] Insane 0.85x (102bpm)"
+    },
+    {
+     "id": 3502133,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 896,
+     "difficulty_rating": 3.30513,
+     "count_circles": 11340,
+     "count_sliders": 0,
+     "version": "[2K] Insane 0.8x (96bpm)"
+    },
+    {
+     "id": 3502134,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 755,
+     "difficulty_rating": 3.87069,
+     "count_circles": 11340,
+     "count_sliders": 0,
+     "version": "[2K] Insane 0.95x (114bpm)"
+    },
+    {
+     "id": 3502135,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 797,
+     "difficulty_rating": 3.68282,
+     "count_circles": 11340,
+     "count_sliders": 0,
+     "version": "[2K] Insane 0.9x (108bpm)"
+    },
+    {
+     "id": 3502136,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 717,
+     "difficulty_rating": 4.0567,
+     "count_circles": 11340,
+     "count_sliders": 0,
+     "version": "[2K] Insane"
+    }
+   ]
+  },
+  {
+   "id": 2650514,
+   "artist": "Qualifiers",
+   "title": "Sparxe's Two Key Event 2",
+   "creator": "Sparxe",
+   "status": "graveyard",
+   "play_count": 1460,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5990961,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 196,
+     "difficulty_rating": 3.3805,
+     "count_circles": 1827,
+     "count_sliders": 2,
+     "version": "[2K] suzumu feat. Kagamine Len - Kakumeisei ousama densenbyou"
+    },
+    {
+     "id": 5990979,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 112,
+     "difficulty_rating": 3.38002,
+     "count_circles": 864,
+     "count_sliders": 0,
+     "version": "[2K] A.SAKA - Nanatsu Issenzakura"
+    },
+    {
+     "id": 5990980,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 140,
+     "difficulty_rating": 3.69349,
+     "count_circles": 752,
+     "count_sliders": 626,
+     "version": "[2K] Kenneyon & Kara - Wildflower"
+    },
+    {
+     "id": 5990981,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 112,
+     "difficulty_rating": 3.98232,
+     "count_circles": 1321,
+     "count_sliders": 2,
+     "version": "[2K] millstones - Tomato Leaf Breaks"
+    },
+    {
+     "id": 5990982,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 71,
+     "difficulty_rating": 3.0649,
+     "count_circles": 65,
+     "count_sliders": 543,
+     "version": "[2K] tephe - Neppa feat. Butter"
+    },
+    {
+     "id": 5990983,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 125,
+     "difficulty_rating": 3.73431,
+     "count_circles": 655,
+     "count_sliders": 582,
+     "version": "[2K] yaseta - Wommotion (Game Edit)"
+    }
+   ]
+  },
+  {
+   "id": 2592856,
+   "artist": "Toby Fox",
+   "title": "4rd Sanctuary",
+   "creator": "Ayeah755",
+   "status": "graveyard",
+   "play_count": 294,
+   "source": "Deltarune Ch. 5",
+   "beatmaps": [
+    {
+     "id": 5789127,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 77,
+     "difficulty_rating": 2.99846,
+     "count_circles": 298,
+     "count_sliders": 168,
+     "version": "[2K] 4nd Sanctuary - Susie's Rude Buster"
+    },
+    {
+     "id": 5789128,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 77,
+     "difficulty_rating": 1.75241,
+     "count_circles": 195,
+     "count_sliders": 51,
+     "version": "[2K] 4st Sanctuary - Ralsei's HealPrayer"
+    }
+   ]
+  },
+  {
+   "id": 2135117,
+   "artist": "Soundhorizon",
+   "title": "Another Lost",
+   "creator": "power ink",
+   "status": "graveyard",
+   "play_count": 159,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 4492550,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 214,
+     "difficulty_rating": 1.18374,
+     "count_circles": 363,
+     "count_sliders": 4,
+     "version": "2K beginner"
+    },
+    {
+     "id": 4492551,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 214,
+     "difficulty_rating": 1.89764,
+     "count_circles": 878,
+     "count_sliders": 0,
+     "version": "2K Noob"
+    },
+    {
+     "id": 4492636,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 214,
+     "difficulty_rating": 2.70207,
+     "count_circles": 1098,
+     "count_sliders": 11,
+     "version": "2K Extra"
+    }
+   ]
+  },
+  {
+   "id": 2320991,
+   "artist": "Shokotan Daisuki Dempagumi",
+   "title": "PUNCH LINE!",
+   "creator": "netzoid",
+   "status": "graveyard",
+   "play_count": 263,
+   "source": "PUNCH LINE",
+   "beatmaps": [
+    {
+     "id": 4972344,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 66,
+     "difficulty_rating": 1.36047,
+     "count_circles": 126,
+     "count_sliders": 45,
+     "version": "2k Easy"
+    },
+    {
+     "id": 4972345,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 66,
+     "difficulty_rating": 2.25218,
+     "count_circles": 281,
+     "count_sliders": 62,
+     "version": "2k Hard"
+    },
+    {
+     "id": 4972346,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 66,
+     "difficulty_rating": 2.53741,
+     "count_circles": 259,
+     "count_sliders": 129,
+     "version": "2k Insane"
+    },
+    {
+     "id": 4972347,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 66,
+     "difficulty_rating": 1.75313,
+     "count_circles": 183,
+     "count_sliders": 59,
+     "version": "2k Normal"
+    }
+   ]
+  },
+  {
+   "id": 2287461,
+   "artist": "ISAo",
+   "title": "IMP* (Game Ver.)",
+   "creator": "Drum-Hitnormal",
+   "status": "graveyard",
+   "play_count": 54,
+   "source": "アリアサキュズム",
+   "beatmaps": [
+    {
+     "id": 4880581,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 149,
+     "difficulty_rating": 2.16738,
+     "count_circles": 335,
+     "count_sliders": 268,
+     "version": "[2K] Expert"
+    },
+    {
+     "id": 4882036,
+     "cs": 2,
+     "mode": "mania",
+     "total_length": 149,
+     "difficulty_rating": 1.59617,
+     "count_circles": 331,
+     "count_sliders": 131,
+     "version": "[2K] Hard"
+    }
+   ]
+  }
+ ]
+}

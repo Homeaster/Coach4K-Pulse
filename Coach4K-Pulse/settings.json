@@ -2,23 +2,31 @@
   {
     "uniqueID": "panel",
     "type": "button",
-    "title": "训练面板",
-    "description": "连接曲库，选择计划，查看成绩",
+    "title": "训练面板 / Open panel",
+    "description": "连接曲库，选择计划，查看成绩 / Choose English in the panel.",
     "value": "/Coach4K-Pulse/control.html",
+    "options": []
+  },
+  {
+    "uniqueID": "menuLink",
+    "type": "button",
+    "title": "快捷菜单 / Quick menu",
+    "description": "点击菜单操作训练 / Run actions from the menu.",
+    "value": "/Coach4K-Pulse/index.html?menu=1",
     "options": []
   },
   {
     "uniqueID": "plan",
     "type": "header",
-    "title": "叠加层显示",
+    "title": "叠加层显示 / Overlay",
     "options": [],
     "value": ""
   },
   {
     "uniqueID": "theme",
     "type": "options",
-    "title": "主题色",
-    "description": "",
+    "title": "主题色 / Theme",
+    "description": "Green / Blue / Pink",
     "options": [
       "离子绿",
       "冰川蓝",
@@ -29,7 +37,7 @@
   {
     "uniqueID": "song",
     "type": "checkbox",
-    "title": "选歌推荐",
+    "title": "选歌推荐 / Song select",
     "description": "键型、段位和剩余首数",
     "options": [],
     "value": true
@@ -37,7 +45,7 @@
   {
     "uniqueID": "meter",
     "type": "checkbox",
-    "title": "打歌面板",
+    "title": "打歌面板 / Gameplay",
     "description": "在面板设置 KPS、偏移和 ACC",
     "options": [],
     "value": true
@@ -45,7 +53,7 @@
   {
     "uniqueID": "lanes",
     "type": "checkbox",
-    "title": "分轨结算",
+    "title": "分轨结算 / Per-key results",
     "description": "关闭后使用综合成绩",
     "options": [],
     "value": true
@@ -53,14 +61,14 @@
   {
     "uniqueID": "history",
     "type": "header",
-    "title": "结算与外观",
+    "title": "结算与外观 / Results & style",
     "options": [],
     "value": ""
   },
   {
     "uniqueID": "result",
     "type": "checkbox",
-    "title": "曲后总结",
+    "title": "曲后总结 / Results",
     "description": "显示本局准确率和偏移",
     "options": [],
     "value": true
@@ -68,7 +76,7 @@
   {
     "uniqueID": "motion",
     "type": "checkbox",
-    "title": "流光与动画",
+    "title": "流光与动画 / Motion",
     "description": "",
     "options": [],
     "value": true
@@ -76,15 +84,15 @@
   {
     "uniqueID": "keyRelay",
     "type": "header",
-    "title": "面板外观",
+    "title": "面板外观 / Appearance",
     "options": [],
     "value": ""
   },
   {
     "uniqueID": "surface",
     "type": "options",
-    "title": "面板底色",
-    "description": "",
+    "title": "面板底色 / Background",
+    "description": "Dark / Translucent / Transparent",
     "options": [
       "深色",
       "半透明",

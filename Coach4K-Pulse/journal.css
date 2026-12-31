@@ -1,0 +1,152 @@
+.favStar,.card .favStar{float:left;display:inline-flex;align-items:center;justify-content:center;height:28px;min-height:0;width:28px;margin-right:7px;padding:0;background:transparent;font-size:21px;border:none;color:var(--sub);line-height:1}
+.favStar[aria-pressed=true],.card .favStar:hover{color:#ffbb43}
+.favMode{display:inline-flex;gap:4px;margin:2px 5px}
+#healthRows{display:grid;grid-template-columns:1fr 1fr;gap:8px 21px;font-size:13px;user-select:text}
+#healthRows>div{display:flex;align-items:center;justify-content:space-between;gap:7px}
+#healthRows span{color:var(--sub)}
+#healthRows b{text-align:right;font-weight:500}
+#rateDialog{width:700px;padding:26px}
+#rateDialog .actions{flex-wrap:wrap}
+#rateDialog [data-rate]{padding:8px 12px}
+#rateDialog [aria-pressed=true]{color:var(--acid);border-color:var(--selected-border);background:var(--selected)}
+#rateDialog .ratePick{padding:12px 0;gap:22px;border-block:1px solid var(--border);justify-content:flex-start}
+#rateDialog #rateSlots{margin:14px 0;justify-content:flex-start;gap:28px}
+#rateSlots label{display:flex;align-items:center;gap:10px;color:var(--sub)}
+#rateSlots input{width:100px}
+#rateList{color:var(--acid);line-height:1.6;overflow-wrap:anywhere}
+#rateList:empty{display:none}
+#rateDialog progress{width:100%;accent-color:var(--acid)}
+#rateTitle,#rateMessage{overflow-wrap:anywhere;margin:18px 0}
+#rateMessage{font-size:14px;color:var(--blue)}
+#rateDialog .rateTargets,#rateDialog .rateNumberGroup,#rateDialog #rateBpmGroup{display:flex;align-items:center;gap:10px;flex-direction:row}
+#rateDialog .rateTargets{margin-top:17px;gap:24px;flex-wrap:wrap;color:var(--sub);font-size:14px}
+#rateDialog .rateTargets button{padding:5px;width:36px;height:38px;font-size:19px}
+#rateDialog .rateNumberGroup{gap:5px}
+#rateDialog .rateNumberGroup label{margin-right:5px}
+#rateNumber,#rateBpm{width:92px;text-align:center;height:38px;padding:4px 7px;font-variant-numeric:tabular-nums}
+#rateOriginal{margin-left:auto}
+#rateDialog [hidden]{display:none!important}
+#rateDialog [data-rate]{flex:1}
+#rateInfo{padding:3px 0 12px}
+#packPane select,#packQuery{max-width:252px}
+#packPane .flow{gap:10px;flex-wrap:wrap}
+#packPane .actions{flex-wrap:wrap}
+#packLive,#packPane .packState:has(#packOnlineStatus:not(:empty)){margin-top:13px}
+#packOnlineStatus{font-size:14px;color:var(--sub)}
+#packLoading{width:min(300px,40%);accent-color:var(--acid)}
+#packPicks{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+#packPicks button{display:grid;text-align:left;justify-items:start;gap:5px;min-width:180px;flex:1 1 190px;border-radius:10px;padding:10px 14px}
+#packPicks button span{font-size:13px;color:var(--sub)}
+#packPicks button:hover,#packPicks button[aria-pressed=true]{border-color:var(--acid)}
+#packRows .ops a{display:inline-flex;align-items:center;gap:5px;vertical-align:middle}
+#packRows .ops .packDirect{padding:5px 10px;border-radius:6px;color:var(--acid);background:var(--selected);margin-left:12px;font-size:13px}
+#packRows .ops a:hover{text-decoration:underline}
+#rateProgress{width:100%;accent-color:var(--acid)}
+#rateDialog .caption{margin-top:18px}
+#goalChoice{max-width:220px}
+#goalCourse{max-width:min(270px,100%)}
+#planHints:not(:has(small:not([hidden]))){display:none}
+#planHints{display:flex;gap:14px;margin:-7px 0 12px;color:var(--sub)}
+#planIntent{margin-right:auto;color:var(--acid);white-space:nowrap}
+#analysisTabs,.jTitle,.jTile,.jChart,.jAxis{display:flex}
+#analysisTabs,.jTitle{align-items:center;gap:9px;flex-wrap:wrap}
+#analysisTabs{margin:0 0 19px}
+#analysisTabs button{background:transparent;border:1px solid transparent;color:var(--sub);min-height:32px;padding:6px 13px;font-weight:600}
+#analysisTabs button:hover{background:var(--subtle)}
+#analysisTabs button[aria-pressed=true],#journal button.small[aria-pressed=true]{background:var(--selected);border-color:var(--selected-border);color:var(--acid)}
+#analysisDays{margin-left:auto;min-height:32px;height:34px}
+.jTitle{justify-content:space-between;margin:24px 0 13px}
+.jTitle:first-child{margin-top:0}
+.growthHead select{width:auto;max-width:200px;min-height:32px;padding:4px 9px;height:34px;font-size:13px}
+.growthStats,.growthStats>div{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.growthStats{justify-content:space-between;font-size:13px;color:var(--sub)}
+.growthStats span b{color:var(--fg);font-size:17px;font-family:var(--n)}
+.growthStats>.actions{gap:5px}
+.jProfile{display:grid;grid-template-columns:minmax(275px,29%) minmax(0,1fr);gap:20px;align-items:center}
+.jrCard{background:var(--field);border-radius:12px;border:1px solid var(--border);padding:3px 8px 12px}
+.jrStage{width:100%;max-width:360px;aspect-ratio:374/354;position:relative;margin:auto}
+.jrStage svg{width:100%;height:100%;fill:none}
+.jrGrid{stroke:var(--line);stroke-width:1.2}
+.jr-now{stroke:var(--acid);stroke-width:2}
+.jr-now polygon{fill:color-mix(in srgb,var(--acid) 13%,transparent)}
+.jr-before{stroke:var(--blue);stroke-width:1.7;stroke-dasharray:4 4}
+.jrStage circle{fill:var(--field);stroke-dasharray:none}
+#journal .jrAxis{position:absolute;flex-direction:column;gap:0;line-height:1.4;font-size:12px;min-height:32px;border:0;background:none;color:var(--sub);padding:3px;transform:translate(-50%,-50%)}
+.jrAxis b{font-size:13px;color:var(--fg)}
+#journal .jrAxis:is(:hover,[aria-pressed=true]),.jrAxis[aria-pressed=true] b{color:var(--acid)}
+.jrLegend{display:flex;justify-content:center;gap:16px;font-size:12px;color:var(--sub)}
+.jrLegend span:before{content:"";display:inline-block;vertical-align:middle;margin-right:6px;width:16px;border-top:2px solid var(--acid)}
+.jrLegend span+span:before{border-top:dashed 2px var(--blue)}
+@media(max-width:1260px){.jProfile{grid-template-columns:270px minmax(0,1fr);gap:11px}#journal .jProfile td,#journal .jProfile th{padding:8px 5px;font-size:12px}}
+.jBlank{padding:34px 10px;text-align:center;color:var(--sub);background:var(--field);border-radius:10px}
+#journal .jProfile tr[data-skill-row]{cursor:pointer}
+#journal .jProfile tr[data-skill-row]:hover>td{background:color-mix(in srgb,var(--blue) 10%,transparent)}
+#journal .jProfile tr.jSelected>td,#journal .jProfile tr.jSelected:hover>td{background:color-mix(in srgb,var(--blue) 20%,var(--field));color:var(--fg);font-weight:650}
+#journal .jProfile tr.jSelected>td:first-child{box-shadow:inset 4px 0 var(--blue)}
+#journal .jProfile tr.jSelected button{font-weight:800}
+#journal .jAxis.fixedDan{position:relative;padding:0;width:26px}
+.jAxis.fixedDan span{position:absolute;right:0;transform:translateY(-50%)}
+#journal .growthStats #danZoom{margin-left:6px;min-width:45px;color:var(--blue)}
+#journal td,#journal th{white-space:nowrap;padding:10px}
+#journal tr.jSelected button{color:var(--blue)}
+#journal .tablewrap{min-width:0;margin-top:0}
+#journal .link{font-size:14px}
+.jChart{height:184px;margin:15px 0 0;gap:14px;align-items:stretch;padding:6px 22px 26px 0}
+#courseHistory .jPoint[aria-current=true] i{outline:2px solid var(--acid);outline-offset:2px}
+#coursePart{max-width:350px}
+.jPlot{flex:1;position:relative}
+.jPlot svg{position:absolute;width:100%;height:100%;inset:0}
+.jPlot small{position:absolute;top:100%;transform:translateX(-50%);white-space:nowrap;font-size:12px}
+.jPoint{position:absolute;transform:translate(-50%,-50%);padding:0;height:18px;width:12px;min-height:0;background:none;border:0}
+.jPoint:active,.jPoint:hover,.jPoint:focus-visible{transform:translate(-50%,-50%) scale(1.4);background:none;z-index:1}
+.jPoint i{width:7px;height:7px;border-radius:50%;background:var(--field);border:2px solid var(--blue)}
+.jPoint:hover i,.jPoint:focus-visible i{background:var(--acid)}
+.jAxis{flex-direction:column;justify-content:space-between;text-align:right;padding:9px 0;font-size:12px;color:var(--sub)}
+.jReadout{font-size:14px;text-align:right;color:var(--blue);margin-top:7px}
+.jInfo{color:var(--sub);font-size:13px;line-height:1.9;margin-top:9px}
+.jInfo summary{width:fit-content;cursor:pointer}
+.holdStats td.lnEarly{color:var(--blue,#68b5ff)}
+.holdStats td.lnLate{color:var(--red,#ff727e)}
+.holdStats td,.holdStats th{font-variant-numeric:tabular-nums;padding-inline:10px}
+.holdStats th:nth-child(3),.holdStats th:nth-child(8),.holdStats td:nth-child(3),.holdStats td:nth-child(8){border-left:1px solid var(--border)}
+.jGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(164px,1fr));gap:12px}
+.jTile{flex-direction:column;gap:5px;border:1px solid var(--border);border-radius:11px;padding:14px 17px;background:var(--field)}
+.practiceInsight{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 0;font-size:14px;color:var(--sub)}
+.practiceInsight button{display:flex;gap:10px;align-items:center;min-height:32px;padding:6px 10px;font-size:13px;background:var(--field);font-weight:500}
+.practiceInsight b{color:#f1c975}
+.practiceInsight small{color:var(--sub)}
+#journal .jProfile td .trendNote{color:#f1c975;font-size:12px;margin-left:7px}
+.jInline{display:flex;align-items:center;gap:9px;flex-direction:row}
+.jBar{display:inline-block;vertical-align:middle;width:clamp(48px,8vw,132px);height:6px;border-radius:4px;background:var(--line);overflow:hidden;margin-right:8px}
+.jBar i{display:block;height:100%;background:var(--blue);border-radius:inherit}
+.jScroll{max-height:354px;overflow:auto}
+.jScroll.jBests{max-height:440px}
+.jBests [data-best-song]{font:inherit;font-weight:600;min-height:0;max-width:38vw;text-overflow:ellipsis;overflow:hidden;vertical-align:middle;white-space:nowrap}
+.jBests [data-best-song]:hover{text-decoration:underline}
+.courseTop{display:grid;grid-template-columns:1fr 1.7fr 120px auto;gap:10px}.courseTop>*{min-width:0}
+#journal .courseGoal{width:96px}#journal .courseName{width:220px}#journal .courseScore{width:105px}
+#journal .courseMiss{color:var(--sub)}
+#journal .courseSaved{max-width:410px}
+#journal .courseScore:invalid,#journal .courseScore[aria-invalid=true]{border-color:#ff6577}
+.songPick{display:grid;grid-template-columns:1fr 2fr;gap:12px}.songPick>*{min-width:0}
+.halfForm{grid-template-columns:repeat(auto-fit,minmax(204px,1fr))}
+#journal .halfForm strong{font-size:17px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.jTile strong{font-size:22px;font-weight:650}
+.holdNotice{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--sub);margin:12px 0}
+.holdSong{width:100%;display:grid;grid-template-columns:minmax(120px,1fr) repeat(5,minmax(74px,10%));gap:12px;padding:11px 12px;text-align:right;align-items:center;color:var(--sub);font-size:13px;font-variant-numeric:tabular-nums}
+button.holdSong{font-size:14px;border:0;border-radius:0;border-top:1px solid var(--border);font-weight:500;color:var(--fg);background:transparent}
+button.holdSong:hover,button.holdSong:focus-visible{background:var(--field)}
+.holdSong>span:first-child{text-align:left;overflow:hidden}
+.holdSong b,.holdSong small{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.holdSong small{margin-top:4px;color:var(--sub);font-size:12px}
+#moreHolds{margin:12px auto}
+@media(max-width:930px){.holdSong{grid-template-columns:minmax(110px,1fr) repeat(5,69px);gap:5px;padding-inline:3px}}
+.jTile span{color:var(--sub);font-size:12px}
+
+#journal .journalExtra{margin:18px 0 0;border-block-start:1px solid var(--border)}
+#journal .journalExtra>summary{cursor:pointer;padding:15px 0;font-weight:650;list-style:none}
+#journal .journalExtra>summary::before{content:"›";display:inline-block;margin-right:10px;color:var(--sub);transition:transform .14s}
+#journal .journalExtra[open]>summary::before{transform:rotate(90deg)}
+#journal .journalExtra>summary:is(:hover,:focus-visible){color:var(--acid)}
+#journal .journalExtra>div{padding:0 0 12px}
+#journal #courseAnalysis>.jTitle{margin:0}

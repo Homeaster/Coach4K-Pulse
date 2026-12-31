@@ -19,7 +19,7 @@ function wife(t){
  const x=(65-t)/22.7,k=1/(1+.3275911*x)
  return 1-k*(.254829592+k*(-.284496736+k*(1.421413741+k*(-1.453152027+1.061405429*k))))*Math.exp(-x*x)
 }
-export function wifeGoal(hits,od,rate,ratio,flags=0){
+export function wifeGoal(hits,od,rate,ratio,flags=0,columns=4){
  if(!valid(hits)||!(rate>0)||!Number.isFinite(od)||!(ratio>=0&&ratio<=1))return null
  od=Math.max(0,Math.min(10,od))
  const v2=Boolean(flags&536870912),scale=(flags&2?1.4:1)/(flags&16?1.4:1)
@@ -32,6 +32,12 @@ export function wifeGoal(hits,od,rate,ratio,flags=0){
     return total/96
  })
  weight.push(-2.75)
+ if(columns!==4){
+   if(columns!==6&&columns!==7)return null
+   const mean=hits.reduce((s,n,i)=>s+n*weight[5-i],0)/sum(hits)
+   const goal=Math.round(1e4*Math.min(mean,.9975))/1e4
+   return goal>.8?goal:null
+ }
  const anchors=[0,.15,.5,1],i=ratio<=.15?0:ratio<=.5?1:2
  const f=(ratio-anchors[i])/(anchors[i+1]-anchors[i])
  const counts=hits.slice().reverse(),n=sum(counts),b=i+(v2?3:0)
@@ -68,7 +74,7 @@ const highLN=[[0,0],[1,0],[1.5,.15],[2,.3],[2.5,.5],[2.7,.7]]
 const lowRC=[[0,0],[1,-.5075],[4,-1.25],[5,-1.5]]
 const lowLN=[...lowRC,[6,-1.75]]
 export function danCredit(row){
- if(!row.complete||!valid(row.hits))return null
+ if((row.columns??4)!==4||!row.complete||!valid(row.hits))return null
  const ln=row.tag==='LN'
  const rank=ln?(row.lnGrade>0?row.lnGrade/5:null):Number.isFinite(row.rawDan)?row.rawDan:row.grade>0?row.grade/5:null
  if(!(rank>0))return null

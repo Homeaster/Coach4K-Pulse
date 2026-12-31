@@ -1,0 +1,4 @@
+[
+  {"uniqueID":"menuLink","type":"button","title":"快捷菜单 / Quick menu","options":[],"value":"/Coach4K-Pulse/index.html?menu=1"},
+  {"uniqueID":"panel","type":"button","title":"打开训练面板 / Open panel","options":[],"value":"/Coach4K-Pulse/control.html"}
+]

@@ -5,3 +5,4 @@
 *.zip binary
 *.png binary
 /docs/*.png export-ignore
+/docs/2.5/*.png export-ignore

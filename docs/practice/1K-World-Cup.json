@@ -1,0 +1,743 @@
+{
+ "beatmapsets": [
+  {
+   "id": 2573337,
+   "artist": "Grand Finals",
+   "title": "One Key World Cup 2026 (1KWC)",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 657,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5729274,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 159,
+     "difficulty_rating": 4.82769,
+     "count_circles": 0,
+     "count_sliders": 1263,
+     "version": "[1K] Frums (unknown \"lambda\") - 19ZZ"
+    },
+    {
+     "id": 5729275,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 161,
+     "difficulty_rating": 5.2662,
+     "count_circles": 1680,
+     "count_sliders": 0,
+     "version": "[1K] goreshit - one way to hannover (Cut Ver.)"
+    },
+    {
+     "id": 5729277,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 188,
+     "difficulty_rating": 5.38181,
+     "count_circles": 1661,
+     "count_sliders": 205,
+     "version": "[1K] Laur - Kokushi Musou"
+    },
+    {
+     "id": 5729278,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 162,
+     "difficulty_rating": 5.09238,
+     "count_circles": 918,
+     "count_sliders": 584,
+     "version": "[1K] Ludicin - Obliterate"
+    },
+    {
+     "id": 5729279,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 124,
+     "difficulty_rating": 5.40173,
+     "count_circles": 0,
+     "count_sliders": 1272,
+     "version": "[1K] Lundy vs. Behr - The 20th Century BLITZ"
+    },
+    {
+     "id": 5729281,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 106,
+     "difficulty_rating": 4.99873,
+     "count_circles": 616,
+     "count_sliders": 456,
+     "version": "[1K] Riya - Final Hope"
+    },
+    {
+     "id": 5729282,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 166,
+     "difficulty_rating": 3.99506,
+     "count_circles": 510,
+     "count_sliders": 280,
+     "version": "[1K] sakuraburst - anticrystal"
+    },
+    {
+     "id": 5729283,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 114,
+     "difficulty_rating": 5.06505,
+     "count_circles": 1108,
+     "count_sliders": 27,
+     "version": "[1K] Yunosuke - Illusional Flashback"
+    }
+   ]
+  },
+  {
+   "id": 2570019,
+   "artist": "Finals",
+   "title": "One Key World Cup 2026 (1KWC)",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 763,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5719156,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 107,
+     "difficulty_rating": 4.10246,
+     "count_circles": 449,
+     "count_sliders": 393,
+     "version": "[1K] Agressor Bunx - Acid Mirage (Cut Ver.)"
+    },
+    {
+     "id": 5719157,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 152,
+     "difficulty_rating": 3.87302,
+     "count_circles": 735,
+     "count_sliders": 242,
+     "version": "[1K] BilliumMoto - Hypersurface"
+    },
+    {
+     "id": 5719158,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 291,
+     "difficulty_rating": 5.08761,
+     "count_circles": 1654,
+     "count_sliders": 1173,
+     "version": "[1K] BrayanKitsn - The Last Fenrir"
+    },
+    {
+     "id": 5719159,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 161,
+     "difficulty_rating": 4.17251,
+     "count_circles": 527,
+     "count_sliders": 390,
+     "version": "[1K] iFeature & Phastrom - Time Runs Out"
+    },
+    {
+     "id": 5719160,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 167,
+     "difficulty_rating": 4.8687,
+     "count_circles": 142,
+     "count_sliders": 1261,
+     "version": "[1K] KikuoHana - Hibi Darake no Me (Cut Ver.)"
+    },
+    {
+     "id": 5719161,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 109,
+     "difficulty_rating": 4.30887,
+     "count_circles": 0,
+     "count_sliders": 850,
+     "version": "[1K] RiraN - Ready For The Madness"
+    },
+    {
+     "id": 5719162,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 150,
+     "difficulty_rating": 4.53639,
+     "count_circles": 1327,
+     "count_sliders": 12,
+     "version": "[1K] Rivers of Nihil - Hollow (Cut Ver.)"
+    },
+    {
+     "id": 5719163,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 203,
+     "difficulty_rating": 4.80087,
+     "count_circles": 1741,
+     "count_sliders": 0,
+     "version": "[1K] Vektor - Dark Creations, Dead Creators"
+    }
+   ]
+  },
+  {
+   "id": 2361968,
+   "artist": "Tiebreaker",
+   "title": "One Key World Cup 2025 (1KWC)",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 307,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5091330,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 268,
+     "difficulty_rating": 3.64625,
+     "count_circles": 1166,
+     "count_sliders": 667,
+     "version": "[1K] Dazuko as \"Kazuya\" - Pixel Love (Feeling Naughty)"
+    },
+    {
+     "id": 5101839,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 307,
+     "difficulty_rating": 3.97253,
+     "count_circles": 1606,
+     "count_sliders": 518,
+     "version": "[1K] Our Stolen Theory - United (L.A.O.S Remix)"
+    },
+    {
+     "id": 5111862,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 360,
+     "difficulty_rating": 4.24761,
+     "count_circles": 1734,
+     "count_sliders": 633,
+     "version": "[1K] Kou! - Youkaikakushi Nijyusekai"
+    },
+    {
+     "id": 5124383,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 300,
+     "difficulty_rating": 4.56998,
+     "count_circles": 1425,
+     "count_sliders": 618,
+     "version": "[1K] Xyris - Reikoku Assassins"
+    },
+    {
+     "id": 5135387,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 323,
+     "difficulty_rating": 4.98068,
+     "count_circles": 1736,
+     "count_sliders": 932,
+     "version": "[1K] Cansol - Train of Thought"
+    }
+   ]
+  },
+  {
+   "id": 2361967,
+   "artist": "Bracket",
+   "title": "One Key World Cup 2025 (1KWC)",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 1162,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5091329,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 190,
+     "difficulty_rating": 3.2137,
+     "count_circles": 1075,
+     "count_sliders": 70,
+     "version": "[1K] my sound life - waterflowing"
+    },
+    {
+     "id": 5101838,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 197,
+     "difficulty_rating": 3.49529,
+     "count_circles": 840,
+     "count_sliders": 237,
+     "version": "[1K] Grant Bowtie - Cloud Nine"
+    },
+    {
+     "id": 5111853,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 200,
+     "difficulty_rating": 4.0859,
+     "count_circles": 1290,
+     "count_sliders": 0,
+     "version": "[1K] 0 K - Luminous * Ciel"
+    },
+    {
+     "id": 5124370,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 179,
+     "difficulty_rating": 4.09379,
+     "count_circles": 860,
+     "count_sliders": 432,
+     "version": "[1K] awfuless - Temptation"
+    },
+    {
+     "id": 5135379,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 116,
+     "difficulty_rating": 3.46192,
+     "count_circles": 96,
+     "count_sliders": 557,
+     "version": "[1K] Andromedik - Don't Say (osu! edit)"
+    },
+    {
+     "id": 5146389,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 120,
+     "difficulty_rating": 4.65861,
+     "count_circles": 1000,
+     "count_sliders": 0,
+     "version": "[1K] KASHIWA Daisuke - Aqua Regia (Cut Ver.)"
+    },
+    {
+     "id": 5146390,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 149,
+     "difficulty_rating": 4.75298,
+     "count_circles": 0,
+     "count_sliders": 1346,
+     "version": "[1K] Xeven - MMXVI"
+    }
+   ]
+  },
+  {
+   "id": 2566350,
+   "artist": "Semifinals",
+   "title": "One Key World Cup 2026 (1KWC)",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 1528,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5708626,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 125,
+     "difficulty_rating": 3.91563,
+     "count_circles": 0,
+     "count_sliders": 1013,
+     "version": "[1K] 1zm8 - IDEAL [SHIFT]"
+    },
+    {
+     "id": 5708627,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 188,
+     "difficulty_rating": 3.91147,
+     "count_circles": 1381,
+     "count_sliders": 50,
+     "version": "[1K] Inferi - Eldritch Evolution (Cut Ver.)"
+    },
+    {
+     "id": 5708628,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 140,
+     "difficulty_rating": 4.00687,
+     "count_circles": 1102,
+     "count_sliders": 0,
+     "version": "[1K] Initial P feat. Vandalet - Crazy For Your Fire (Hyper Techno Ver.) (Cut Ver.)"
+    },
+    {
+     "id": 5708629,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 170,
+     "difficulty_rating": 3.69251,
+     "count_circles": 0,
+     "count_sliders": 932,
+     "version": "[1K] Native Construct - Mute (Cut Ver.)"
+    },
+    {
+     "id": 5708630,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 252,
+     "difficulty_rating": 4.44101,
+     "count_circles": 1508,
+     "count_sliders": 753,
+     "version": "[1K] NIWASHI - Playing with Ruby"
+    },
+    {
+     "id": 5708631,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 152,
+     "difficulty_rating": 3.93447,
+     "count_circles": 850,
+     "count_sliders": 219,
+     "version": "[1K] Redside - First Adventure"
+    },
+    {
+     "id": 5708632,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 336,
+     "difficulty_rating": 4.66631,
+     "count_circles": 1427,
+     "count_sliders": 953,
+     "version": "[1K] Sad Keyboard Guy & Myntian - Void//Shader (feat. xia)"
+    },
+    {
+     "id": 5708633,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 194,
+     "difficulty_rating": 3.46607,
+     "count_circles": 650,
+     "count_sliders": 394,
+     "version": "[1K] Tanger - Tangier"
+    },
+    {
+     "id": 5708634,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 77,
+     "difficulty_rating": 4.29476,
+     "count_circles": 512,
+     "count_sliders": 156,
+     "version": "[1K] WhiteSakata - Futurecore 0331"
+    }
+   ]
+  },
+  {
+   "id": 2562711,
+   "artist": "Quarterfinals",
+   "title": "One Key World Cup 2026 (1KWC)",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 1401,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5697821,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 235,
+     "difficulty_rating": 3.59181,
+     "count_circles": 0,
+     "count_sliders": 1324,
+     "version": "[1K] Disasterpeace - Jump Error"
+    },
+    {
+     "id": 5697822,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 315,
+     "difficulty_rating": 3.87159,
+     "count_circles": 1415,
+     "count_sliders": 555,
+     "version": "[1K] EPICA - Architect of Light"
+    },
+    {
+     "id": 5697823,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 173,
+     "difficulty_rating": 3.84544,
+     "count_circles": 1277,
+     "count_sliders": 0,
+     "version": "[1K] Hige DriVAN - Oh Yeah! [Singapore MIX] (Cut Ver.)"
+    },
+    {
+     "id": 5697824,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 125,
+     "difficulty_rating": 3.10653,
+     "count_circles": 463,
+     "count_sliders": 248,
+     "version": "[1K] Iriss-Frantzz - Turndup"
+    },
+    {
+     "id": 5697825,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 165,
+     "difficulty_rating": 3.73527,
+     "count_circles": 1145,
+     "count_sliders": 0,
+     "version": "[1K] MIMI - Mizuoto to Curtain"
+    },
+    {
+     "id": 5697826,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 119,
+     "difficulty_rating": 3.67781,
+     "count_circles": 603,
+     "count_sliders": 164,
+     "version": "[1K] MiNTi - Fresh It Up!!!"
+    },
+    {
+     "id": 5697827,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 200,
+     "difficulty_rating": 3.56771,
+     "count_circles": 1211,
+     "count_sliders": 0,
+     "version": "[1K] Ricky Montgomery - California"
+    },
+    {
+     "id": 5697828,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 85,
+     "difficulty_rating": 3.52509,
+     "count_circles": 100,
+     "count_sliders": 486,
+     "version": "[1K] Trial & Error - Ashita e tobutameni (TV Size)"
+    }
+   ]
+  },
+  {
+   "id": 2358104,
+   "artist": "Qualifiers",
+   "title": "One Key World Cup 2025 (1KWC)",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 3405,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5079995,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 102,
+     "difficulty_rating": 3.49307,
+     "count_circles": 11,
+     "count_sliders": 667,
+     "version": "[1K] Akiri - Backlash"
+    },
+    {
+     "id": 5079996,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 190,
+     "difficulty_rating": 3.33867,
+     "count_circles": 356,
+     "count_sliders": 589,
+     "version": "[1K] Ben Briggs - Fearless Living"
+    },
+    {
+     "id": 5079997,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 141,
+     "difficulty_rating": 3.72184,
+     "count_circles": 820,
+     "count_sliders": 2,
+     "version": "[1K] Kagetora. - Reimei"
+    },
+    {
+     "id": 5079998,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 176,
+     "difficulty_rating": 3.73143,
+     "count_circles": 1368,
+     "count_sliders": 0,
+     "version": "[1K] nekodex - Moonlight Feast (Cut Ver.)"
+    },
+    {
+     "id": 5079999,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 211,
+     "difficulty_rating": 3.41273,
+     "count_circles": 580,
+     "count_sliders": 509,
+     "version": "[1K] Virtual Self - Particle Arts"
+    }
+   ]
+  },
+  {
+   "id": 2555292,
+   "artist": "Qualifiers",
+   "title": "One Key World Cup 2026 (1KWC)",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 3562,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5675416,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 232,
+     "difficulty_rating": 3.64128,
+     "count_circles": 929,
+     "count_sliders": 489,
+     "version": "[1K] CircusP - Last of Me"
+    },
+    {
+     "id": 5675417,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 136,
+     "difficulty_rating": 3.13131,
+     "count_circles": 0,
+     "count_sliders": 844,
+     "version": "[1K] Erik McClure - Lagomorphic"
+    },
+    {
+     "id": 5675418,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 180,
+     "difficulty_rating": 3.57581,
+     "count_circles": 496,
+     "count_sliders": 617,
+     "version": "[1K] Hyper Potions - Porta Vista"
+    },
+    {
+     "id": 5675419,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 114,
+     "difficulty_rating": 3.30046,
+     "count_circles": 685,
+     "count_sliders": 0,
+     "version": "[1K] love solfege - arabesque of dif."
+    },
+    {
+     "id": 5675420,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 168,
+     "difficulty_rating": 2.65328,
+     "count_circles": 210,
+     "count_sliders": 322,
+     "version": "[1K] Receptor - West (Cut Ver.)"
+    },
+    {
+     "id": 5675421,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 135,
+     "difficulty_rating": 3.64893,
+     "count_circles": 1022,
+     "count_sliders": 3,
+     "version": "[1K] YUZUKINGDOM - Bogeyman"
+    }
+   ]
+  },
+  {
+   "id": 2559126,
+   "artist": "Round of 16",
+   "title": "One Key World Cup 2026 (1KWC)",
+   "creator": "Jaye",
+   "status": "graveyard",
+   "play_count": 1234,
+   "source": "",
+   "beatmaps": [
+    {
+     "id": 5686549,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 103,
+     "difficulty_rating": 2.98231,
+     "count_circles": 0,
+     "count_sliders": 593,
+     "version": "[1K] Aethoro - Woodfairies (Cut Ver.)"
+    },
+    {
+     "id": 5686550,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 139,
+     "difficulty_rating": 3.30222,
+     "count_circles": 554,
+     "count_sliders": 198,
+     "version": "[1K] Culprate - Yellow (A Second Glimpse)"
+    },
+    {
+     "id": 5686551,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 183,
+     "difficulty_rating": 3.59563,
+     "count_circles": 1072,
+     "count_sliders": 0,
+     "version": "[1K] Imy - Over the limit"
+    },
+    {
+     "id": 5686552,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 202,
+     "difficulty_rating": 3.26562,
+     "count_circles": 642,
+     "count_sliders": 533,
+     "version": "[1K] *namirin - Kanzen Shouri*Esper Girl"
+    },
+    {
+     "id": 5686553,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 266,
+     "difficulty_rating": 3.53141,
+     "count_circles": 996,
+     "count_sliders": 815,
+     "version": "[1K] Station Earth - Summer Soulstice"
+    },
+    {
+     "id": 5686554,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 103,
+     "difficulty_rating": 3.35302,
+     "count_circles": 623,
+     "count_sliders": 0,
+     "version": "[1K] Symholic - Vengel (Cut Ver.)"
+    },
+    {
+     "id": 5686555,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 192,
+     "difficulty_rating": 3.39313,
+     "count_circles": 1000,
+     "count_sliders": 0,
+     "version": "[1K] The Gentle Men - 2004 Breakup"
+    },
+    {
+     "id": 5686556,
+     "cs": 1,
+     "mode": "mania",
+     "total_length": 125,
+     "difficulty_rating": 2.78486,
+     "count_circles": 349,
+     "count_sliders": 98,
+     "version": "[1K] tieff - We Are The Gems (Cut Ver.)"
+    }
+   ]
+  }
+ ]
+}

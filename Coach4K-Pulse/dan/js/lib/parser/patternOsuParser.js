@@ -197,6 +197,8 @@ function cleanedSv(sv) {
     return out;
 }
 
+export { parseTimingPoints, convertTimingPoints, cleanedSv };
+
 function parseTimingPoints(lines) {
     const out = [];
     for (const line of lines) {

@@ -1,0 +1,37 @@
+#coachOptions{padding:0 20px;margin-top:16px}
+#coachOptions>summary{padding:15px 0;cursor:pointer;font-weight:600}
+#coachOptionState{margin-inline-start:14px;color:var(--sub);font-weight:400}
+.coachSwitches{display:flex;gap:18px 32px;flex-wrap:wrap;padding:4px 0 16px}
+.coachSwitches>label{display:inline-flex;flex-direction:row;align-items:center;gap:9px;cursor:pointer}
+.coachSwitches input[type=checkbox]{margin:0}
+#coachCycle{border-top:1px solid var(--line);padding:14px 0 16px}
+#coachCycle:focus-within summary{color:var(--fg)}
+#coachCycle summary{color:var(--sub);font-weight:600;cursor:pointer;width:fit-content}
+#coachCycle[open] summary{color:var(--fg)}
+.cycleFields,.sectionFields{display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px;margin-top:14px}
+.cycleFields label,.sectionFields label{display:grid;gap:6px;font-size:13px;color:var(--sub);flex:1;min-width:110px}
+.cycleFields button,.sectionFields button{min-height:40px}
+#coachNext{margin:10px 0 18px;padding-left:14px;border-left:3px solid var(--acid)}
+#coachNext>div,#coachReview{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap}
+#coachNext>div+div{margin-top:8px}
+#coachNext span{color:var(--sub);overflow-wrap:anywhere}
+#coachReview{border-top:1px solid var(--line);padding-top:14px;margin-top:14px;justify-content:space-between}
+#coachReview>div:first-child>small{color:var(--sub);margin-right:16px}
+#coachReview strong{font-size:15px}
+#rateSection{margin:10px 0}
+#rateDialog .sectionFields input{width:100%}
+#rateDialog .jInline{cursor:pointer}
+#ratePreviewTime{font:600 14px var(--n);color:var(--acid);align-self:center}
+#coachNext [translate=no]{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:48ch}
+#routineTools{display:flex;align-items:center;gap:16px}
+#routineTools button{font-size:13px}
+
+
+#updateHint{color:var(--acid)}
+#updateSettings .jInline{margin:0}
+#updateNotes{white-space:pre-line;overflow-wrap:anywhere;color:var(--sub);max-height:155px;overflow:auto;font-size:14px}
+#updateSettings a{font-size:14px;color:var(--sub)}
+#updateSettings .actions{margin:12px 0 0}
+
+
+#coachHint{font-size:14px;line-height:1.55;margin:12px 0 6px;padding-left:10px;border-left:2px solid var(--acid);color:var(--text)}
